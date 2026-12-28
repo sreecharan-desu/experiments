@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "numwords-in"
+version = "1.0.0"
+description = "Numbers to English words, Indian or international, without precision loss."
+readme = "readme.md"
+license = { file = "LICENSE" }
+authors = [{ name = "SreeCharan Desu" }]
+requires-python = ">=3.9"
+
+[project.scripts]
+numwords = "numwords.cli:main"
+numwords-web = "numwords.web:main"
+
+[tool.setuptools]
+packages = ["numwords"]
+
+[tool.setuptools.package-data]
+numwords = ["static/*"]

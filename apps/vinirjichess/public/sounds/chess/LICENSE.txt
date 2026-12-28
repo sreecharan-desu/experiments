@@ -1,0 +1,8 @@
+The MP3 files in this directory are derived from CC0 1.0 recordings
+by el_boss (Chess Puzzle Blitz SFX on Freesound):
+
+  https://freesound.org/people/el_boss/packs/30764/
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+No rights are reserved on those original recordings. The short trims
+and EQ used here may be used with this application.

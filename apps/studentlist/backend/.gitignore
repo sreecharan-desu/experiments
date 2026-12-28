@@ -1,0 +1,4 @@
+node_modules/
+.env
+.admin-credentials.local.json
+data/students.json

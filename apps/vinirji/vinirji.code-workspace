@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "name": "vinirji",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/frontend/dist": true
+    }
+  }
+}

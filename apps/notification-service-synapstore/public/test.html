@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification Test</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .notification { background: #eef; padding: 10px; margin-bottom: 5px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>Notification Service Test</h1>
+    <p>Target ID: <code>example.com</code> (derived from https://example.com)</p>
+    <p>Status: <b id="status" style="color:red">Disconnected</b></p>
+    
+    <h3>Received Notifications:</h3>
+    <div id="list"></div>
+
+    <script src="/public/notification-client.js"></script>
+    <script>
+        const client = new SynapNotificationClient("example.com", "http://localhost:4000");
+        const statusEl = document.getElementById("status");
+        const list = document.getElementById("list");
+
+        // Poll for connection status
+        setInterval(() => {
+            if (client.connected) {
+                statusEl.innerText = "Connected";
+                statusEl.style.color = "green";
+            } else {
+                statusEl.innerText = "Disconnected";
+                statusEl.style.color = "red";
+            }
+        }, 500);
+
+        client.onNotification((data) => {
+            const el = document.createElement("div");
+            el.className = "notification";
+            el.innerHTML = `<strong>${data.title}</strong>: ${data.message}`;
+            list.prepend(el);
+        });
+    </script>
+</body>
+</html>

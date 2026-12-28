@@ -1,0 +1,185 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1.9cm]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+
+\definecolor{ink}{HTML}{111827}
+\definecolor{muted}{HTML}{4B5563}
+\definecolor{line}{HTML}{D1D5DB}
+\definecolor{brand}{HTML}{B45309}
+\definecolor{soft}{HTML}{FFFBEB}
+
+\hypersetup{colorlinks=true,urlcolor=brand}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{muted}{Vinirji Chess}}
+\fancyhead[R]{\small\textcolor{muted}{Zoom call guide}}
+\fancyfoot[C]{\small\textcolor{muted}{\thepage}}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0em}{}[\vspace{2pt}{\color{line}\titlerule}]
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{}{0em}{}
+\titlespacing*{\section}{0pt}{1.0em}{0.4em}
+\titlespacing*{\subsection}{0pt}{0.7em}{0.25em}
+
+\setlist[enumerate]{leftmargin=1.3em,itemsep=0.12em,topsep=0.2em}
+\setlist[itemize]{leftmargin=1.3em,itemsep=0.1em,topsep=0.15em}
+
+\newcommand{\say}[1]{%
+  \par\vspace{0.3em}%
+  \noindent\fcolorbox{line}{soft}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{%
+      \vspace{0.15em}\textit{Say: ``#1''}\vspace{0.15em}%
+    }%
+  }\par\vspace{0.35em}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Vinirji Chess}\\[0.3em]
+  {\Large What to get from the client}\\[0.35em]
+  {\small\textcolor{muted}{Simple Zoom guide. You guide. They click. They send keys in chat.}}\\[0.25em]
+  {\small\textcolor{brand}{Plan now: all local. No Vercel yet. Live games $\rightarrow$ AWS Lightsail.}}
+\end{center}
+
+\vspace{0.25em}
+\noindent\textcolor{muted}{\textbf{Rule:} secrets in Zoom private chat only --- not WhatsApp groups.}
+
+\section*{Start the call}
+
+\say{Share your screen. We will open Firebase and AWS. After each step, paste what I ask into Zoom chat.}
+
+Ask first: Which email do you use for these accounts?
+
+\section{Part 1 --- Firebase (login)}
+
+\textbf{Open:} \url{https://console.firebase.google.com}
+
+\subsection*{Website keys}
+\begin{enumerate}
+  \item Open the chess project.
+  \item Gear $\rightarrow$ \textbf{Project settings} $\rightarrow$ \textbf{Your apps} $\rightarrow$ web app.
+  \item Copy into Zoom chat: apiKey, authDomain, projectId, storageBucket, messagingSenderId, appId.
+\end{enumerate}
+
+\subsection*{Private admin file}
+\begin{enumerate}
+  \item Same page $\rightarrow$ \textbf{Service accounts}.
+  \item \textbf{Generate new private key} $\rightarrow$ send the downloaded file in Zoom chat.
+\end{enumerate}
+
+\say{This file is private. Only send it to me here.}
+
+\subsection*{Invite you}
+Gear $\rightarrow$ Users and permissions $\rightarrow$ Add member $\rightarrow$ your email $\rightarrow$ Editor.
+
+\noindent\textbf{Tick:} $\square$ 6 keys \quad $\square$ private file \quad $\square$ invite
+
+\section{Part 2 --- AWS (database + credits + Lightsail)}
+
+\textbf{Open:} \url{https://console.aws.amazon.com}
+
+\begin{enumerate}
+  \item Confirm this account has the \textbf{\$1{,}100 credits}.
+  \item Region $\rightarrow$ \textbf{Asia Pacific (Mumbai)}.
+  \item Billing $\rightarrow$ Credits $\rightarrow$ write the \textbf{expiry date}.
+\end{enumerate}
+
+\subsection*{Create user \texttt{vinirjichess-deploy}}
+\begin{enumerate}
+  \item IAM $\rightarrow$ Users $\rightarrow$ Create user $\rightarrow$ name \texttt{vinirjichess-deploy}.
+  \item Attach \textbf{AmazonDynamoDBFullAccess}.
+  \item Security credentials $\rightarrow$ Create access key $\rightarrow$ Application running outside AWS.
+  \item Paste Access key ID + Secret access key into Zoom chat.
+\end{enumerate}
+
+\say{Download the CSV now. The secret is shown only once.}
+
+\subsection*{Add Lightsail permission (no ready-made policy exists)}
+AWS does \textbf{not} list \texttt{AmazonLightsailFullAccess}. Create a custom policy:
+\begin{enumerate}
+  \item IAM $\rightarrow$ Policies $\rightarrow$ \textbf{Create policy} $\rightarrow$ \textbf{JSON} tab.
+  \item Paste:
+\end{enumerate}
+
+{\small\begin{verbatim}
+{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Effect": "Allow",
+    "Action": ["lightsail:*"],
+    "Resource": "*"
+  }]
+}
+\end{verbatim}}
+
+\begin{enumerate}[resume]
+  \item Next $\rightarrow$ name \texttt{LightsailFullAccessPolicy} $\rightarrow$ Create policy.
+  \item Users $\rightarrow$ \texttt{vinirjichess-deploy} $\rightarrow$ Add permissions $\rightarrow$ Attach policies directly.
+  \item Search \texttt{LightsailFullAccessPolicy} $\rightarrow$ tick $\rightarrow$ Add.
+\end{enumerate}
+
+\noindent\textbf{Tick:} $\square$ Access key \quad $\square$ Secret \quad $\square$ DynamoDB \quad $\square$ Lightsail custom policy \quad $\square$ Expiry
+
+\section{Part 3 --- Vercel (skip for now)}
+
+Not needed yet. We test everything locally first.
+
+\section{Part 4 --- Live games = AWS Lightsail}
+
+\textbf{Choice:} Lightsail ($\sim$\$5/month) on their AWS account, paid from credits.\\
+Do \textbf{not} use free sleeping hosts (Render free) --- they can break live games.
+
+\say{Live tournament games need a small server that stays on 24/7. We will use AWS Lightsail on your account so it uses your credits.}
+
+After permission is added, on your laptop:
+
+\texttt{cd vinirjichess \&\& npm run lightsail:setup}
+
+\noindent\textbf{Tick:} $\square$ Client agreed \quad $\square$ Lightsail permission added \quad $\square$ setup run
+
+\section{End of call --- must have}
+
+\begin{itemize}
+  \item[$\square$] Firebase 6 keys
+  \item[$\square$] Firebase private JSON (or already on your laptop)
+  \item[$\square$] AWS access key + secret
+  \item[$\square$] Lightsail permission on \texttt{vinirjichess-deploy}
+  \item[$\square$] AWS credit expiry date
+\end{itemize}
+
+\section*{After the call --- local full test}
+
+No Vercel needed:
+
+\texttt{cd vinirjichess \&\& npm run up}
+
+That starts local DynamoDB + live game server + website on your machine.
+
+\section*{If they ask why}
+\say{Firebase is for login. AWS is for the database, your free credits, and a small always-on Lightsail server for live games. We are testing everything locally first --- no public website host yet.}
+
+\vspace{0.6em}
+\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries}lX@{}}
+\toprule
+Date & \\
+Client email & \\
+Firebase project & \\
+AWS credit expiry & \\
+Lightsail permission added? & \\
+Still missing & \\
+\bottomrule
+\end{tabularx}
+
+\end{document}

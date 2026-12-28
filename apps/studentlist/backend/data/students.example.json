@@ -1,0 +1,16 @@
+[
+  {
+    "s_no": 1,
+    "name": "SAMPLE STUDENT ONE",
+    "admission_number": "O230001",
+    "section": "A",
+    "department": "CSE"
+  },
+  {
+    "s_no": 2,
+    "name": "SAMPLE STUDENT TWO",
+    "admission_number": "O230002",
+    "section": "B",
+    "department": "ECE"
+  }
+]

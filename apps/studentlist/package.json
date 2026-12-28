@@ -1,0 +1,22 @@
+{
+  "name": "student-list",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RGUKT Ongole hall ticket lookup and PDF download — React + Express + MongoDB",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "dev:api": "npm run dev --workspace=backend",
+    "build": "npm run build --workspace=frontend",
+    "start": "npm run start --workspace=backend",
+    "seed": "npm run seed --workspace=backend",
+    "seed:reset": "npm run seed:reset --workspace=backend",
+    "lint": "npm run lint --workspace=frontend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

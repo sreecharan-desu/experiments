@@ -1,0 +1,26 @@
+{
+  "framework": "nextjs",
+  "regions": ["bom1"],
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "crons": [
+    {
+      "path": "/api/cron/push",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/cron/daily-tactic",
+      "schedule": "30 18 * * *"
+    }
+  ],
+  "env": {
+    "AWS_REGION": "ap-south-1",
+    "SES_REGION": "us-east-1",
+    "DDB_USERS_TABLE": "Users",
+    "DDB_USERNAMES_TABLE": "Usernames",
+    "DDB_GAMES_TABLE": "Games",
+    "DDB_PUSH_SUBSCRIPTIONS_TABLE": "PushSubscriptions",
+    "DDB_PUSH_DISPATCHES_TABLE": "PushDispatches",
+    "DDB_FEEDBACK_TABLE": "FeedbackReports"
+  }
+}

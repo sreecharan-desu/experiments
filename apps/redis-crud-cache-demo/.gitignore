@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+# local settings; copy .env.example to .env
+.env
+.env.local
+*.log
+.DS_Store
+bench-results/
+.redis/
+*.tsbuildinfo

@@ -1,0 +1,5098 @@
+{
+  "course_title": "Introduction to Internet of Things",
+  "provider": "NPTEL Online Certification Courses",
+  "institution": "Indian Institute of Technology Kharagpur",
+  "source_files": [
+    "NPTEL-Assignment_W1.pdf",
+    "NPTEL_Week_2.pdf",
+    "Assignment 3 Solution.pdf",
+    "Week_4.pdf",
+    "Week_5_Assignment.pdf",
+    "Assignment_6(1).pdf",
+    "Assignment_7.pdf",
+    "Assignment_8.pdf",
+    "Assignment_9.pdf",
+    "Assignment_10(1).pdf",
+    "Assignment_11.pdf",
+    "Assignment_12 (1).pdf"
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Assignment - Week 1",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w1-q01",
+          "question_type": "MCQ",
+          "question": "According to the ITU Internet Report 2005 discussed in the lecture, the future Internet is expected to become wider and more complex mainly because:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Humans will completely stop using the Internet"
+            },
+            {
+              "id": "B",
+              "text": "Most Internet traffic may flow between devices and different kinds of things"
+            },
+            {
+              "id": "C",
+              "text": "Only desktop computers will remain connected"
+            },
+            {
+              "id": "D",
+              "text": "Internet communication will be restricted to email services"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The ITU report describes a future where humans may become a minority as generators and receivers of traffic. Instead, communication will increasingly happen between devices and “things,” forming the Internet of Things.",
+          "lecture_reference": "Lecture 1: Introduction to IoT — Part-I @ 03:10"
+        },
+        {
+          "id": "w1-q02",
+          "question_type": "MSQ",
+          "question": "Which of the following are characteristics of IoT systems?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Efficient and scalable architecture"
+            },
+            {
+              "id": "B",
+              "text": "Unambiguous naming and addressing"
+            },
+            {
+              "id": "C",
+              "text": "Presence of sleeping nodes, mobile nodes, and non-IP devices"
+            },
+            {
+              "id": "D",
+              "text": "Guaranteed continuous connectivity for every device at all times"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "IoT systems require scalable architecture, clear naming and addressing, and must support heterogeneous devices such as sleeping nodes, mobile nodes, and non-IP devices. However, IoT systems often operate over intermittent connectivity rather than continuous unbroken links.",
+          "lecture_reference": "Lecture 1: Introduction to IoT — Part-I @ 06:05"
+        },
+        {
+          "id": "w1-q03",
+          "question_type": "MCQ",
+          "question": "In the lecture, “Smart Dust” refers to:",
+          "options": [
+            {
+              "id": "A",
+              "text": "A cloud storage model for IoT data"
+            },
+            {
+              "id": "B",
+              "text": "A large-scale wireless router used in smart cities"
+            },
+            {
+              "id": "C",
+              "text": "Very tiny computing devices that can be sprayed or injected for sensing purposes"
+            },
+            {
+              "id": "D",
+              "text": "A type of IPv6 address used in IoT networks"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Smart Dust refers to extremely small computing devices, smaller than a grain of sand, that can be used to measure chemicals in soil or diagnose problems in the human body.",
+          "lecture_reference": "Lecture 1: Introduction to IoT — Part-I @ 10:40"
+        },
+        {
+          "id": "w1-q04",
+          "question_type": "MCQ",
+          "question": "Which statement best explains the relation between IoT and M2M communication?",
+          "options": [
+            {
+              "id": "A",
+              "text": "IoT and M2M are exactly the same"
+            },
+            {
+              "id": "B",
+              "text": "M2M is broader than IoT because it includes people and applications"
+            },
+            {
+              "id": "C",
+              "text": "M2M is a part of IoT, while IoT has a broader scope of interactions"
+            },
+            {
+              "id": "D",
+              "text": "IoT does not include machine-to-machine interaction"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "M2M focuses mainly on communication among machines and devices. IoT is broader because it includes interactions between things, people, applications, and systems.",
+          "lecture_reference": "Lecture 1: Introduction to IoT — Part-I @ 19:30"
+        },
+        {
+          "id": "w1-q05",
+          "question_type": "TRUE_FALSE",
+          "question": "In the Web of Things, IoT sensors are replaced completely by cloud databases.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Web of Things does not replace sensors. Sensors remain responsible for collecting physical-world data, while web technologies help expose and access IoT resources.",
+          "lecture_reference": "Lecture 1: Introduction to IoT — Part-I @ 22:50"
+        },
+        {
+          "id": "w1-q06",
+          "question_type": "MCQ",
+          "question": "In an IoT network configuration, local addresses may be valid only within a gateway’s domain. The same local address may even appear under another gateway. The main advantage of this strategy is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "It increases unnecessary address consumption"
+            },
+            {
+              "id": "B",
+              "text": "It helps conserve address space"
+            },
+            {
+              "id": "C",
+              "text": "It removes the requirement of a gateway"
+            },
+            {
+              "id": "D",
+              "text": "It prevents any device from communicating with the Internet"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Using locally valid addresses within a gateway’s domain allows address reuse across different gateway domains. This helps avoid unnecessary wastage of global addresses.",
+          "lecture_reference": "Lecture 2: Introduction to IoT — Part-II @ 05:30"
+        },
+        {
+          "id": "w1-q07",
+          "question_type": "MSQ",
+          "question": "Which of the following functions are associated with IoT gateways in the addressing strategy discussed in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Providing Internet connectivity"
+            },
+            {
+              "id": "B",
+              "text": "Supporting IoT LAN intra-connectivity"
+            },
+            {
+              "id": "C",
+              "text": "Obtaining upstream address prefixes using mechanisms such as DHCPv6"
+            },
+            {
+              "id": "D",
+              "text": "Delegating addresses to nodes using SLAAC"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "IoT gateways can provide Internet connectivity and IoT LAN intra-connectivity. They may obtain upstream prefixes through DHCPv6 and delegate them to nodes using SLAAC.",
+          "lecture_reference": "Lecture 2: Introduction to IoT — Part-II @ 09:40"
+        },
+        {
+          "id": "w1-q08",
+          "question_type": "MCQ",
+          "question": "Which of the following is true about IPv6 compared to IPv4?",
+          "options": [
+            {
+              "id": "A",
+              "text": "IPv6 uses dotted decimal notation"
+            },
+            {
+              "id": "B",
+              "text": "IPv6 has a smaller address space than IPv4"
+            },
+            {
+              "id": "C",
+              "text": "IPv6 uses hexadecimal notation and supports a much larger address space"
+            },
+            {
+              "id": "D",
+              "text": "IPv6 requires broadcast addresses in the same way as IPv4"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "IPv4 uses 32-bit addresses and dotted decimal notation, whereas IPv6 uses 128-bit addresses and hexadecimal notation. This makes IPv6 more suitable for large-scale IoT addressing.",
+          "lecture_reference": "Lecture 2: Introduction to IoT — Part-II @ 16:50"
+        },
+        {
+          "id": "w1-q09",
+          "question_type": "MCQ",
+          "question": "Which statement correctly represents the design expectation from a good sensor?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It should influence the measured property significantly"
+            },
+            {
+              "id": "B",
+              "text": "It should respond strongly to unrelated physical properties"
+            },
+            {
+              "id": "C",
+              "text": "It should be sensitive to the measured property and should not disturb it"
+            },
+            {
+              "id": "D",
+              "text": "It should always produce random output"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "A good sensor should measure the desired property, remain insensitive to unrelated properties, and should not influence or alter the measured quantity.",
+          "lecture_reference": "Lecture 3: Sensing @ 13:00"
+        },
+        {
+          "id": "w1-q10",
+          "question_type": "MSQ",
+          "question": "Which of the following statements about sensor resolution are correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sensor resolution is the smallest change that the sensor can detect"
+            },
+            {
+              "id": "B",
+              "text": "For a digital sensor, resolution is related to the smallest digital output change it can process"
+            },
+            {
+              "id": "C",
+              "text": "Sensor resolution and sensor accuracy always refer to exactly the same property"
+            },
+            {
+              "id": "D",
+              "text": "Sensor accuracy does not depend only on resolution"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "explanation": "Resolution refers to the smallest detectable change in the measured quantity. In digital sensors, it is related to the smallest digital output step. However, accuracy and resolution are not the same; a high-resolution sensor may still be inaccurate if it has bias or calibration errors.",
+          "lecture_reference": "Lecture 3: Sensing @ 14:10"
+        },
+        {
+          "id": "w1-q11",
+          "question_type": "TRUE_FALSE",
+          "question": "An accelerometer that measures acceleration along the x, y, and z coordinate axes is classified as a vector sensor.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A vector sensor measures quantities that have both magnitude and direction or orientation. Since an accelerometer measures acceleration components along different coordinate axes, such as x, y, and z, it is classified as a vector sensor.",
+          "lecture_reference": "Lecture 3: Sensing @ 18:40"
+        },
+        {
+          "id": "w1-q12",
+          "question_type": "MCQ",
+          "question": "A sensor gives different output for the same input value depending on whether that input was reached by increasing or decreasing the measured quantity. This error is called:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quantization error"
+            },
+            {
+              "id": "B",
+              "text": "Hysteresis error"
+            },
+            {
+              "id": "C",
+              "text": "IPv6 translation error"
+            },
+            {
+              "id": "D",
+              "text": "Gateway prefix error"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Hysteresis error occurs when the sensor output depends on the previous input history. The same present input may give different readings depending on whether the input was approached from a lower or higher value.",
+          "lecture_reference": "Lecture 3: Sensing @ 22:40"
+        },
+        {
+          "id": "w1-q13",
+          "question_type": "TRUE_FALSE",
+          "question": "A hydraulic actuator can produce considerable force because liquids are nearly incompressible.",
+          "options": [
+            {
+              "id": "A",
+              "text": "False"
+            },
+            {
+              "id": "B",
+              "text": "True"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A hydraulic actuator uses hydraulic fluid to generate mechanical motion. Since liquids are nearly incompressible, hydraulic actuators can exert large forces.",
+          "lecture_reference": "Lecture 4: Actuation @ 06:20"
+        },
+        {
+          "id": "w1-q14",
+          "question_type": "MSQ",
+          "question": "Which of the following statements are correct about Shape Memory Polymer actuators?",
+          "options": [
+            {
+              "id": "A",
+              "text": "They may respond to stimuli such as light, heat, electrical, magnetic, pH, or moisture changes"
+            },
+            {
+              "id": "B",
+              "text": "They can show high strain recovery"
+            },
+            {
+              "id": "C",
+              "text": "They may have properties such as low density and biocompatibility"
+            },
+            {
+              "id": "D",
+              "text": "They are used only as passive temperature sensors"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Shape Memory Polymer actuators can respond to different stimuli and are known for features such as low density, high strain recovery, biocompatibility, and biodegradability. They are actuator materials, not merely passive temperature sensors.",
+          "lecture_reference": "Lecture 4: Actuation @ 18:20"
+        },
+        {
+          "id": "w1-q15",
+          "question_type": "TRUE_FALSE",
+          "question": "According to the IoT implementation example discussed in the lecture, data gathered by a sensor travels through a gateway and a proxy server before arriving at the cloud server.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "In the example IoT implementation, the sensor first collects the data. The data then passes through the gateway and proxy server before reaching the cloud server for further processing and analytics.",
+          "lecture_reference": "Lecture 5: Basics of IoT Networking — Part-I @ 07:30"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Assignment - Week 2",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w2-q01",
+          "question_type": "MCQ",
+          "question": "In MQTT, which field of a published message is used by the broker as routing information?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Topic"
+            },
+            {
+              "id": "B",
+              "text": "Client identifier"
+            },
+            {
+              "id": "C",
+              "text": "Payload length"
+            },
+            {
+              "id": "D",
+              "text": "Session timer"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The MQTT broker dispatches messages between senders and receivers. The topic included in a published message provides the routing information that the broker uses to deliver the message to clients subscribed to the matching topic.",
+          "lecture_reference": "Week 2, Module 6: Basics of IoT Networking - Part II @ 08:27"
+        },
+        {
+          "id": "w2-q02",
+          "question_type": "MSQ",
+          "question": "Which of the following statements about MQTT topic wildcards are correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The plus sign (+) matches an arbitrary value at exactly one hierarchy level."
+            },
+            {
+              "id": "B",
+              "text": "The hash sign (#) can be used to subscribe to all underlying hierarchy levels."
+            },
+            {
+              "id": "C",
+              "text": "The subscription house/# matches only the exact topic house."
+            },
+            {
+              "id": "D",
+              "text": "The subscription house/+/temperature can match house/kitchen/temperature."
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "explanation": "The plus sign (+) is a single-level wildcard, whereas the hash sign (#) is a multilevel wildcard. Thus, house/+/temperature can match house/kitchen/temperature, and house/# matches all topics whose hierarchy begins with house, not only the exact topic house.",
+          "lecture_reference": "Week 2, Module 6: Basics of IoT Networking - Part II @ 12:01"
+        },
+        {
+          "id": "w2-q03",
+          "question_type": "MSQ",
+          "question": "Which of the following are main stages of Secure MQTT (SMQTT)?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Setup"
+            },
+            {
+              "id": "B",
+              "text": "Publish"
+            },
+            {
+              "id": "C",
+              "text": "Decryption"
+            },
+            {
+              "id": "D",
+              "text": "Route discovery"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "SMQTT consists of four main stages: setup, encryption, publish, and decryption. Route discovery is not one of the SMQTT stages.",
+          "lecture_reference": "Week 2, Module 6: Basics of IoT Networking - Part II @ 13:45"
+        },
+        {
+          "id": "w2-q04",
+          "question_type": "MCQ",
+          "question": "At the transport layer, CoAP (Constrained Application Protocol) operates over which protocol?",
+          "options": [
+            {
+              "id": "A",
+              "text": "TCP"
+            },
+            {
+              "id": "B",
+              "text": "UDP"
+            },
+            {
+              "id": "C",
+              "text": "SCTP"
+            },
+            {
+              "id": "D",
+              "text": "FTP"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "CoAP is designed for constrained environments and operates over UDP at the transport layer. Its lightweight design helps reduce communication overhead for resource-constrained IoT devices.",
+          "lecture_reference": "Week 2, Module 7: Basics of IoT Networking - Part III @ 05:41"
+        },
+        {
+          "id": "w2-q05",
+          "question_type": "TRUE_FALSE",
+          "question": "In CoAP, a piggyback response is carried with the acknowledgment, whereas in the separate mode, the server response is sent in a message separate from the acknowledgment.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "In the piggyback mode, the server places its response in the acknowledgment message. In the separate mode, the acknowledgment is sent first and the response is transmitted later as a separate message.",
+          "lecture_reference": "Week 2, Module 7: Basics of IoT Networking - Part III @ 07:48"
+        },
+        {
+          "id": "w2-q06",
+          "question_type": "MSQ",
+          "question": "Which of the following CoAP request-method mappings are correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "GET - retrieve data"
+            },
+            {
+              "id": "B",
+              "text": "PUT - create data"
+            },
+            {
+              "id": "C",
+              "text": "PUSH - update data"
+            },
+            {
+              "id": "D",
+              "text": "DELETE - delete data"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "As presented in the lecture, CoAP uses GET, PUT, PUSH, and DELETE requests to retrieve, create, update, and delete data, respectively.",
+          "lecture_reference": "Week 2, Module 7: Basics of IoT Networking - Part III @ 07:48"
+        },
+        {
+          "id": "w2-q07",
+          "question_type": "MCQ",
+          "question": "Which AMQP frame type is used to control the message-flow rate?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Transfer"
+            },
+            {
+              "id": "B",
+              "text": "Detach"
+            },
+            {
+              "id": "C",
+              "text": "Disposition"
+            },
+            {
+              "id": "D",
+              "text": "Flow"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The Flow frame controls the rate of message flow between AMQP peers. By comparison, Transfer carries messages, Disposition communicates a change in transfer state, and Detach terminates a link.",
+          "lecture_reference": "Week 2, Module 8: Basics of IoT Networking - Part IV @ 06:21"
+        },
+        {
+          "id": "w2-q08",
+          "question_type": "MSQ",
+          "question": "Which of the following statements about AMQP components are correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "An exchange receives messages and routes them to queues."
+            },
+            {
+              "id": "B",
+              "text": "A queue stores messages for business processes or consumers."
+            },
+            {
+              "id": "C",
+              "text": "A binding specifies message-distribution rules between an exchange and queues."
+            },
+            {
+              "id": "D",
+              "text": "A consumer must route every producer message before it reaches an exchange."
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "The main AMQP components discussed in the lecture are exchanges, queues, and bindings. An exchange receives and routes messages, a queue stores messages for consumers or business processes, and a binding defines the distribution rules connecting exchanges to queues.",
+          "lecture_reference": "Week 2, Module 8: Basics of IoT Networking - Part IV @ 08:03"
+        },
+        {
+          "id": "w2-q09",
+          "question_type": "MSQ",
+          "question": "Which of the following IEEE 802.15.4 variant-application pairs are correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "IEEE 802.15.4c - China"
+            },
+            {
+              "id": "B",
+              "text": "IEEE 802.15.4e - Industrial applications"
+            },
+            {
+              "id": "C",
+              "text": "IEEE 802.15.4f - Active RFID"
+            },
+            {
+              "id": "D",
+              "text": "IEEE 802.15.4g - Smart utility networks"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "The lecture associates IEEE 802.15.4c with China, 802.15.4d with Japan, 802.15.4e with industrial applications, 802.15.4f with active RFID, and 802.15.4g with smart utility networks.",
+          "lecture_reference": "Week 2, Module 9: Connectivity Technologies - Part I @ 09:03"
+        },
+        {
+          "id": "w2-q10",
+          "question_type": "MCQ",
+          "question": "In a non-beacon-enabled IEEE 802.15.4 network, data frames are transmitted using:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Slotted CSMA/CA"
+            },
+            {
+              "id": "B",
+              "text": "Unslotted CSMA/CA"
+            },
+            {
+              "id": "C",
+              "text": "Token passing"
+            },
+            {
+              "id": "D",
+              "text": "Pure TDMA only"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Non-beacon-enabled IEEE 802.15.4 networks transmit data frames using unslotted CSMA/CA. In contrast, beacon-enabled networks use slotted CSMA/CA with a superframe structure managed by the PAN coordinator.",
+          "lecture_reference": "Week 2, Module 9: Connectivity Technologies - Part I @ 14:11"
+        },
+        {
+          "id": "w2-q11",
+          "question_type": "MCQ",
+          "question": "Which statement correctly describes the relationship between IEEE 802.15.4 and ZigBee?",
+          "options": [
+            {
+              "id": "A",
+              "text": "IEEE 802.15.4 provides layers 1 and 2, while ZigBee extends the functionality to layer 3 and above."
+            },
+            {
+              "id": "B",
+              "text": "ZigBee provides only the physical layer, while IEEE 802.15.4 provides all higher layers."
+            },
+            {
+              "id": "C",
+              "text": "Both standards operate only at the application layer."
+            },
+            {
+              "id": "D",
+              "text": "ZigBee and IEEE 802.15.4 are identical standards with no functional distinction."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "IEEE 802.15.4 primarily specifies the physical and MAC layers. ZigBee operates on top of these layers and adds higher-layer functions, including authentication, encryption, routing, forwarding, and support for mesh networking.",
+          "lecture_reference": "Week 2, Module 9: Connectivity Technologies - Part I @ 16:08"
+        },
+        {
+          "id": "w2-q12",
+          "question_type": "MSQ",
+          "question": "Which of the following statements characterizes a ZigBee end device?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It communicates with its parent node."
+            },
+            {
+              "id": "B",
+              "text": "It cannot relay data for other devices."
+            },
+            {
+              "id": "C",
+              "text": "It is a reduced-functionality device."
+            },
+            {
+              "id": "D",
+              "text": "It forms the network root and acts as the trust center."
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "A ZigBee end device has sufficient functionality to communicate with its parent, but it cannot relay data for other devices. It is therefore a reduced-functionality device. The coordinator, not an end device, forms the network root and may act as the trust center.",
+          "lecture_reference": "Week 2, Module 9: Connectivity Technologies - Part I @ 23:54"
+        },
+        {
+          "id": "w2-q13",
+          "question_type": "MCQ",
+          "question": "Which option correctly describes addressing in 6LoWPAN?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A 16-bit address is globally unique, while a 64-bit address is PAN-specific."
+            },
+            {
+              "id": "B",
+              "text": "A 16-bit short address is PAN-specific and assigned by the PAN coordinator, while a 64-bit extended address is globally unique."
+            },
+            {
+              "id": "C",
+              "text": "Both 16-bit and 64-bit addresses are globally unique and assigned by an Internet router."
+            },
+            {
+              "id": "D",
+              "text": "Both address types are used only for multicast communication."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "6LoWPAN supports 16-bit short addresses for PAN-specific communication; these are assigned by the PAN coordinator. It also supports 64-bit extended addresses, which are globally unique.",
+          "lecture_reference": "Week 2, Module 10: Connectivity Technologies - Part II @ 04:58"
+        },
+        {
+          "id": "w2-q14",
+          "question_type": "TRUE_FALSE",
+          "question": "In LOADng routing, an intermediate router may respond to a Route Request (RREQ) whenever it already has an active route to the requested destination.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In LOADng, only the destination is permitted to respond to an RREQ. Intermediate LOADng routers are explicitly prohibited from responding, even when they have an active route to the requested destination.",
+          "lecture_reference": "Week 2, Module 10: Connectivity Technologies - Part II @ 12:48"
+        },
+        {
+          "id": "w2-q15",
+          "question_type": "MCQ",
+          "question": "How does a passive RFID tag obtain the power required to transmit information?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It uses its own internal battery."
+            },
+            {
+              "id": "B",
+              "text": "It is powered inductively by an RFID reader."
+            },
+            {
+              "id": "C",
+              "text": "It receives power through a wired AIDC connection."
+            },
+            {
+              "id": "D",
+              "text": "It does not require any source of power."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Passive RFID tags do not have their own power supply. They must first be powered inductively by an RFID reader before they can transmit information. Active RFID tags, in contrast, have their own power supply.",
+          "lecture_reference": "Week 2, Module 10: Connectivity Technologies - Part II @ 19:30"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Assignment - Week 3",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w3-q01",
+          "question_type": "MCQ",
+          "question": "Which WirelessHART data-link mechanism provides reliable, collision-free, and deterministic communication?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Superframes divided into 10-millisecond TDMA time slots"
+            },
+            {
+              "id": "B",
+              "text": "Pure ALOHA without time-slot allocation"
+            },
+            {
+              "id": "C",
+              "text": "CSMA/CD over a wired Ethernet bus"
+            },
+            {
+              "id": "D",
+              "text": "Token-ring circulation among field devices"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "WirelessHART uses TDMA (Time Division Multiple Access) with superframes divided into 10-millisecond time slots to guarantee collision-free, deterministic communication.",
+          "lecture_reference": "Lecture 11: HART and WirelessHART"
+        },
+        {
+          "id": "w3-q02",
+          "question_type": "MCQ",
+          "question": "In WirelessHART, which entity supervises network nodes and guides them regarding when and where packets should be transmitted?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Network manager"
+            },
+            {
+              "id": "B",
+              "text": "NFC reader"
+            },
+            {
+              "id": "C",
+              "text": "Z-Wave end device"
+            },
+            {
+              "id": "D",
+              "text": "Bluetooth inquiry agent"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The Network Manager in WirelessHART forms the network, schedules superframes/time slots, manages routing tables, and supervises all nodes on when and where to transmit packets.",
+          "lecture_reference": "Lecture 11: HART and WirelessHART"
+        },
+        {
+          "id": "w3-q03",
+          "question_type": "MSQ",
+          "question": "Which of the following are operating modes of NFC?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Peer-to-peer mode"
+            },
+            {
+              "id": "B",
+              "text": "Read/write mode"
+            },
+            {
+              "id": "C",
+              "text": "Card-emulation mode"
+            },
+            {
+              "id": "D",
+              "text": "Frequency-hopping mode"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "NFC supports three operating modes: Peer-to-peer mode (device-to-device data exchange), Read/write mode (active device reading/writing passive tags), and Card-emulation mode (acting like a contactless smart card). Frequency hopping is used in Bluetooth/FHSS, not NFC.",
+          "lecture_reference": "Lecture 11: NFC (Near Field Communication)"
+        },
+        {
+          "id": "w3-q04",
+          "question_type": "MSQ",
+          "question": "Which of the following are phases of Bluetooth connection establishment?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Inquiry or discovery phase"
+            },
+            {
+              "id": "B",
+              "text": "Paging phase"
+            },
+            {
+              "id": "C",
+              "text": "Connection phase"
+            },
+            {
+              "id": "D",
+              "text": "Channel-blacklisting phase"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Bluetooth connection establishment proceeds through three main phases: Inquiry (device discovery), Paging (connecting to a discovered device), and Connection (active participation in the piconet).",
+          "lecture_reference": "Lecture 12: Bluetooth"
+        },
+        {
+          "id": "w3-q05",
+          "question_type": "MCQ",
+          "question": "In which Bluetooth operating mode does a slave remain inactive until the master instructs it to wake up?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Active mode"
+            },
+            {
+              "id": "B",
+              "text": "Sniff mode"
+            },
+            {
+              "id": "C",
+              "text": "Hold mode"
+            },
+            {
+              "id": "D",
+              "text": "Park mode"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In Park mode, a slave gives up its active member address (AM_ADDR) and remains inactive (listening only to beacons) until the master instructs it to wake up and rejoin the piconet.",
+          "lecture_reference": "Lecture 12: Bluetooth"
+        },
+        {
+          "id": "w3-q06",
+          "question_type": "MSQ",
+          "question": "Which of the following functions are provided by the Bluetooth L2CAP layer?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Connection-oriented and connectionless data services"
+            },
+            {
+              "id": "B",
+              "text": "Protocol multiplexing"
+            },
+            {
+              "id": "C",
+              "text": "Segmentation and reassembly"
+            },
+            {
+              "id": "D",
+              "text": "Generation of the magnetic field used by NFC tags"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Bluetooth L2CAP (Logical Link Control and Adaptation Protocol) provides connection-oriented and connectionless data services to upper layers, protocol multiplexing, and segmentation & reassembly (SAR) of packets.",
+          "lecture_reference": "Lecture 12: Bluetooth"
+        },
+        {
+          "id": "w3-q07",
+          "question_type": "MCQ",
+          "question": "A single Z-Wave network can contain up to approximately how many nodes?",
+          "options": [
+            {
+              "id": "A",
+              "text": "32"
+            },
+            {
+              "id": "B",
+              "text": "64"
+            },
+            {
+              "id": "C",
+              "text": "128"
+            },
+            {
+              "id": "D",
+              "text": "232"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "A single logical Z-Wave network supports up to 232 nodes (devices), identified by 1-byte Node IDs within a 4-byte Home ID.",
+          "lecture_reference": "Lecture 13: Z-Wave and ISA100.11a"
+        },
+        {
+          "id": "w3-q08",
+          "question_type": "MSQ",
+          "question": "Which of the following statements about Z-Wave addressing are correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Each logical Z-Wave network has one Home ID."
+            },
+            {
+              "id": "B",
+              "text": "A Z-Wave Node ID has a length of one byte."
+            },
+            {
+              "id": "C",
+              "text": "A Z-Wave Home ID has a length of four bytes."
+            },
+            {
+              "id": "D",
+              "text": "Nodes having different Home IDs can communicate directly with one another."
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "In Z-Wave, each logical network is identified by a 4-byte (32-bit) Home ID, and each device within it receives a 1-byte (8-bit) Node ID. Nodes with different Home IDs are isolated and cannot communicate with one another.",
+          "lecture_reference": "Lecture 13: Z-Wave and ISA100.11a"
+        },
+        {
+          "id": "w3-q09",
+          "question_type": "MSQ",
+          "question": "Which of the following statements about ISA100.11a are correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Its network and transport layers are based on TCP, UDP, or IPv6."
+            },
+            {
+              "id": "B",
+              "text": "Its data-link layer supports mesh networking with frequency hopping."
+            },
+            {
+              "id": "C",
+              "text": "Its radio is based on IEEE 802.15.4."
+            },
+            {
+              "id": "D",
+              "text": "It supports only a ring topology."
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "ISA100.11a uses an IEEE 802.15.4 physical radio, a data-link layer supporting mesh/star topologies with TDMA and frequency hopping, and network/transport layers built on 6LoWPAN/IPv6, UDP, and TCP.",
+          "lecture_reference": "Lecture 13: Z-Wave and ISA100.11a"
+        },
+        {
+          "id": "w3-q10",
+          "question_type": "MCQ",
+          "question": "Why is multi-hop communication commonly used in a wireless sensor network?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sensor nodes have short transmission ranges, so intermediate nodes relay data toward the sink."
+            },
+            {
+              "id": "B",
+              "text": "Every sensor node must communicate directly with the Internet."
+            },
+            {
+              "id": "C",
+              "text": "Multi-hop communication eliminates the need for a sink node."
+            },
+            {
+              "id": "D",
+              "text": "Only mobile sensor nodes are permitted to transmit data."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Because wireless sensor nodes have limited battery power and short radio transmission ranges, they rely on intermediate nodes to relay packets over multiple hops toward the sink node.",
+          "lecture_reference": "Lecture 14: Sensor Networks — Part I"
+        },
+        {
+          "id": "w3-q11",
+          "question_type": "MCQ",
+          "question": "Which of the following is described as an optional unit of a sensor node?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sensing unit"
+            },
+            {
+              "id": "B",
+              "text": "Processing unit"
+            },
+            {
+              "id": "C",
+              "text": "Power unit"
+            },
+            {
+              "id": "D",
+              "text": "Location-finding system such as GPS"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "While sensing, processing, transceiver, and power units are basic mandatory subsystems of a sensor node, a location-finding system (such as GPS) and a mobilizer are optional application-dependent units.",
+          "lecture_reference": "Lecture 14: Sensor Networks — Part I"
+        },
+        {
+          "id": "w3-q12",
+          "question_type": "MCQ",
+          "question": "If n denotes the number of nodes in a sensor network, the lecture states that the throughput decreases approximately at what rate as the network scales?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1/n"
+            },
+            {
+              "id": "B",
+              "text": "n"
+            },
+            {
+              "id": "C",
+              "text": "sqrt(n)"
+            },
+            {
+              "id": "D",
+              "text": "1/sqrt(n)"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "According to the Gupta-Kumar wireless capacity scaling law covered in the lecture, per-node throughput in a wireless sensor network decreases at the rate of O(1/sqrt(n)) as the number of nodes n grows.",
+          "lecture_reference": "Lecture 14: Sensor Networks — Part I"
+        },
+        {
+          "id": "w3-q13",
+          "question_type": "MSQ",
+          "question": "Which types of sensor-node misbehavior are classified as intentional?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Malicious behavior"
+            },
+            {
+              "id": "B",
+              "text": "Selfish behavior"
+            },
+            {
+              "id": "C",
+              "text": "Failed-node behavior"
+            },
+            {
+              "id": "D",
+              "text": "Badly failed-node behavior"
+            }
+          ],
+          "answer": [
+            "A",
+            "B"
+          ],
+          "explanation": "Intentional misbehavior includes malicious behavior (actively attacking or disrupting the network) and selfish behavior (refusing to forward packets to save its own energy). Failed and badly failed nodes are unintentional hardware/software faults.",
+          "lecture_reference": "Lecture 15: Sensor Networks — Part II"
+        },
+        {
+          "id": "w3-q14",
+          "question_type": "MCQ",
+          "question": "What distinguishes a badly failed sensor node from an ordinarily failed sensor node?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It additionally sends false routing messages."
+            },
+            {
+              "id": "B",
+              "text": "It always increases the network throughput."
+            },
+            {
+              "id": "C",
+              "text": "It changes from a mobile node into a stationary node."
+            },
+            {
+              "id": "D",
+              "text": "It communicates normally but consumes no power."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "An ordinarily failed node simply stops forwarding or responding, whereas a badly failed node not only drops packets/fails to forward but also transmits false routing messages that disrupt network routing.",
+          "lecture_reference": "Lecture 15: Sensor Networks — Part II"
+        },
+        {
+          "id": "w3-q15",
+          "question_type": "MCQ",
+          "question": "Which consequence may arise when a selfish sensor node refuses to cooperate because forwarding involves a personal cost?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It forwards every received packet twice."
+            },
+            {
+              "id": "B",
+              "text": "It drops a received packet instead of forwarding it."
+            },
+            {
+              "id": "C",
+              "text": "It automatically becomes the sink node."
+            },
+            {
+              "id": "D",
+              "text": "It increases the communication range of neighboring nodes."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Because packet forwarding consumes battery energy (personal cost), a selfish node may refuse to cooperate and drop received packets instead of relaying them to the next hop.",
+          "lecture_reference": "Lecture 15: Sensor Networks — Part II"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Assignment - Week 4",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w4-q01",
+          "question_type": "MCQ",
+          "question": "What does the ultrasonic sensor measure generally in the AID system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Humidity"
+            },
+            {
+              "id": "B",
+              "text": "Distance of the object"
+            },
+            {
+              "id": "C",
+              "text": "Soil pH"
+            },
+            {
+              "id": "D",
+              "text": "Light intensity"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In the Agricultural Intrusion Detection system, the ultrasonic sensor measures the distance at which the detected object is located.",
+          "lecture_reference": "Lecture 16: Sensor Networks – Part III @ 13:22"
+        },
+        {
+          "id": "w4-q02",
+          "question_type": "MCQ",
+          "question": "Which component processes the data received from the sensors in the AID system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Camera"
+            },
+            {
+              "id": "B",
+              "text": "NFC tag"
+            },
+            {
+              "id": "C",
+              "text": "Microcontroller"
+            },
+            {
+              "id": "D",
+              "text": "Ultrasonic sensor"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The microcontroller processes the data received from the sensors in the AID system.",
+          "lecture_reference": "Lecture 16: Sensor Networks - Part III @ 17:07"
+        },
+        {
+          "id": "w4-q03",
+          "question_type": "MSQ",
+          "question": "How can standard nanodevices communicate?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Electromagnetic communication"
+            },
+            {
+              "id": "B",
+              "text": "Molecular communication"
+            },
+            {
+              "id": "C",
+              "text": "Wired Ethernet"
+            },
+            {
+              "id": "D",
+              "text": "ZigBee communication"
+            }
+          ],
+          "answer": [
+            "A",
+            "B"
+          ],
+          "explanation": "The lecture discusses electromagnetic and molecular communication for nanodevices.",
+          "lecture_reference": "Lecture 16: Sensor Networks - Part III @ 25:11"
+        },
+        {
+          "id": "w4-q04",
+          "question_type": "MCQ",
+          "question": "When does sensing coverage guarantee network connectivity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "When the transmission range is at least twice the sensing range"
+            },
+            {
+              "id": "B",
+              "text": "When the sensing range is at least twice the transmission range"
+            },
+            {
+              "id": "C",
+              "text": "When the transmission and sensing ranges are equal"
+            },
+            {
+              "id": "D",
+              "text": "When the transmission range is smaller than the sensing range"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Sensing coverage guarantees connectivity when the transmission range is at least twice the sensing range.",
+          "lecture_reference": "Lecture 17: Sensor Networks - Part IV @ 04:14"
+        },
+        {
+          "id": "w4-q05",
+          "question_type": "MCQ",
+          "question": "Which of the following is a coverage problem in a static WSN?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Area coverage"
+            },
+            {
+              "id": "B",
+              "text": "Data compression"
+            },
+            {
+              "id": "C",
+              "text": "Route encryption"
+            },
+            {
+              "id": "D",
+              "text": "Clock synchronization"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Area coverage is a standard coverage problem in a static wireless sensor network. The other options are networking tasks, not coverage categories.",
+          "lecture_reference": "Lecture 17: Sensor Networks - Part IV @ 11:30"
+        },
+        {
+          "id": "w4-q06",
+          "question_type": "MCQ",
+          "question": "Which reporting method is used for forest-fire monitoring in a WSN?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Event-driven reporting"
+            },
+            {
+              "id": "B",
+              "text": "On-demand reporting"
+            },
+            {
+              "id": "C",
+              "text": "Manual reporting"
+            },
+            {
+              "id": "D",
+              "text": "Location-based reporting"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Forest-fire monitoring uses event-driven reporting because sensor nodes report data when a fire-related event is detected. The lecture contrasts this with on-demand reporting, such as an inventory-control system.",
+          "lecture_reference": "Lecture 17: Sensor Networks – Part IV @ 01:44"
+        },
+        {
+          "id": "w4-q07",
+          "question_type": "MCQ",
+          "question": "What does a data mule do?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Replaces all sensor nodes"
+            },
+            {
+              "id": "B",
+              "text": "Measures only temperature"
+            },
+            {
+              "id": "C",
+              "text": "Collects data and carries it to the sink"
+            },
+            {
+              "id": "D",
+              "text": "Repairs damaged hardware"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "A data mule visits sensor nodes, collects their data, and delivers it to the sink.",
+          "lecture_reference": "Lecture 18: Sensor Networks - Part V @ 07:15"
+        },
+        {
+          "id": "w4-q08",
+          "question_type": "MCQ",
+          "question": "What may happen if a critical stationary sensor node fails?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The network may be partitioned"
+            },
+            {
+              "id": "B",
+              "text": "All nodes become mobile"
+            },
+            {
+              "id": "C",
+              "text": "The sensing range doubles"
+            },
+            {
+              "id": "D",
+              "text": "The network repairs itself by movement"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Failure of a critical stationary node may divide the network into disconnected parts.",
+          "lecture_reference": "Lecture 18: Sensor Networks - Part V @ 00:43"
+        },
+        {
+          "id": "w4-q09",
+          "question_type": "MCQ",
+          "question": "A person who provides sensing information acts as a:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Router"
+            },
+            {
+              "id": "B",
+              "text": "Radio channel"
+            },
+            {
+              "id": "C",
+              "text": "Actuator"
+            },
+            {
+              "id": "D",
+              "text": "Data source"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In human-centric sensing, a person may act as a data source by providing or collecting information.",
+          "lecture_reference": "Lecture 18: Sensor Networks - Part V @ 12:35"
+        },
+        {
+          "id": "w4-q10",
+          "question_type": "MCQ",
+          "question": "Which is an advantage of a stationary wireless sensor network?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Easy topology maintenance"
+            },
+            {
+              "id": "B",
+              "text": "Automatic movement after node failure"
+            },
+            {
+              "id": "C",
+              "text": "Continuously changing topology"
+            },
+            {
+              "id": "D",
+              "text": "Unpredictable sensor locations"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "In a stationary wireless sensor network, sensor nodes remain fixed. Therefore, deployment and topology maintenance are comparatively easier.",
+          "lecture_reference": "Lecture 18: Sensor Networks – Part V @ 00:43"
+        },
+        {
+          "id": "w4-q11",
+          "question_type": "TRUE_FALSE",
+          "question": "State whether the following statement is True or False. Statement: In a UAV network, the network topology may change frequently because the UAVs are mobile.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "UAVs move from one location to another, causing frequent changes in their relative positions and communication links. Therefore, the network topology may change frequently.",
+          "lecture_reference": "Lecture 19: UAV Networks @ 05:23"
+        },
+        {
+          "id": "w4-q12",
+          "question_type": "MCQ",
+          "question": "Which is a common issue in UAV networks?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Frequent topology changes"
+            },
+            {
+              "id": "B",
+              "text": "Fixed relative positions"
+            },
+            {
+              "id": "C",
+              "text": "Permanent communication links"
+            },
+            {
+              "id": "D",
+              "text": "No possibility of UAV failure"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "UAV movement causes frequent changes in network topology and communication links.",
+          "lecture_reference": "Lecture 19: UAV Networks @ 05:23"
+        },
+        {
+          "id": "w4-q13",
+          "question_type": "MCQ",
+          "question": "Compared with traditional SCADA, M2M supports:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Only isolated systems"
+            },
+            {
+              "id": "B",
+              "text": "No device communication"
+            },
+            {
+              "id": "C",
+              "text": "Continuous human control"
+            },
+            {
+              "id": "D",
+              "text": "Cross-platform integration"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Traditional SCADA commonly uses isolated proprietary systems, while M2M supports cross-platform integration.",
+          "lecture_reference": "Lecture 20: Machine to Machine Communication @ 04:28"
+        },
+        {
+          "id": "w4-q14",
+          "question_type": "TRUE_FALSE",
+          "question": "State whether the following statement is True or False. Statement: In a stationary wireless sensor network, sensor nodes can automatically move to restore connectivity after a node failure.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In a stationary wireless sensor network, sensor nodes remain fixed. Therefore, they cannot move automatically to repair connectivity after a node failure.",
+          "lecture_reference": "Lecture 18: Sensor Networks – Part V @ 00:43"
+        },
+        {
+          "id": "w4-q15",
+          "question_type": "MCQ",
+          "question": "Which statement best describes M2M communication?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Devices can exchange data without direct human control"
+            },
+            {
+              "id": "B",
+              "text": "Every data exchange must be performed manually"
+            },
+            {
+              "id": "C",
+              "text": "Only one device can communicate at a time"
+            },
+            {
+              "id": "D",
+              "text": "Devices cannot communicate through a network"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "M2M communication allows machines or devices to exchange data automatically. Human intervention may still be required for maintenance and operational stability.",
+          "lecture_reference": "Lecture 20: Machine to Machine Communication @ 09:24"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Assignment - Week 5",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w5-q01",
+          "question_type": "MCQ",
+          "question": "What does interoperability allow IoT devices to do?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Communicate and exchange data"
+            },
+            {
+              "id": "B",
+              "text": "Work only offline"
+            },
+            {
+              "id": "C",
+              "text": "Use only one protocol"
+            },
+            {
+              "id": "D",
+              "text": "Disable other devices"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Interoperability enables different IoT devices and systems to communicate and exchange data.",
+          "lecture_reference": "Lecture 21: Interoperability in Internet of Things @ 03:30"
+        },
+        {
+          "id": "w5-q02",
+          "question_type": "MCQ",
+          "question": "Syntactic interoperability deals with:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Message format"
+            },
+            {
+              "id": "B",
+              "text": "Battery size"
+            },
+            {
+              "id": "C",
+              "text": "Device colour"
+            },
+            {
+              "id": "D",
+              "text": "Sensor weight"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Syntactic interoperability concerns the format of messages exchanged between devices and users.",
+          "lecture_reference": "Lecture 21: Interoperability in Internet of Things @ 17:01"
+        },
+        {
+          "id": "w5-q03",
+          "question_type": "MCQ",
+          "question": "What does UMB stand for?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Universal Middleware Bridge"
+            },
+            {
+              "id": "B",
+              "text": "Unified Mobile Board"
+            },
+            {
+              "id": "C",
+              "text": "Universal Memory Block"
+            },
+            {
+              "id": "D",
+              "text": "User Management Bridge"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "UMB stands for Universal Middleware Bridge. It helps different middleware-based devices work together.",
+          "lecture_reference": "Lecture 21: Interoperability in Internet of Things @ 25:42"
+        },
+        {
+          "id": "w5-q04",
+          "question_type": "MCQ",
+          "question": "What is the operating voltage of the Arduino UNO?",
+          "options": [
+            {
+              "id": "A",
+              "text": "3.3 V"
+            },
+            {
+              "id": "B",
+              "text": "5 V"
+            },
+            {
+              "id": "C",
+              "text": "9 V"
+            },
+            {
+              "id": "D",
+              "text": "12 V"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Arduino UNO operates at 5 volts.",
+          "lecture_reference": "Lecture 22: Introduction to Arduino Programming – Part I @ 06:57"
+        },
+        {
+          "id": "w5-q05",
+          "question_type": "MCQ",
+          "question": "What is a program written in the Arduino IDE called?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Packet"
+            },
+            {
+              "id": "B",
+              "text": "Sketch"
+            },
+            {
+              "id": "C",
+              "text": "Frame"
+            },
+            {
+              "id": "D",
+              "text": "Query"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A program created and uploaded using the Arduino IDE is called a sketch.",
+          "lecture_reference": "Lecture 22: Introduction to Arduino Programming – Part I @ 12:12"
+        },
+        {
+          "id": "w5-q06",
+          "question_type": "MCQ",
+          "question": "Which interface is mainly used to connect an Arduino UNO to a computer?",
+          "options": [
+            {
+              "id": "A",
+              "text": "HDMI"
+            },
+            {
+              "id": "B",
+              "text": "USB"
+            },
+            {
+              "id": "C",
+              "text": "VGA"
+            },
+            {
+              "id": "D",
+              "text": "Ethernet"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Arduino UNO uses a USB interface to connect to a computer. The USB connection can be used to upload programs to the board and also provide power during development.",
+          "lecture_reference": "Lecture 22: Introduction to Arduino Programming – Part I @ 07:26"
+        },
+        {
+          "id": "w5-q07",
+          "question_type": "MCQ",
+          "question": "What is the conventional starting index of an array in Arduino programming?",
+          "options": [
+            {
+              "id": "A",
+              "text": "-1"
+            },
+            {
+              "id": "B",
+              "text": "0"
+            },
+            {
+              "id": "C",
+              "text": "1"
+            },
+            {
+              "id": "D",
+              "text": "2"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "As in C and C++, Arduino arrays use zero-based indexing. Therefore, the first element is stored at index 0.",
+          "lecture_reference": "Lecture 23: Introduction to Arduino Programming – Part II @ 04:08"
+        },
+        {
+          "id": "w5-q08",
+          "question_type": "MCQ",
+          "question": "Which Arduino function is used to generate a pseudo-random number within a specified range?",
+          "options": [
+            {
+              "id": "A",
+              "text": "random()"
+            },
+            {
+              "id": "B",
+              "text": "pinMode()"
+            },
+            {
+              "id": "C",
+              "text": "digitalWrite()"
+            },
+            {
+              "id": "D",
+              "text": "attachInterrupt()"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The random() function generates a pseudo-random number in a specified range. For example, random(max) produces a value within the range defined by max.",
+          "lecture_reference": "Lecture 23: Introduction to Arduino Programming – Part II @ 09:19"
+        },
+        {
+          "id": "w5-q09",
+          "question_type": "MCQ",
+          "question": "In the traffic-control example, which LED is switched ON first to represent the GO signal?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Red LED"
+            },
+            {
+              "id": "B",
+              "text": "Yellow LED"
+            },
+            {
+              "id": "C",
+              "text": "Green LED"
+            },
+            {
+              "id": "D",
+              "text": "All three LEDs simultaneously"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The traffic() function first sets the green LED HIGH and displays the GO message. After a delay, it switches to yellow and then red.",
+          "lecture_reference": "Lecture 23: Introduction to Arduino Programming – Part II @ 14:34"
+        },
+        {
+          "id": "w5-q10",
+          "question_type": "MCQ",
+          "question": "Which quantities are measured by a DHT sensor?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Temperature and humidity"
+            },
+            {
+              "id": "B",
+              "text": "Distance and speed"
+            },
+            {
+              "id": "C",
+              "text": "Light and sound"
+            },
+            {
+              "id": "D",
+              "text": "Pressure and altitude"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A DHT sensor measures the temperature and humidity of its surroundings.",
+          "lecture_reference": "Lecture 24: Integration of Sensors and Actuators with Arduino – Part I @ 04:37"
+        },
+        {
+          "id": "w5-q11",
+          "question_type": "MCQ",
+          "question": "What does a sensor convert a physical quantity into?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A software program"
+            },
+            {
+              "id": "B",
+              "text": "Mechanical motion"
+            },
+            {
+              "id": "C",
+              "text": "A network address"
+            },
+            {
+              "id": "D",
+              "text": "An electrical signal"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "A sensor is an electronic element that converts a physical quantity or measurement into an electrical signal.",
+          "lecture_reference": "Lecture 24: Integration of Sensors and Actuators with Arduino – Part I, Sensors section"
+        },
+        {
+          "id": "w5-q12",
+          "question_type": "MCQ",
+          "question": "In the DHT sensor sketch, delay(2000) causes successive readings to be printed after approximately how much time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "0.2 seconds"
+            },
+            {
+              "id": "B",
+              "text": "1 second"
+            },
+            {
+              "id": "C",
+              "text": "2 seconds"
+            },
+            {
+              "id": "D",
+              "text": "20 seconds"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The delay() function takes time in milliseconds. Therefore, delay(2000) introduces a delay of 2000 milliseconds, which equals 2 seconds.",
+          "lecture_reference": "Lecture 24: Integration of Sensors and Actuators with Arduino – Part I @ 13:34"
+        },
+        {
+          "id": "w5-q13",
+          "question_type": "TRUE_FALSE",
+          "question": "State whether the following statement is True or False. Statement: A servo motor is a low-precision motor used only for linear motion.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A servo motor is a high-precision motor that provides controlled rotary motion.",
+          "lecture_reference": "Lecture 25: Integration of Sensors and Actuators with Arduino – Part II @ 04:30"
+        },
+        {
+          "id": "w5-q14",
+          "question_type": "MCQ",
+          "question": "Which device provides controlled rotary motion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ultrasonic sensor"
+            },
+            {
+              "id": "B",
+              "text": "DHT sensor"
+            },
+            {
+              "id": "C",
+              "text": "PIR sensor"
+            },
+            {
+              "id": "D",
+              "text": "Servo motor"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "A servo motor is an actuator that provides precise and controlled rotary motion.",
+          "lecture_reference": "Lecture 25: Integration of Sensors and Actuators with Arduino – Part II @ 04:30"
+        },
+        {
+          "id": "w5-q15",
+          "question_type": "TRUE_FALSE",
+          "question": "State whether the following statement is True or False. Statement: A stepper motor is a type of actuator.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A stepper motor is one of the motor actuators discussed in the lecture. Other examples include servo motors, hydraulic motors, solenoids, relays, and AC motors.",
+          "lecture_reference": "Lecture 25: Integration of Sensors and Actuators with Arduino – Part II @ 03:20"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Assignment - Week 6",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w6-q01",
+          "question_type": "MCQ",
+          "question": "What are the five basic data types available in Python, as introduced in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Numbers, Strings, List, Tuple, Dictionary"
+            },
+            {
+              "id": "B",
+              "text": "Integer, Float, Boolean, Char, Byte"
+            },
+            {
+              "id": "C",
+              "text": "Array, Struct, Class, Object, Set"
+            },
+            {
+              "id": "D",
+              "text": "Numbers, Strings, Queue, Stack, Graph"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The lecture states that Python has five data types: Numbers, String, List, Tuple, and Dictionary.",
+          "lecture_reference": "Lecture 26: Introduction to Python Programming – Part I @ 15:50"
+        },
+        {
+          "id": "w6-q02",
+          "question_type": "MCQ",
+          "question": "Which keyword is used to define a function in Python?",
+          "options": [
+            {
+              "id": "A",
+              "text": "func"
+            },
+            {
+              "id": "B",
+              "text": "def"
+            },
+            {
+              "id": "C",
+              "text": "define"
+            },
+            {
+              "id": "D",
+              "text": "function"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A function in Python is defined using the def keyword, followed by the function name and its arguments.",
+          "lecture_reference": "Lecture 26: Introduction to Python Programming – Part I @ 19:20"
+        },
+        {
+          "id": "w6-q03",
+          "question_type": "MCQ",
+          "question": "In Python's exception handling, which keyword is used to handle an exception raised inside the try block?",
+          "options": [
+            {
+              "id": "A",
+              "text": "catch"
+            },
+            {
+              "id": "B",
+              "text": "except"
+            },
+            {
+              "id": "C",
+              "text": "handle"
+            },
+            {
+              "id": "D",
+              "text": "rescue"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Python uses the try, except and else block structure for exception handling; the except block catches the exception raised in the try block.",
+          "lecture_reference": "Lecture 26: Introduction to Python Programming – Part I @ 28:55"
+        },
+        {
+          "id": "w6-q04",
+          "question_type": "MCQ",
+          "question": "Which mode of Python's open() function is used to add data to the end of an existing file without erasing its existing content?",
+          "options": [
+            {
+              "id": "A",
+              "text": "r (read mode)"
+            },
+            {
+              "id": "B",
+              "text": "w (write mode)"
+            },
+            {
+              "id": "C",
+              "text": "a (append mode)"
+            },
+            {
+              "id": "D",
+              "text": "r+ (read and write mode)"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Python supports four basic file modes: r (read), w (write), a (append), and r+ (read and write). The append mode adds new data to the end of the file without deleting existing content.",
+          "lecture_reference": "Lecture 27: Introduction to Python Programming – Part II @ 02:55"
+        },
+        {
+          "id": "w6-q05",
+          "question_type": "MCQ",
+          "question": "Which Python library, installable via pip, is used for image read/write operations as covered in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "NumPy"
+            },
+            {
+              "id": "B",
+              "text": "PIL / Pillow"
+            },
+            {
+              "id": "C",
+              "text": "OpenCV"
+            },
+            {
+              "id": "D",
+              "text": "Matplotlib"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "PIL (Python Image Library) is used to work with image files. It is installed using 'sudo pip install pillow'; PIL supports up to Python 2.7 while Pillow supports Python 3.x.",
+          "lecture_reference": "Lecture 27: Introduction to Python Programming – Part II @ 17:25"
+        },
+        {
+          "id": "w6-q06",
+          "question_type": "MCQ",
+          "question": "Which socket_type value is used while creating a TCP/IP socket in Python's socket module?",
+          "options": [
+            {
+              "id": "A",
+              "text": "SOCK_DGRAM"
+            },
+            {
+              "id": "B",
+              "text": "SOCK_STREAM"
+            },
+            {
+              "id": "C",
+              "text": "SOCK_RAW"
+            },
+            {
+              "id": "D",
+              "text": "SOCK_SEQPACKET"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A socket is created using socket.socket(socket_family, socket_type, protocol). For a TCP/IP (connection-oriented) socket, socket_family is AF_INET and socket_type is SOCK_STREAM.",
+          "lecture_reference": "Lecture 27: Introduction to Python Programming – Part II @ 24:40"
+        },
+        {
+          "id": "w6-q07",
+          "question_type": "MCQ",
+          "question": "How many GPIO pins does the Raspberry Pi 3 Model B have, as shown in the specifications table?",
+          "options": [
+            {
+              "id": "A",
+              "text": "26"
+            },
+            {
+              "id": "B",
+              "text": "32"
+            },
+            {
+              "id": "C",
+              "text": "40"
+            },
+            {
+              "id": "D",
+              "text": "44"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "As per the specifications table, the Raspberry Pi 3 Model B, Raspberry Pi 2 Model B, and Raspberry Pi Zero all have 40 GPIO pins.",
+          "lecture_reference": "Lecture 28: Introduction to Raspberry Pi – Part I @ 05:10"
+        },
+        {
+          "id": "w6-q08",
+          "question_type": "MCQ",
+          "question": "Which of the following is an officially supported operating system for Raspberry Pi mentioned in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Raspbian"
+            },
+            {
+              "id": "B",
+              "text": "Windows XP"
+            },
+            {
+              "id": "C",
+              "text": "macOS"
+            },
+            {
+              "id": "D",
+              "text": "Solaris"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Raspbian and NOOBS are the officially supported operating systems for Raspberry Pi. Ubuntu Mate, Snappy Ubuntu Core, Windows 10 Core, Pinet, and RISC OS are examples of third-party operating systems.",
+          "lecture_reference": "Lecture 28: Introduction to Raspberry Pi – Part I @ 12:05"
+        },
+        {
+          "id": "w6-q09",
+          "question_type": "MCQ",
+          "question": "Raspberry Pi is best described as a:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Printer"
+            },
+            {
+              "id": "B",
+              "text": "Smartphone"
+            },
+            {
+              "id": "C",
+              "text": "Wi-Fi router"
+            },
+            {
+              "id": "D",
+              "text": "Single-board computer"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The lecture introduces Raspberry Pi as a computer that fits in your palm — a low-cost, single-board computer that is easy to access and use.",
+          "lecture_reference": "Lecture 28: Introduction to Raspberry Pi – Part I @ 04:45"
+        },
+        {
+          "id": "w6-q10",
+          "question_type": "MCQ",
+          "question": "Which command is used to install the GPIO library on Raspberry Pi before programming the blinking LED example?",
+          "options": [
+            {
+              "id": "A",
+              "text": "sudo apt-get install python-rpi.gpio"
+            },
+            {
+              "id": "B",
+              "text": "pip install gpio"
+            },
+            {
+              "id": "C",
+              "text": "sudo apt-get install led-lib"
+            },
+            {
+              "id": "D",
+              "text": "npm install rpi-gpio"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "After installing Python development tools using 'sudo apt-get install python-dev', the GPIO library is installed using 'sudo apt-get install python-rpi.gpio'.",
+          "lecture_reference": "Lecture 29: Introduction to Raspberry Pi – Part II @ 07:43"
+        },
+        {
+          "id": "w6-q11",
+          "question_type": "MCQ",
+          "question": "Where is the CSI camera connector slot located on the Raspberry Pi board?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Between the USB ports"
+            },
+            {
+              "id": "B",
+              "text": "Between the Ethernet port and the HDMI port"
+            },
+            {
+              "id": "C",
+              "text": "Next to the power supply pin"
+            },
+            {
+              "id": "D",
+              "text": "On the underside of the board"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Raspberry Pi Camera connects through a dedicated CSI slot, which is placed between the Ethernet port and the HDMI port on the board.",
+          "lecture_reference": "Lecture 29: Introduction to Raspberry Pi – Part II @ 18:27"
+        },
+        {
+          "id": "w6-q12",
+          "question_type": "MCQ",
+          "question": "Which terminal command captures a still image using the Raspberry Pi camera?",
+          "options": [
+            {
+              "id": "A",
+              "text": "raspistill -o image.jpg"
+            },
+            {
+              "id": "B",
+              "text": "raspicam capture"
+            },
+            {
+              "id": "C",
+              "text": "pi-camera snap"
+            },
+            {
+              "id": "D",
+              "text": "capture.py --img"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Running 'raspistill -o image.jpg' in the terminal captures an image using the Raspberry Pi camera and stores it as image.jpg.",
+          "lecture_reference": "Lecture 29: Introduction to Raspberry Pi – Part II @ 19:35"
+        },
+        {
+          "id": "w6-q13",
+          "question_type": "MCQ",
+          "question": "What does DHT stand for in the DHT sensor used with Raspberry Pi in the auto-cooling system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Digital Heat Transfer"
+            },
+            {
+              "id": "B",
+              "text": "Digital Humidity and Temperature"
+            },
+            {
+              "id": "C",
+              "text": "Direct Hardware Trigger"
+            },
+            {
+              "id": "D",
+              "text": "Dual Humidity Thermostat"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "DHT stands for Digital Humidity and Temperature Sensor. It has 4 pins: PIN 1 (3.3V–5V power supply), PIN 2 (Data), PIN 3 (Null), and PIN 4 (Ground).",
+          "lecture_reference": "Lecture 30: Implementation of IoT with Raspberry Pi – Part I @ 05:20"
+        },
+        {
+          "id": "w6-q14",
+          "question_type": "MCQ",
+          "question": "How many output terminals does the relay used in the temperature-dependent auto-cooling system have, as shown in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "2"
+            },
+            {
+              "id": "B",
+              "text": "3"
+            },
+            {
+              "id": "C",
+              "text": "4"
+            },
+            {
+              "id": "D",
+              "text": "5"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The relay is a mechanical/electromechanical switch with 3 output terminals (left to right): NO (normal open), Common, and NC (normal close).",
+          "lecture_reference": "Lecture 30: Implementation of IoT with Raspberry Pi – Part I @ 07:50"
+        },
+        {
+          "id": "w6-q15",
+          "question_type": "TRUE_FALSE",
+          "question": "State whether the following statement is True or False.\n\nStatement: In the temperature-dependent auto-cooling system, the fan operates when the surrounding temperature rises above the threshold value specified in the code.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The lecture demonstrates that the fan is switched on whenever the measured temperature exceeds the threshold value set in the program.",
+          "lecture_reference": "Lecture 30: Implementation of IoT with Raspberry Pi – Part I @ 18:14"
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Assignment - Week 7",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w7-q01",
+          "question_type": "MCQ",
+          "question": "In the remote data logging system, which socket type is used to send sensor data from the client to the server?",
+          "options": [
+            {
+              "id": "A",
+              "text": "SOCK_STREAM"
+            },
+            {
+              "id": "B",
+              "text": "SOCK_DGRAM"
+            },
+            {
+              "id": "C",
+              "text": "SOCK_RAW"
+            },
+            {
+              "id": "D",
+              "text": "SOCK_SEQPACKET"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The client creates a UDP socket using socket.socket(socket.AF_INET, socket.SOCK_DGRAM) to send the sensor readings to the server.",
+          "lecture_reference": "Lecture 31 (Implementation of IoT with Raspberry Pi – Part 2) @ 07:10"
+        },
+        {
+          "id": "w7-q02",
+          "question_type": "MCQ",
+          "question": "Which Adafruit function is used in the client code to read humidity and temperature values from the DHT sensor?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Adafruit_DHT.read_retry()"
+            },
+            {
+              "id": "B",
+              "text": "Adafruit_DHT.get_data()"
+            },
+            {
+              "id": "C",
+              "text": "Adafruit_DHT.sense()"
+            },
+            {
+              "id": "D",
+              "text": "Adafruit_DHT.capture()"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The sensordata() function calls Adafruit_DHT.read_retry(sensor,17), which returns the humidity and temperature values from the DHT sensor.",
+          "lecture_reference": "Lecture 31 (Implementation of IoT with Raspberry Pi – Part 2) @ 04:50"
+        },
+        {
+          "id": "w7-q03",
+          "question_type": "MCQ",
+          "question": "Where does the server in the remote data logging example save the data received from the client as mentioned in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "In a MySQL database"
+            },
+            {
+              "id": "B",
+              "text": "In a text file named Datalog.txt"
+            },
+            {
+              "id": "C",
+              "text": "On a cloud dashboard"
+            },
+            {
+              "id": "D",
+              "text": "In an Excel spreadsheet"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The server code opens 'Datalog.txt' in append mode and writes the received message from the client into this text file.",
+          "lecture_reference": "Lecture 31 (Implementation of IoT with Raspberry Pi – Part 2) @ 15:40"
+        },
+        {
+          "id": "w7-q04",
+          "question_type": "MCQ",
+          "question": "Which Python string function is used to split the comma-separated sensor data into separate values on the server?",
+          "options": [
+            {
+              "id": "A",
+              "text": "split()"
+            },
+            {
+              "id": "B",
+              "text": "divide()"
+            },
+            {
+              "id": "C",
+              "text": "partition()"
+            },
+            {
+              "id": "D",
+              "text": "separate()"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The split() function splits a string into multiple strings based on a specified separator/delimiter, e.g. Data.split(\",\") splits data wherever a comma is found.",
+          "lecture_reference": "Lecture 32 (Implementation of IoT with Raspberry Pi – Part 3) @ 08:40"
+        },
+        {
+          "id": "w7-q05",
+          "question_type": "TRUE_FALSE",
+          "question": "State whether the following statement is True or False. Statement: Matplotlib Python library is used to plot the temperature and humidity data received at the server in the lecture.",
+          "options": [
+            {
+              "id": "A",
+              "text": "False"
+            },
+            {
+              "id": "B",
+              "text": "True"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "MATPLOTLIB is a Python library used to create 2D plots; functions such as plot(), xlabel(), ylabel(), and title() are used to plot and label the sensor data.",
+          "lecture_reference": "Lecture 32 (Implementation of IoT with Raspberry Pi – Part 3) @ 12:15"
+        },
+        {
+          "id": "w7-q06",
+          "question_type": "MCQ",
+          "question": "Which matplotlib function turns on interactive mode so that the plot updates in real time as new data arrives?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ion()"
+            },
+            {
+              "id": "B",
+              "text": "grid()"
+            },
+            {
+              "id": "C",
+              "text": "subplot()"
+            },
+            {
+              "id": "D",
+              "text": "figure()"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "ion() turns on the interactive mode in matplotlib. Other common plotting functions mentioned include figure(), grid(), subplot(), close(), and scatter().",
+          "lecture_reference": "Lecture 32 (Implementation of IoT with Raspberry Pi – Part 3) @ 23:25"
+        },
+        {
+          "id": "w7-q07",
+          "question_type": "MCQ",
+          "question": "In a traditional (non-SDN) network, where does the routing protocol logic (e.g., OSPF) mainly execute?",
+          "options": [
+            {
+              "id": "A",
+              "text": "In a centralized controller"
+            },
+            {
+              "id": "B",
+              "text": "At the individual switches"
+            },
+            {
+              "id": "C",
+              "text": "On the end-user device"
+            },
+            {
+              "id": "D",
+              "text": "In the cloud"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In the current network, protocols like OSPF execute at the switches, which forward traffic in a distributed manner with no centralized control.",
+          "lecture_reference": "Lecture 33 (Software-Defined Networking – Part I) @ 04:10"
+        },
+        {
+          "id": "w7-q08",
+          "question_type": "MCQ",
+          "question": "In which year was the OpenFlow project — from which the idea of software-defined networking originated — presented at ACM SIGCOMM?",
+          "options": [
+            {
+              "id": "A",
+              "text": "2006"
+            },
+            {
+              "id": "B",
+              "text": "2008"
+            },
+            {
+              "id": "C",
+              "text": "2009"
+            },
+            {
+              "id": "D",
+              "text": "2011"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The idea of software-defined networking originated from the OpenFlow project, presented at ACM SIGCOMM in 2008. Stanford published the OpenFlow V1.0.0 specification the following year.",
+          "lecture_reference": "Lecture 33 (Software-Defined Networking – Part I) @ 10:50"
+        },
+        {
+          "id": "w7-q09",
+          "question_type": "MCQ",
+          "question": "What message does a switch send to the SDN controller when it receives a packet for which no matching flow-rule exists?",
+          "options": [
+            {
+              "id": "A",
+              "text": "PACKET-IN message"
+            },
+            {
+              "id": "B",
+              "text": "FLOW-REQUEST message"
+            },
+            {
+              "id": "C",
+              "text": "RULE-MISS alert"
+            },
+            {
+              "id": "D",
+              "text": "CONTROL-SYNC message"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "When no flow-rule is present for an incoming request, the switch sends a PACKET-IN message to the controller, which then decides a suitable flow-rule and inserts it at the switch.",
+          "lecture_reference": "Lecture 33 (Software-Defined Networking – Part I) @ 22:33"
+        },
+        {
+          "id": "w7-q10",
+          "question_type": "MCQ",
+          "question": "Which SDN API is used for communication between the control layer and the infrastructure layer?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Northbound API"
+            },
+            {
+              "id": "B",
+              "text": "Southbound API"
+            },
+            {
+              "id": "C",
+              "text": "East-Westbound API"
+            },
+            {
+              "id": "D",
+              "text": "North-Southbound API"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Southbound API is used to communicate between the control layer and the infrastructure layer using the OpenFlow protocol. The Northbound API communicates between the control and application layers.",
+          "lecture_reference": "Lecture 34 (Software-Defined Networking – Part II) @ 02:00"
+        },
+        {
+          "id": "w7-q11",
+          "question_type": "MCQ",
+          "question": "According to the lecture, approximately how many requests per second can a typical SDN controller handle through a single thread?",
+          "options": [
+            {
+              "id": "A",
+              "text": "50"
+            },
+            {
+              "id": "B",
+              "text": "100"
+            },
+            {
+              "id": "C",
+              "text": "200"
+            },
+            {
+              "id": "D",
+              "text": "500"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The lecture states that a controller can typically handle around 200 requests in a second through a single thread.",
+          "lecture_reference": "Lecture 34 (Software-Defined Networking – Part II) @ 04:10"
+        },
+        {
+          "id": "w7-q12",
+          "question_type": "MCQ",
+          "question": "Which control mechanism is described where the entire network's control decisions are taken by a single controller?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Distributed control"
+            },
+            {
+              "id": "B",
+              "text": "Centralized control"
+            },
+            {
+              "id": "C",
+              "text": "Hierarchical control"
+            },
+            {
+              "id": "D",
+              "text": "Federated control"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In centralized control, control decisions are taken in a centralized manner by a single controller, unlike distributed control where each subnetwork is controlled by a different controller.",
+          "lecture_reference": "Lecture 34 (Software-Defined Networking – Part II) @ 08:15"
+        },
+        {
+          "id": "w7-q13",
+          "question_type": "MCQ",
+          "question": "Which of the following is listed as a benefit of integrating SDN with IoT?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Increased hardware cost"
+            },
+            {
+              "id": "B",
+              "text": "Visibility of network resources"
+            },
+            {
+              "id": "C",
+              "text": "Reduced sensor accuracy"
+            },
+            {
+              "id": "D",
+              "text": "Elimination of all controllers"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Benefits of integrating SDN in IoT include intelligent routing decisions, simplified information collection/analysis/decision-making, visibility of network resources, and intelligent traffic pattern analysis.",
+          "lecture_reference": "Lecture 35 (Software-Defined IoT Networking – Part I) @ 02:50"
+        },
+        {
+          "id": "w7-q14",
+          "question_type": "MCQ",
+          "question": "According to the lecture, what is a key resource-constraint challenge in wireless sensor networks that motivates software-defined WSN?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Excess bandwidth"
+            },
+            {
+              "id": "B",
+              "text": "Limited memory for control programs"
+            },
+            {
+              "id": "C",
+              "text": "Too many controllers"
+            },
+            {
+              "id": "D",
+              "text": "Unlimited computation power"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Wireless sensor network challenges include real-time programming of sensor nodes, vendor-specific architecture, resource-constrained (heavy computation cannot be performed) devices, and limited memory, meaning too many control programs cannot be inserted.",
+          "lecture_reference": "Lecture 35 (Software-Defined IoT Networking – Part I) @ 08:10"
+        },
+        {
+          "id": "w7-q15",
+          "question_type": "MCQ",
+          "question": "In the SDN-WISE protocol stack for sensor nodes, what does \"INPP\" stand for?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Integrated Node Path Protocol"
+            },
+            {
+              "id": "B",
+              "text": "Internal Node Power Processing"
+            },
+            {
+              "id": "C",
+              "text": "In Network Packet Processing"
+            },
+            {
+              "id": "D",
+              "text": "IoT Network Priority Protocol"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "In the SDN-WISE protocol stack, the forwarding layer above IEEE 802.15.4 consists of flow-rules, and INPP stands for In Network Packet Processing.",
+          "lecture_reference": "Lecture 35 (Software-Defined IoT Networking – Part I) @ 15:35"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "Assignment - Week 8",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w8-q01",
+          "question_type": "MCQ",
+          "question": "Which of the following is listed as a problem in traditional (non-SDN) mobile networks?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Too flexible hardware architecture"
+            },
+            {
+              "id": "B",
+              "text": "Excess centralized control"
+            },
+            {
+              "id": "C",
+              "text": "Very low operational cost"
+            },
+            {
+              "id": "D",
+              "text": "Difficult to scale due to static, over-provisioned networks"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Traditional mobile networks are difficult to scale because static, over-provisioned networks are inflexible to manage high-demand mobile traffic; they are also difficult to manage, inflexible, and cost-expensive.",
+          "lecture_reference": "Lecture 36 (Software-Defined IoT Networking – Part II, slide 3)"
+        },
+        {
+          "id": "w8-q02",
+          "question_type": "MCQ",
+          "question": "In the ODIN architecture for software-defined wireless networks, what does the 'Odin agent' do?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It is placed at the controller end to manage policies"
+            },
+            {
+              "id": "B",
+              "text": "It replaces the OpenFlow protocol entirely"
+            },
+            {
+              "id": "C",
+              "text": "It is placed with the physical devices to communicate with the controller"
+            },
+            {
+              "id": "D",
+              "text": "It performs billing for cloud resources"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "In ODIN, an agent is placed at access points (with the physical devices) to communicate with the controller, while the Odin master resides at the controller end.",
+          "lecture_reference": "Lecture 36 (Software-Defined IoT Networking – Part II, slide 11)"
+        },
+        {
+          "id": "w8-q03",
+          "question_type": "MCQ",
+          "question": "What is the primary goal of Mobi-Flow's proactive rule placement approach in Software-Defined IoT?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To place flow-rules randomly across all access points"
+            },
+            {
+              "id": "B",
+              "text": "To predict users' future location and place flow-rules at APs accordingly"
+            },
+            {
+              "id": "C",
+              "text": "To eliminate the need for a controller"
+            },
+            {
+              "id": "D",
+              "text": "To increase the number of PACKET-IN messages"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Mobi-Flow predicts the location of end-users at time (t+1) while they are at time (t), and places flow-rules at the access points that can be associated with the users based on their predicted locations, using an order-K Markov predictor.",
+          "lecture_reference": "Lecture 36 (Software-Defined IoT Networking – Part II, slides 15–16)"
+        },
+        {
+          "id": "w8-q04",
+          "question_type": "MCQ",
+          "question": "Which simulation tool is mentioned in the lecture for experimenting with wireless software-defined networks, supporting both wired and wireless (IEEE 802.11) protocols?",
+          "options": [
+            {
+              "id": "A",
+              "text": "CloudSim"
+            },
+            {
+              "id": "B",
+              "text": "NS2"
+            },
+            {
+              "id": "C",
+              "text": "GreenCloud"
+            },
+            {
+              "id": "D",
+              "text": "Mininet-WiFi"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Mininet-WiFi can be used to deploy a network supporting both wired (Ethernet) and wireless (WiFi, IEEE 802.11) protocols, while ONOS can be used to place the controllers.",
+          "lecture_reference": "Lecture 36 (Software-Defined IoT Networking – Part II, slide 21)"
+        },
+        {
+          "id": "w8-q05",
+          "question_type": "MCQ",
+          "question": "According to the NIST definition quoted in the lecture, cloud computing enables on-demand network access to a shared pool of what?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Fixed, dedicated hardware resources"
+            },
+            {
+              "id": "B",
+              "text": "Configurable computing resources"
+            },
+            {
+              "id": "C",
+              "text": "Only storage resources"
+            },
+            {
+              "id": "D",
+              "text": "Only networking resources"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "NIST defines cloud computing as a model for enabling convenient, on-demand network access to a shared pool of configurable computing resources such as networks, servers, storage, and applications.",
+          "lecture_reference": "Lecture 37 (Cloud Computing – Fundamentals, slide 4)"
+        },
+        {
+          "id": "w8-q06",
+          "question_type": "MCQ",
+          "question": "Which of the following is one of the essential characteristics of cloud computing as defined by NIST?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Rapid elasticity"
+            },
+            {
+              "id": "B",
+              "text": "Manual resource allocation"
+            },
+            {
+              "id": "C",
+              "text": "Single-tenant only access"
+            },
+            {
+              "id": "D",
+              "text": "Fixed billing regardless of usage"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "NIST lists rapid elasticity as an essential characteristic, meaning cloud resource allocation and release should be rapid, elastic, and automatic, giving consumers the impression of infinite resources.",
+          "lecture_reference": "Lecture 37 (Cloud Computing – Fundamentals, slide 9)"
+        },
+        {
+          "id": "w8-q07",
+          "question_type": "MCQ",
+          "question": "Which cloud deployment model is set up for the exclusive use of a single organization, typically managed on-premises or by a third party off-premises?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Public cloud"
+            },
+            {
+              "id": "B",
+              "text": "Private cloud"
+            },
+            {
+              "id": "C",
+              "text": "Community cloud"
+            },
+            {
+              "id": "D",
+              "text": "Multi-cloud"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "A private cloud is a cloud set-up functioned only for a single organization, typically managed by the organization itself (on-premises) or by a third party (off-premises).",
+          "lecture_reference": "Lecture 37 (Cloud Computing – Fundamentals, slide 20)"
+        },
+        {
+          "id": "w8-q08",
+          "question_type": "MCQ",
+          "question": "Which of the following is given as an example of a public cloud provider in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Amazon Web Services (AWS)"
+            },
+            {
+              "id": "B",
+              "text": "A company's internal private data center"
+            },
+            {
+              "id": "C",
+              "text": "A single organization's dedicated server room"
+            },
+            {
+              "id": "D",
+              "text": "A community-only cloud shared by hospitals"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Public cloud examples given include Amazon Web Services (AWS), Google Compute Engine, and Microsoft Azure — cloud set-ups available for the use of any person or industry.",
+          "lecture_reference": "Lecture 37 (Cloud Computing – Fundamentals, slide 19)"
+        },
+        {
+          "id": "w8-q09",
+          "question_type": "MCQ",
+          "question": "Which cloud service model provides on-demand delivery of computing infrastructure such as servers, storage, network, and operating system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "SaaS"
+            },
+            {
+              "id": "B",
+              "text": "PaaS"
+            },
+            {
+              "id": "C",
+              "text": "IaaS"
+            },
+            {
+              "id": "D",
+              "text": "DBaaS"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Infrastructure-as-a-Service (IaaS) contains the basic building blocks for cloud IT, providing access to networking features, computers (virtual or dedicated hardware), storage, and operating systems.",
+          "lecture_reference": "Lecture 38 (Cloud Computing – Service Models, slide 4)"
+        },
+        {
+          "id": "w8-q10",
+          "question_type": "MCQ",
+          "question": "In the IaaS working methodology, which component allows multiple virtual machines to share the same physical hardware?",
+          "options": [
+            {
+              "id": "A",
+              "text": "DNS server"
+            },
+            {
+              "id": "B",
+              "text": "Load balancer"
+            },
+            {
+              "id": "C",
+              "text": "Firewall"
+            },
+            {
+              "id": "D",
+              "text": "Hypervisor"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In IaaS, the hypervisor sits above the physical hardware and manages multiple virtual machines (VMs), each running its own operating system, on a virtualized server.",
+          "lecture_reference": "Lecture 38 (Cloud Computing – Service Models, slide 5)"
+        },
+        {
+          "id": "w8-q11",
+          "question_type": "MCQ",
+          "question": "Which cloud service model is described as 'application middleware offered as a service to developers', removing the need to manage underlying hardware and operating systems?",
+          "options": [
+            {
+              "id": "A",
+              "text": "IaaS"
+            },
+            {
+              "id": "B",
+              "text": "SaaS"
+            },
+            {
+              "id": "C",
+              "text": "PaaS"
+            },
+            {
+              "id": "D",
+              "text": "Community Cloud"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Platform-as-a-Service (PaaS) removes the need for organizations to manage underlying infrastructure (hardware and OS) and lets developers focus on deploying and managing their applications; it is described as application middleware offered as a service.",
+          "lecture_reference": "Lecture 38 (Cloud Computing – Service Models, slide 15)"
+        },
+        {
+          "id": "w8-q12",
+          "question_type": "MCQ",
+          "question": "What is the primary purpose of a Service Level Agreement (SLA) in cloud service management?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To define the physical location of the data center"
+            },
+            {
+              "id": "B",
+              "text": "To define the non-functional requirements expected from the service provider"
+            },
+            {
+              "id": "C",
+              "text": "To specify the programming language used by the cloud provider"
+            },
+            {
+              "id": "D",
+              "text": "To list the hardware vendors used by the provider"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "An SLA defines the non-functional requirements expected from the service provider and provides a roadmap with clearly defined deliverables, describing the quality, utility, and warranty of services expected by the customer.",
+          "lecture_reference": "Lecture 39 (Cloud Computing – Service Management and Security, slide 4)"
+        },
+        {
+          "id": "w8-q13",
+          "question_type": "MCQ",
+          "question": "In cloud service accounting and billing, what does 'service accounting' primarily aim to obtain?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Resource usage information, typically in the form of records"
+            },
+            {
+              "id": "B",
+              "text": "The physical address of end-users"
+            },
+            {
+              "id": "C",
+              "text": "The source code of hosted applications"
+            },
+            {
+              "id": "D",
+              "text": "The marketing budget of the provider"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Service accounting aims to obtain resource usage information, typically in the form of records, depending on infrastructure and service monitoring where usage information is obtained from metric measurements.",
+          "lecture_reference": "Lecture 39 (Cloud Computing – Service Management and Security, slide 5)"
+        },
+        {
+          "id": "w8-q14",
+          "question_type": "MCQ",
+          "question": "What is the main purpose of using cloud simulators such as CloudSim before actual deployment?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To permanently replace the need for real cloud infrastructure"
+            },
+            {
+              "id": "B",
+              "text": "To physically manufacture cloud hardware"
+            },
+            {
+              "id": "C",
+              "text": "To increase the billing cost of cloud services"
+            },
+            {
+              "id": "D",
+              "text": "To provide a reliable, scalable, and repeatable environment for pre-deployment performance evaluation"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Simulation tools provide a reliable, scalable, and repeatable environment for performance evaluation, facilitating pre-deployment tests of services at no cost and enabling repeatable evaluation.",
+          "lecture_reference": "Lecture 40 (Cloud Computing – Case Studies, slides 2–3)"
+        },
+        {
+          "id": "w8-q15",
+          "question_type": "MCQ",
+          "question": "CloudSim, a widely used cloud simulation framework, was developed at which institution and is based on which programming language?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Stanford University, based on Python"
+            },
+            {
+              "id": "B",
+              "text": "CLOUDS Lab, University of Melbourne, based on Java"
+            },
+            {
+              "id": "C",
+              "text": "MIT, based on C++"
+            },
+            {
+              "id": "D",
+              "text": "IIT Kharagpur, based on JavaScript"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "CloudSim is a simulation framework that models cloud computing environments (data centers, VMs, applications, users, and network topology), written in a Java-based environment, and developed at the CLOUDS Lab of the University of Melbourne.",
+          "lecture_reference": "Lecture 40 (Cloud Computing – Case Studies, slide 5)"
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Assignment - Week 9",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w9-q01",
+          "question_type": "MCQ",
+          "question": "OpenStack was launched in 2010 as a joint project between Rackspace Hosting and which other organization?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Google"
+            },
+            {
+              "id": "B",
+              "text": "Microsoft"
+            },
+            {
+              "id": "C",
+              "text": "NASA"
+            },
+            {
+              "id": "D",
+              "text": "IBM"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "OpenStack, a software used to create cloud infrastructure, was launched as a joint project of Rackspace Hosting and NASA in 2010, and is open source.",
+          "lecture_reference": "Lecture 41 (Cloud Computing – Practical, slide 3)"
+        },
+        {
+          "id": "w9-q02",
+          "question_type": "MCQ",
+          "question": "Which OpenStack component provides the dashboard (GUI) that gives an overview of the other components?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Nova"
+            },
+            {
+              "id": "B",
+              "text": "Keystone"
+            },
+            {
+              "id": "C",
+              "text": "Horizon"
+            },
+            {
+              "id": "D",
+              "text": "Swift"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Horizon is the dashboard component of OpenStack — it provides the GUI of the software and gives an overview of the other components.",
+          "lecture_reference": "Lecture 41 (Cloud Computing – Practical, slide 5)"
+        },
+        {
+          "id": "w9-q03",
+          "question_type": "MCQ",
+          "question": "Which OpenStack component is the compute service where instances are launched?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Nova"
+            },
+            {
+              "id": "B",
+              "text": "Glance"
+            },
+            {
+              "id": "C",
+              "text": "Cinder"
+            },
+            {
+              "id": "D",
+              "text": "Neutron"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Nova is the compute service in OpenStack — it is where you launch your instances. Glance is the image service, Cinder is block storage, and Neutron provides networking.",
+          "lecture_reference": "Lecture 41 (Cloud Computing – Practical, slide 6)"
+        },
+        {
+          "id": "w9-q04",
+          "question_type": "MCQ",
+          "question": "Which script/tool is used in the lecture to install OpenStack, requiring the local.conf file to be configured with passwords and host IP before running?",
+          "options": [
+            {
+              "id": "A",
+              "text": "stack.sh via Devstack"
+            },
+            {
+              "id": "B",
+              "text": "docker-compose"
+            },
+            {
+              "id": "C",
+              "text": "kubeadm"
+            },
+            {
+              "id": "D",
+              "text": "ansible-playbook"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "OpenStack is installed using Devstack: after cloning the devstack repository and configuring local.conf with ADMIN_PASSWORD, DATABASE_PASSWORD, RABBIT_PASSWORD, SERVICE_PASSWORD, and HOST_IP, the stack.sh file is run to install it.",
+          "lecture_reference": "Lecture 41 (Cloud Computing – Practical, slides 9–10)"
+        },
+        {
+          "id": "w9-q05",
+          "question_type": "MCQ",
+          "question": "According to the lecture, what does sensor-cloud fundamentally provide, beyond merely integrating sensors with cloud computing?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A physical replacement for all sensor hardware"
+            },
+            {
+              "id": "B",
+              "text": "Virtualization of sensor nodes, offered on a pay-per-use basis"
+            },
+            {
+              "id": "C",
+              "text": "A way to eliminate the need for a sink node"
+            },
+            {
+              "id": "D",
+              "text": "Free unlimited sensor deployment"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Sensor-cloud is not mere integration of sensors and cloud computing or 'dumping sensor data into the cloud' — it introduces the concept of virtualization of the sensor node, offered on a pay-per-use basis, acting as a stratum between sensor nodes and end-users.",
+          "lecture_reference": "Lecture 42 (Sensor-Cloud – Part I: Sensor-as-a-Service, slide 10)"
+        },
+        {
+          "id": "w9-q06",
+          "question_type": "MCQ",
+          "question": "In a traditional Wireless Sensor Network (WSN), who is typically responsible for redeployment of the sensor nodes?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The Sensor-Cloud Service Provider (SCSP)"
+            },
+            {
+              "id": "B",
+              "text": "The end-user of the sensor-cloud"
+            },
+            {
+              "id": "C",
+              "text": "The WSN-user"
+            },
+            {
+              "id": "D",
+              "text": "A third-party auditor"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "In a traditional WSN, the WSN-user is responsible for ownership, deployment, redeployment, maintenance, overhead, and usage. In sensor-cloud, redeployment and maintenance shift to the Sensor-Cloud Service Provider (SCSP), while usage shifts to the end-user.",
+          "lecture_reference": "Lecture 42 (Sensor-Cloud – Part I: Sensor-as-a-Service, slide 12)"
+        },
+        {
+          "id": "w9-q07",
+          "question_type": "MCQ",
+          "question": "In the sensor-cloud model, which actor purchases physical sensor devices and lends them to the sensor- cloud, playing a role from a business perspective?",
+          "options": [
+            {
+              "id": "A",
+              "text": "End-user"
+            },
+            {
+              "id": "B",
+              "text": "Sensor-owner"
+            },
+            {
+              "id": "C",
+              "text": "Sensor-Cloud Service Provider (SCSP)"
+            },
+            {
+              "id": "D",
+              "text": "WSN-user"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Sensor-owner purchases physical sensor devices deployed over different geographical locations and lends these devices to the sensor-cloud, acting as a business actor.",
+          "lecture_reference": "Lecture 42 (Sensor-Cloud – Part I: Sensor-as-a-Service, slide 13)"
+        },
+        {
+          "id": "w9-q08",
+          "question_type": "MCQ",
+          "question": "Which of the following is listed as a major limitation of traditional WSNs that motivates the sensor- cloud model?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Unlimited scalability at zero cost"
+            },
+            {
+              "id": "B",
+              "text": "Difficulty adapting to a change of requirement (e.g., moving from agriculture to smart home use)"
+            },
+            {
+              "id": "C",
+              "text": "Excessive availability of skilled vendors"
+            },
+            {
+              "id": "D",
+              "text": "No need for maintenance"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Limitations of WSNs include procurement issues (price, right vendor, sensor types), deployment and maintenance overheads, and difficulty adapting to a change of requirement — e.g., a WSN built for agriculture cannot easily be repurposed for a smart home.",
+          "lecture_reference": "Lecture 42 (Sensor-Cloud – Part I: Sensor-as-a-Service, slide 9)"
+        },
+        {
+          "id": "w9-q09",
+          "question_type": "MCQ",
+          "question": "In the Optimal Composition of Virtual Sensors, what does CoV-I refer to?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Composition of virtual sensors spanning multiple geographic regions"
+            },
+            {
+              "id": "B",
+              "text": "Composition of virtual sensors using only homogeneous nodes within the same geographic region"
+            },
+            {
+              "id": "C",
+              "text": "A pricing model for sensor-cloud"
+            },
+            {
+              "id": "D",
+              "text": "A caching mechanism for sensor data"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "CoV-I refers to the formation of a Virtual Sensor (VS) using homogeneous sensor nodes within the same geographical boundary, while CoV-II spans multiple regions using heterogeneous nodes to form a Virtual Sensor Group (VSG).",
+          "lecture_reference": "Lecture 43 (Sensor-Cloud – Part II: Sensor-as-a-Service, slide 6)"
+        },
+        {
+          "id": "w9-q10",
+          "question_type": "MCQ",
+          "question": "In the sensor-cloud caching mechanism, which cache handles requests directly from the end-user and decides whether to serve data directly or re-cache from another source?",
+          "options": [
+            {
+              "id": "A",
+              "text": "External Cache (EC)"
+            },
+            {
+              "id": "B",
+              "text": "Sensor Cache (SC)"
+            },
+            {
+              "id": "C",
+              "text": "Distributed Cache (DC)"
+            },
+            {
+              "id": "D",
+              "text": "Internal Cache (IC)"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The Internal Cache (IC) handles requests from the end-user and takes the decision on whether the data should be provided directly or whether it is required to re-cache the data from the External Cache (EC).",
+          "lecture_reference": "Lecture 43 (Sensor-Cloud – Part II: Sensor-as-a-Service, slide 13)"
+        },
+        {
+          "id": "w9-q11",
+          "question_type": "MCQ",
+          "question": "Why is dynamic and adaptive data caching useful in sensor-cloud, according to the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Because environmental conditions always change extremely fast"
+            },
+            {
+              "id": "B",
+              "text": "Because it removes the need for a sensor-owner"
+            },
+            {
+              "id": "C",
+              "text": "Because caching eliminates the need for virtualization"
+            },
+            {
+              "id": "D",
+              "text": "Because unnecessary sensing during slow environmental change wastes energy"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In many cases, environmental conditions change quite slowly, so the sensed data of physical sensors remains largely unaltered; unnecessary sensing under such conditions causes needless energy consumption, motivating adaptive caching.",
+          "lecture_reference": "Lecture 43 (Sensor-Cloud – Part II: Sensor-as-a-Service, slide 12)"
+        },
+        {
+          "id": "w9-q12",
+          "question_type": "MCQ",
+          "question": "Which company is credited with coining the term 'fog computing'?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Google"
+            },
+            {
+              "id": "B",
+              "text": "Amazon"
+            },
+            {
+              "id": "C",
+              "text": "CISCO"
+            },
+            {
+              "id": "D",
+              "text": "IBM"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Fog computing, or 'fogging,' is a term coined by CISCO. The idea is to extend the cloud nearer to IoT devices by introducing an intermediate layer between the cloud and the devices.",
+          "lecture_reference": "Lecture 44 (Fog Computing – Part I, slide 2)"
+        },
+        {
+          "id": "w9-q13",
+          "question_type": "MCQ",
+          "question": "Which of the following is listed as a key issue with the traditional cloud model that motivates fog computing?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Excess bandwidth availability"
+            },
+            {
+              "id": "B",
+              "text": "Volume, latency, and bandwidth limitations of the cloud"
+            },
+            {
+              "id": "C",
+              "text": "Too much local processing power at the device level"
+            },
+            {
+              "id": "D",
+              "text": "Absence of any IoT devices"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The current cloud model faces issues of Volume (too much data to process/store), Latency (round-trip time is too slow for time-sensitive data), and Bandwidth (huge traffic generated by billions of devices consumes most available bandwidth).",
+          "lecture_reference": "Lecture 44 (Fog Computing – Part I, slide 6)"
+        },
+        {
+          "id": "w9-q14",
+          "question_type": "MCQ",
+          "question": "Where is the fog layer positioned in the fog computing architecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Above the cloud layer"
+            },
+            {
+              "id": "B",
+              "text": "Between the cloud and the IoT devices"
+            },
+            {
+              "id": "C",
+              "text": "Inside each IoT device only"
+            },
+            {
+              "id": "D",
+              "text": "There is no fixed position; it replaces the cloud entirely"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Fog is a layer between the cloud and IoT devices; many fog nodes can be present, and sensor data are processed in the fog before being sent to the cloud, reducing latency and saving bandwidth and cloud storage.",
+          "lecture_reference": "Lecture 45 (Fog Computing – Part II, slide 2)"
+        },
+        {
+          "id": "w9-q15",
+          "question_type": "MCQ",
+          "question": "Which of the following is NOT listed as a required characteristic of a fog node?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Storage (transient)"
+            },
+            {
+              "id": "B",
+              "text": "Computing facility for quick decisions"
+            },
+            {
+              "id": "C",
+              "text": "Network connectivity"
+            },
+            {
+              "id": "D",
+              "text": "Permanent, unlimited archival storage"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Fog nodes need transient storage, computing facility (to process data and take quick decisions), and network connectivity to connect with IoT devices, other fog nodes, and the cloud — not permanent unlimited archival storage, which is the cloud's role.",
+          "lecture_reference": "Lecture 45 (Fog Computing – Part II, slide 4)"
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "title": "Assignment - Week 10",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w10-q01",
+          "question_type": "MCQ",
+          "question": "In the analogy comparing humans to smart cities presented in the lecture, what do 'Sensors and Tags' correspond to?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Skeleton"
+            },
+            {
+              "id": "B",
+              "text": "Nerves"
+            },
+            {
+              "id": "C",
+              "text": "Sensory Organs"
+            },
+            {
+              "id": "D",
+              "text": "Brain"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "In the human–smart city analogy, Sensors and Tags correspond to Sensory Organs, Buildings/Industries/People correspond to the Skeleton, digital telecommunication networks correspond to Nerves, and ubiquitously embedded intelligence corresponds to the Brain.",
+          "lecture_reference": "Lecture 46 (Smart Cities and Smart Homes – Part I, slide 3)"
+        },
+        {
+          "id": "w10-q02",
+          "question_type": "MCQ",
+          "question": "Which of the following is listed as one of the six 'Application Focus Areas' of a smart city?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Smart Economy"
+            },
+            {
+              "id": "B",
+              "text": "Smart Bandwidth"
+            },
+            {
+              "id": "C",
+              "text": "Smart Voltage"
+            },
+            {
+              "id": "D",
+              "text": "Smart Currency"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The six application focus areas listed are Smart Economy, Smart Governance, Smart People, Smart Mobility, Smart Environment, and Smart Living.",
+          "lecture_reference": "Lecture 46 (Smart Cities and Smart Homes – Part I, slide 4)"
+        },
+        {
+          "id": "w10-q03",
+          "question_type": "MCQ",
+          "question": "Under 'Current Focus Areas' of smart cities, which application area specifically deals with the auto routing of vehicles to empty slots and detecting vacant slots?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Smart Homes"
+            },
+            {
+              "id": "B",
+              "text": "Smart Energy"
+            },
+            {
+              "id": "C",
+              "text": "Smart Health"
+            },
+            {
+              "id": "D",
+              "text": "Smart Parking Lots"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Smart Parking Lots focus on auto routing of vehicles to empty slots, auto charging for services provided, and detection of vacant slots in the parking lot.",
+          "lecture_reference": "Lecture 46 (Smart Cities and Smart Homes – Part I, slide 11)"
+        },
+        {
+          "id": "w10-q04",
+          "question_type": "MCQ",
+          "question": "Which IoT challenge in smart cities relates to the risk of data leakage arising from multiple tenants sharing the same infrastructure?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Reliability"
+            },
+            {
+              "id": "B",
+              "text": "Heterogeneity"
+            },
+            {
+              "id": "C",
+              "text": "Security and Privacy"
+            },
+            {
+              "id": "D",
+              "text": "Legal and Social aspects"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Under Security and Privacy challenges, the lecture notes exposure to attacks and vulnerabilities, and that multi-tenancy induces the risk of data leakage.",
+          "lecture_reference": "Lecture 46 (Smart Cities and Smart Homes – Part I, slide 16)"
+        },
+        {
+          "id": "w10-q05",
+          "question_type": "MCQ",
+          "question": "What is the primary purpose of data fusion in IoT-enabled smart city environments, as described in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To delete redundant sensors from the network"
+            },
+            {
+              "id": "B",
+              "text": "To make the large incoming data volume precise and accurate for better decision making"
+            },
+            {
+              "id": "C",
+              "text": "To replace the need for any sensors"
+            },
+            {
+              "id": "D",
+              "text": "To increase network latency intentionally"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Data fusion addresses the challenge of making large, incoming data volumes precise and accurate, since the quality of data precision and accuracy directly affects the quality of decision-making in IoT-enabled smart cities.",
+          "lecture_reference": "Lecture 47 (Smart Cities and Smart Homes – Part II, slide 2)"
+        },
+        {
+          "id": "w10-q06",
+          "question_type": "MCQ",
+          "question": "Which data fusion challenge refers to the situation where the same type of sensor reports different data for the same location?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Imperfection"
+            },
+            {
+              "id": "B",
+              "text": "Ambiguity"
+            },
+            {
+              "id": "C",
+              "text": "Conflicts"
+            },
+            {
+              "id": "D",
+              "text": "Alignment"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Conflicts arise when the same sensor type reports different data for the same location. Imperfection refers to inaccurate/uncertain sensor data, Ambiguity refers to outliers/missing data, and Alignment relates to converting sensor data frames to a singular frame.",
+          "lecture_reference": "Lecture 47 (Smart Cities and Smart Homes – Part II, slide 4)"
+        },
+        {
+          "id": "w10-q07",
+          "question_type": "MCQ",
+          "question": "In the stages of data fusion, at which level does the fusion of information happen at the sensor node or within the local network itself?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Decision level"
+            },
+            {
+              "id": "B",
+              "text": "Feature level"
+            },
+            {
+              "id": "C",
+              "text": "Pixel level"
+            },
+            {
+              "id": "D",
+              "text": "Signal level"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Signal level fusion occurs at the sensor node or within the local network itself, while pixel level occurs at the imaging device, feature level occurs prior to decision making, and decision level is an ensemble of decisions.",
+          "lecture_reference": "Lecture 47 (Smart Cities and Smart Homes – Part II, slide 6)"
+        },
+        {
+          "id": "w10-q08",
+          "question_type": "MCQ",
+          "question": "Which of the following is listed as one of the three functional layers of a smart parking system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Information Collection"
+            },
+            {
+              "id": "B",
+              "text": "Fuel Refilling"
+            },
+            {
+              "id": "C",
+              "text": "Vehicle Manufacturing"
+            },
+            {
+              "id": "D",
+              "text": "Traffic Signal Coloring"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Smart parking has three functional layers: Information Collection, System Deployment, and Service Dissemination.",
+          "lecture_reference": "Lecture 47 (Smart Cities and Smart Homes – Part II, slide 11)"
+        },
+        {
+          "id": "w10-q09",
+          "question_type": "MCQ",
+          "question": "In the classification of energy harvesting solutions for smart cities, which type involves energy sources intentionally deployed near IoT devices?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ambient energy harvesting"
+            },
+            {
+              "id": "B",
+              "text": "Passive harvesting"
+            },
+            {
+              "id": "C",
+              "text": "Grid-tied harvesting"
+            },
+            {
+              "id": "D",
+              "text": "Dedicated energy harvesting"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Dedicated energy harvesting involves energy sources intentionally deployed near IoT sources, with the amount of energy harvested depending on the sensitivity of the harvesting circuit, the distance between device and source, and the environment.",
+          "lecture_reference": "Lecture 48 (Smart Cities and Smart Homes – Part III, slide 18)"
+        },
+        {
+          "id": "w10-q10",
+          "question_type": "MCQ",
+          "question": "Which Home Area Network (HAN) standard is defined by IEEE 802.15.4 at the physical and MAC layers, and aims at low-cost, low-energy devices?",
+          "options": [
+            {
+              "id": "A",
+              "text": "UPnP"
+            },
+            {
+              "id": "B",
+              "text": "DLNA"
+            },
+            {
+              "id": "C",
+              "text": "Zigbee"
+            },
+            {
+              "id": "D",
+              "text": "X-10"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Zigbee consists of four layers (Physical, MAC, Network, Application); the Physical and MAC layers are defined by IEEE 802.15.4, while Network and Application layers are defined by Zigbee itself, and it targets low-cost, low-energy devices.",
+          "lecture_reference": "Lecture 48 (Smart Cities and Smart Homes – Part III, slide 14)"
+        },
+        {
+          "id": "w10-q11",
+          "question_type": "MCQ",
+          "question": "Which HAN standard enables remote control of compliant devices over existing power lines and electrical wiring in a house, and is mainly used for lighting and appliance control?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Konnex (KNX)"
+            },
+            {
+              "id": "B",
+              "text": "UPnP"
+            },
+            {
+              "id": "C",
+              "text": "LonWorks"
+            },
+            {
+              "id": "D",
+              "text": "X-10"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "X-10 enables remote control of compliant transmitters and receivers over power lines and electrical wiring, is adopted by GE and Philips, has low speed and low data rate, and is mainly used for control of lighting, appliance networks, and security sensors.",
+          "lecture_reference": "Lecture 48 (Smart Cities and Smart Homes – Part III, slide 15)"
+        },
+        {
+          "id": "w10-q12",
+          "question_type": "MCQ",
+          "question": "According to the lecture, why does traditional TCP/IP fail to work well for Vehicle-to-Everything (V2X) communication?",
+          "options": [
+            {
+              "id": "A",
+              "text": "TCP/IP was designed mainly for single-pair information exchange dependent on data location"
+            },
+            {
+              "id": "B",
+              "text": "TCP/IP cannot be used with any wireless devices"
+            },
+            {
+              "id": "C",
+              "text": "TCP/IP requires no IP addresses at all"
+            },
+            {
+              "id": "D",
+              "text": "TCP/IP works only in stationary networks with no scalability limits"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "TCP/IP is designed mainly for handling information exchange between a single pair of entities, is dependent on the location of data, and can only identify endpoint addresses — which alone is not useful for content distribution in highly mobile V2X environments.",
+          "lecture_reference": "Lecture 49 (Connected Vehicles – Part I, slide 7)"
+        },
+        {
+          "id": "w10-q13",
+          "question_type": "MCQ",
+          "question": "Which frequency spectrum did the US Department of Transport and FCC allocate for Intelligent Connected Vehicles (ICVs)?",
+          "options": [
+            {
+              "id": "A",
+              "text": "2.4 GHz ISM band"
+            },
+            {
+              "id": "B",
+              "text": "75 MHz (5850–5925 MHz)"
+            },
+            {
+              "id": "C",
+              "text": "900 MHz band"
+            },
+            {
+              "id": "D",
+              "text": "60 GHz mmWave band"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The US Department of Transport and Federal Communications Commission allocated 75 MHz (5850–5925 MHz) as the dedicated spectrum for ICVs, based on Dedicated Short Range Communication (DSRC) technology.",
+          "lecture_reference": "Lecture 50 (Connected Vehicles – Part II, slide 3)"
+        },
+        {
+          "id": "w10-q14",
+          "question_type": "MCQ",
+          "question": "In the phases of ICV development described in the lecture, which phase is based on 4G LTE or DSRC and focuses on intelligent transportation services?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phase-1"
+            },
+            {
+              "id": "B",
+              "text": "Phase-2"
+            },
+            {
+              "id": "C",
+              "text": "Phase-3"
+            },
+            {
+              "id": "D",
+              "text": "Phase-0"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Phase-1 covers infotainment services based on 2G/3G, Phase-2 covers intelligent transportation services based on 4G LTE or DSRC, and Phase-3 covers vehicles connected to the cloud.",
+          "lecture_reference": "Lecture 50 (Connected Vehicles – Part II, slide 6)"
+        },
+        {
+          "id": "w10-q15",
+          "question_type": "MCQ",
+          "question": "In the VANET domain classification, which domain consists of vehicles (mobile) and Road-Side Units (RSUs, static), communicating via V2V or V2I using the DSRC stack?",
+          "options": [
+            {
+              "id": "A",
+              "text": "In-Vehicle Domain"
+            },
+            {
+              "id": "B",
+              "text": "Cloud Domain"
+            },
+            {
+              "id": "C",
+              "text": "Infrastructure Domain"
+            },
+            {
+              "id": "D",
+              "text": "Ad-hoc Domain"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The Ad-hoc Domain is composed of vehicles (OBUs, which are mobile) and Road-Side Units (RSUs, which are static); communication may be V2V or V2I, carried out through the DSRC stack (IEEE 802.11p).",
+          "lecture_reference": "Lecture 50 (Connected Vehicles – Part II, slide 12)"
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "title": "Assignment - Week 11",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w11-q01",
+          "question_type": "MCQ",
+          "question": "According to the lecture, which feature distinguishes a smart grid from a traditional electrical grid?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Energy distribution is only one directional."
+            },
+            {
+              "id": "B",
+              "text": "Monitoring and restoration are always performed manually."
+            },
+            {
+              "id": "C",
+              "text": "It enables bidirectional flows of energy with two-way communication and control."
+            },
+            {
+              "id": "D",
+              "text": "Energy generation must occur only at centralized power plants."
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The lecture describes a smart grid as a modernized grid that supports bidirectional energy flow and two-way communication and control, unlike the traditional grid's one-directional operation.",
+          "lecture_reference": "Lecture 51 (Smart Grid - Part I, slide 3)"
+        },
+        {
+          "id": "w11-q02",
+          "question_type": "MCQ",
+          "question": "What is the role of a smart meter in a smart home?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It generates electricity from renewable energy sources."
+            },
+            {
+              "id": "B",
+              "text": "It provides the Smart Grid interface between the consumer and the energy service provider."
+            },
+            {
+              "id": "C",
+              "text": "It replaces the home energy management system."
+            },
+            {
+              "id": "D",
+              "text": "It operates only as a one-way energy meter without information exchange."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Smart meters operate digitally and provide the interface for automated information exchange between the consumer side and the energy service provider.",
+          "lecture_reference": "Lecture 51 (Smart Grid - Part I, slide 14)"
+        },
+        {
+          "id": "w11-q03",
+          "question_type": "MCQ",
+          "question": "Under Time-of-Use pricing, when are consumers encouraged to operate smart appliances to reduce their energy cost?",
+          "options": [
+            {
+              "id": "A",
+              "text": "During off-peak hours."
+            },
+            {
+              "id": "B",
+              "text": "Only during on-peak hours."
+            },
+            {
+              "id": "C",
+              "text": "Only when the grid has a blackout."
+            },
+            {
+              "id": "D",
+              "text": "At a fixed time independent of the grid load."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Time-of-Use pricing encourages consumers to shift energy consumption to off-peak periods, when grid load is lower and the price of energy is lower.",
+          "lecture_reference": "Lecture 51 (Smart Grid - Part I, slide 20)"
+        },
+        {
+          "id": "w11-q04",
+          "question_type": "MCQ",
+          "question": "In net metering, the consumer's final bill depends on which two energy flows?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Reactive power and communication traffic."
+            },
+            {
+              "id": "B",
+              "text": "Only the energy generated at centralized power plants."
+            },
+            {
+              "id": "C",
+              "text": "Only the energy stored in the consumer's battery."
+            },
+            {
+              "id": "D",
+              "text": "Energy inflow from the grid and energy outflow from the consumer to the grid."
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The lecture states that net-metering bills depend on both the energy received by the consumer from the grid and the excess energy supplied by the consumer back to the grid.",
+          "lecture_reference": "Lecture 51 (Smart Grid - Part I, slide 21)"
+        },
+        {
+          "id": "w11-q05",
+          "question_type": "MCQ",
+          "question": "Which device is used in a smart grid operation center to sample voltage and current for monitoring the transmission system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phasor Measurement Unit (PMU)."
+            },
+            {
+              "id": "B",
+              "text": "Data Aggregator Unit (DAU)."
+            },
+            {
+              "id": "C",
+              "text": "Smart appliance controller."
+            },
+            {
+              "id": "D",
+              "text": "Universal Power Line Bus."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A PMU samples voltage and current at its installed location. Multiple PMUs form a phasor network whose information can be analyzed by a centralized SCADA system.",
+          "lecture_reference": "Lecture 52 (Smart Grid - Part II, slide 3)"
+        },
+        {
+          "id": "w11-q06",
+          "question_type": "MCQ",
+          "question": "Which of the following is a function of distribution intelligence in the smart grid?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Preventing all use of smart meters."
+            },
+            {
+              "id": "B",
+              "text": "Identifying the source of a power outage and supporting automatic power-flow restoration."
+            },
+            {
+              "id": "C",
+              "text": "Restricting the grid to one-way communication."
+            },
+            {
+              "id": "D",
+              "text": "Removing protection and control from feeder lines."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Distribution intelligence uses smart IoT devices and smart meters to identify outage sources, support automated switching, optimize real and reactive power, and protect feeder lines.",
+          "lecture_reference": "Lecture 52 (Smart Grid - Part II, slide 5)"
+        },
+        {
+          "id": "w11-q07",
+          "question_type": "MCQ",
+          "question": "In smart grid communication, what does a gateway connect?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Closely located smart meters to Data Aggregator Units (DAUs)."
+            },
+            {
+              "id": "B",
+              "text": "Only power plants directly to home appliances."
+            },
+            {
+              "id": "C",
+              "text": "PMUs directly to plug-in electric vehicles."
+            },
+            {
+              "id": "D",
+              "text": "Renewable generators directly to SCADA without intermediate communication."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The lecture explains that a gateway connects a group of closely located smart meters and acts as the communication link between those smart meters and the DAUs.",
+          "lecture_reference": "Lecture 52 (Smart Grid - Part II, slide 11)"
+        },
+        {
+          "id": "w11-q08",
+          "question_type": "MCQ",
+          "question": "Which type of attack compromises the availability of smart grid components or information by making them inaccessible when needed?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Net metering attack."
+            },
+            {
+              "id": "B",
+              "text": "Time synchronization attack."
+            },
+            {
+              "id": "C",
+              "text": "Data visualization attack."
+            },
+            {
+              "id": "D",
+              "text": "Denial of Service (DoS) attack."
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The lecture identifies attacks that compromise availability as Denial of Service attacks. Such attacks may block key signals and affect grid stability and observability.",
+          "lecture_reference": "Lecture 52 (Smart Grid - Part II, slide 17)"
+        },
+        {
+          "id": "w11-q09",
+          "question_type": "MCQ",
+          "question": "How is the Industrial Internet of Things (IIoT) described in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "An application of IoT in industries that links automation systems with enterprise, planning, and product lifecycle."
+            },
+            {
+              "id": "B",
+              "text": "A consumer-only network for home entertainment devices."
+            },
+            {
+              "id": "C",
+              "text": "A replacement for all industrial automation without networking."
+            },
+            {
+              "id": "D",
+              "text": "A system used only for storing data without machine communication."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "IIoT applies IoT concepts to industrial systems and connects automation with enterprise functions, planning, and product lifecycle activities.",
+          "lecture_reference": "Lecture 53 (Industrial Internet of Things - Part I, slide 3)"
+        },
+        {
+          "id": "w11-q10",
+          "question_type": "MCQ",
+          "question": "Which approach does the lecture associate with IIoT for adapting existing industrial systems?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Disconnect and isolate."
+            },
+            {
+              "id": "B",
+              "text": "Rip and replace."
+            },
+            {
+              "id": "C",
+              "text": "Wrap and re-use."
+            },
+            {
+              "id": "D",
+              "text": "Remove and discard."
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The lecture states that IIoT is based on a 'wrap and re-use' approach rather than a 'rip and replace' approach, allowing existing industrial assets to be integrated.",
+          "lecture_reference": "Lecture 53 (Industrial Internet of Things - Part I, slide 6)"
+        },
+        {
+          "id": "w11-q11",
+          "question_type": "MCQ",
+          "question": "According to the lecture, which technology is identified as the key enabling technology for vehicle-to-vehicle and vehicle-to-road communications in Intelligent Transportation Systems?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Universal Power Line Bus."
+            },
+            {
+              "id": "B",
+              "text": "Hadoop Distributed File System (HDFS)."
+            },
+            {
+              "id": "C",
+              "text": "Supervisory Control and Data Acquisition (SCADA)."
+            },
+            {
+              "id": "D",
+              "text": "Dedicated Short-Range Communications (DSRC)."
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The lecture identifies DSRC as the key enabling technology for V2V and V2R communications in connected transportation systems.",
+          "lecture_reference": "Lecture 54 (Industrial Internet of Things - Part II, slide 5)"
+        },
+        {
+          "id": "w11-q12",
+          "question_type": "MCQ",
+          "question": "In IIoT-based mining applications, which environmental parameters can be monitored using wireless sensor networks?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Air quality, poisonous gases, and oxygen level inside mines."
+            },
+            {
+              "id": "B",
+              "text": "Only the billing amount of mine workers."
+            },
+            {
+              "id": "C",
+              "text": "Only the color of mining equipment."
+            },
+            {
+              "id": "D",
+              "text": "Only the internet browsing history of operators."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "For mining safety, the lecture describes the use of RFID, Wi-Fi, and other wireless technologies for early warning, air-quality monitoring, poisonous-gas detection, and oxygen-level monitoring.",
+          "lecture_reference": "Lecture 54 (Industrial Internet of Things - Part II, slide 7)"
+        },
+        {
+          "id": "w11-q13",
+          "question_type": "MCQ",
+          "question": "Which Big Data characteristic refers to biases, noise, and abnormality in data?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Value."
+            },
+            {
+              "id": "B",
+              "text": "Variability."
+            },
+            {
+              "id": "C",
+              "text": "Veracity."
+            },
+            {
+              "id": "D",
+              "text": "Volume."
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The lecture defines veracity in terms of bias, noise, and abnormality in data and emphasizes its importance for automated decision-making and machine learning.",
+          "lecture_reference": "Lecture 55 (Data Handling and Analytics - Part I, slide 9)"
+        },
+        {
+          "id": "w11-q14",
+          "question_type": "MCQ",
+          "question": "During data pre-processing, what is the purpose of redundancy mitigation?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To prevent data from being collected."
+            },
+            {
+              "id": "B",
+              "text": "To intentionally duplicate every data item."
+            },
+            {
+              "id": "C",
+              "text": "To convert all structured data into images."
+            },
+            {
+              "id": "D",
+              "text": "To eliminate repeated data through detection, filtering, and compression."
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Redundancy mitigation removes repeated data using detection, filtering, and compression, helping avoid unnecessary transmission and storage.",
+          "lecture_reference": "Lecture 55 (Data Handling and Analytics - Part I, slide 18)"
+        },
+        {
+          "id": "w11-q15",
+          "question_type": "MCQ",
+          "question": "In Hadoop Distributed File System (HDFS), which node stores the actual data blocks?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Datanode."
+            },
+            {
+              "id": "B",
+              "text": "Namenode."
+            },
+            {
+              "id": "C",
+              "text": "Job Tracker."
+            },
+            {
+              "id": "D",
+              "text": "YARN Resource Negotiator only."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The Namenode maintains filesystem metadata, while Datanodes store the actual data. HDFS divides files into blocks and replicates those blocks across Datanodes.",
+          "lecture_reference": "Lecture 55 (Data Handling and Analytics - Part I, slide 23)"
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "title": "Assignment - Week 12",
+      "question_count": 15,
+      "total_marks": 15,
+      "questions": [
+        {
+          "id": "w12-q01",
+          "question_type": "MCQ",
+          "question": "Which type of data analysis is used for data that is categorical in nature?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Qualitative analysis"
+            },
+            {
+              "id": "B",
+              "text": "Quantitative analysis"
+            },
+            {
+              "id": "C",
+              "text": "Regression analysis"
+            },
+            {
+              "id": "D",
+              "text": "Analysis of variance"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Qualitative analysis deals with categorical data, whereas quantitative analysis is used for numerical data.",
+          "lecture_reference": "Lecture 56 (Data Handling and Analytics - Part II, slide 3)"
+        },
+        {
+          "id": "w12-q02",
+          "question_type": "MCQ",
+          "question": "According to the lecture, when is a statistical model classified as a complete model?",
+          "options": [
+            {
+              "id": "A",
+              "text": "When the number of variables equals the number of equations"
+            },
+            {
+              "id": "B",
+              "text": "When the model contains no variables"
+            },
+            {
+              "id": "C",
+              "text": "When the number of variables is always greater than the number of equations"
+            },
+            {
+              "id": "D",
+              "text": "When only categorical data are used"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "A complete statistical model has the same number of variables as equations. If these numbers do not match, the model is incomplete.",
+          "lecture_reference": "Lecture 56 (Data Handling and Analytics - Part II, slide 9)"
+        },
+        {
+          "id": "w12-q03",
+          "question_type": "MCQ",
+          "question": "Analysis of Variance (ANOVA) is best applied when which of the following are to be compared?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Only a single observation"
+            },
+            {
+              "id": "B",
+              "text": "More than two populations or samples"
+            },
+            {
+              "id": "C",
+              "text": "Only non-numerical labels without any response variable"
+            },
+            {
+              "id": "D",
+              "text": "Only identical copies of the same observation"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "ANOVA is introduced as a parametric statistical technique for comparing datasets and is especially useful when more than two populations or samples are being compared.",
+          "lecture_reference": "Lecture 56 (Data Handling and Analytics - Part II, slide 11)"
+        },
+        {
+          "id": "w12-q04",
+          "question_type": "MCQ",
+          "question": "What does Pearson's correlation coefficient (r) measure?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The number of equations in a statistical model"
+            },
+            {
+              "id": "B",
+              "text": "The maximum value in a dataset"
+            },
+            {
+              "id": "C",
+              "text": "The strength of association between two variables"
+            },
+            {
+              "id": "D",
+              "text": "The sample size of an experiment"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Pearson's correlation coefficient is used to measure the strength of association between two quantitative, continuous variables.",
+          "lecture_reference": "Lecture 56 (Data Handling and Analytics - Part II, slide 18)"
+        },
+        {
+          "id": "w12-q05",
+          "question_type": "MCQ",
+          "question": "What is a primary objective of the AgriSens smart water management system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Restricting irrigation control to manual operation only"
+            },
+            {
+              "id": "B",
+              "text": "Increasing irrigation water use regardless of soil condition"
+            },
+            {
+              "id": "C",
+              "text": "Removing all sensors from agricultural fields"
+            },
+            {
+              "id": "D",
+              "text": "Achieving more crop yield with less water"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "AgriSens aims to improve water management by using less water while maintaining or improving crop yield, along with automatic irrigation and remote monitoring.",
+          "lecture_reference": "Lecture 57 (Case Study: Agriculture, slide 4)"
+        },
+        {
+          "id": "w12-q06",
+          "question_type": "MCQ",
+          "question": "Which set correctly represents the three layers of the proposed AgriSens architecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Physical layer; transport layer; presentation layer"
+            },
+            {
+              "id": "B",
+              "text": "Sensing and actuating layer; processing, storage and service layer; application layer"
+            },
+            {
+              "id": "C",
+              "text": "User layer; billing layer; routing layer"
+            },
+            {
+              "id": "D",
+              "text": "Sensor layer; firewall layer; operating-system layer"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The proposed AgriSens architecture is organized into a sensing and actuating layer, a processing, storage and service layer, and an application layer.",
+          "lecture_reference": "Lecture 57 (Case Study: Agriculture, slide 5)"
+        },
+        {
+          "id": "w12-q07",
+          "question_type": "MCQ",
+          "question": "Which component is included in the integrated design of an AgriSens sensor node?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Meter data management system for smart grids"
+            },
+            {
+              "id": "B",
+              "text": "Power management unit"
+            },
+            {
+              "id": "C",
+              "text": "Phasor measurement unit"
+            },
+            {
+              "id": "D",
+              "text": "Hadoop Namenode"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The AgriSens sensor node contains sensors and actuators, a processing and memory unit, a wireless communication unit, and a power management unit.",
+          "lecture_reference": "Lecture 57 (Case Study: Agriculture, slide 8)"
+        },
+        {
+          "id": "w12-q08",
+          "question_type": "MCQ",
+          "question": "What is the function of the multi-user server in the AgriSens remote-server design?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It supplies electrical power to the sensor nodes"
+            },
+            {
+              "id": "B",
+              "text": "It measures soil moisture directly in the field"
+            },
+            {
+              "id": "C",
+              "text": "It sends field information to the farmer's mobile phone using SMS and executes farmer queries and control messages"
+            },
+            {
+              "id": "D",
+              "text": "It replaces all gateways with wired links"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The multi-user server communicates field information to farmers through SMS and also processes farmer queries and control commands.",
+          "lecture_reference": "Lecture 57 (Case Study: Agriculture, slide 10)"
+        },
+        {
+          "id": "w12-q09",
+          "question_type": "MCQ",
+          "question": "In the IoT healthcare architecture discussed in the lecture, which layer contains smartphones and tablets used as data aggregators?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Physical power layer"
+            },
+            {
+              "id": "B",
+              "text": "Sensing layer"
+            },
+            {
+              "id": "C",
+              "text": "Cloud platform"
+            },
+            {
+              "id": "D",
+              "text": "Aggregated layer"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The aggregated layer collects data from sensing-layer devices. Smartphones and tablets are given as examples of aggregators.",
+          "lecture_reference": "Lecture 58 (Case Study: Healthcare, slide 3)"
+        },
+        {
+          "id": "w12-q10",
+          "question_type": "MCQ",
+          "question": "Which of the following is an example of preventive care enabled by IoT healthcare?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Fall detection for senior citizens"
+            },
+            {
+              "id": "B",
+              "text": "Disabling emergency alerts"
+            },
+            {
+              "id": "C",
+              "text": "Removing physiological sensors from patients"
+            },
+            {
+              "id": "D",
+              "text": "Storing only paper-based medical records"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The lecture presents fall detection, emergency situation detection, and early anomaly detection as examples of preventive care using IoT healthcare.",
+          "lecture_reference": "Lecture 58 (Case Study: Healthcare, slide 8)"
+        },
+        {
+          "id": "w12-q11",
+          "question_type": "MCQ",
+          "question": "What is an advantage of continuous activity monitoring?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It requires all sensor data to be discarded immediately"
+            },
+            {
+              "id": "B",
+              "text": "It prevents any long-term observation"
+            },
+            {
+              "id": "C",
+              "text": "It enables daily observation of human behavior and repetitive activity patterns"
+            },
+            {
+              "id": "D",
+              "text": "It can operate only with cameras"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Continuous monitoring helps observe daily behavior over long periods and identify repetitive patterns that can improve the reliability of activity recognition.",
+          "lecture_reference": "Lecture 59 (Activity Monitoring - Part I, slide 5)"
+        },
+        {
+          "id": "w12-q12",
+          "question_type": "MCQ",
+          "question": "Which type of data can be analyzed using the deep-learning-based approach described in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sensor data, images, and videos"
+            },
+            {
+              "id": "B",
+              "text": "Images only"
+            },
+            {
+              "id": "C",
+              "text": "Text labels only"
+            },
+            {
+              "id": "D",
+              "text": "Sensor data only and never images or videos"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The lecture states that deep-learning-based analysis can be applied to ordinary sensor data as well as image and video data.",
+          "lecture_reference": "Lecture 59 (Activity Monitoring - Part I, slide 8)"
+        },
+        {
+          "id": "w12-q13",
+          "question_type": "MCQ",
+          "question": "Processing activity-monitoring sensor data directly on the device is referred to as which approach?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Data-aggregator selection approach"
+            },
+            {
+              "id": "B",
+              "text": "Network-only approach"
+            },
+            {
+              "id": "C",
+              "text": "Cloud replication approach"
+            },
+            {
+              "id": "D",
+              "text": "In-place approach"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In the in-place approach, activity data are processed on the device itself. This is generally power intensive but does not require a network connection for the processing task.",
+          "lecture_reference": "Lecture 59 (Activity Monitoring - Part I, slide 9)"
+        },
+        {
+          "id": "w12-q14",
+          "question_type": "MCQ",
+          "question": "What are the three basic elements used in the smartphone-based activity-monitoring demonstration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A soil-moisture sensor, a pump, and a paddy field"
+            },
+            {
+              "id": "B",
+              "text": "A smart meter, a PMU, and a power plant"
+            },
+            {
+              "id": "C",
+              "text": "A smartphone, a network, and a remote server"
+            },
+            {
+              "id": "D",
+              "text": "A Hadoop Namenode, Datanode, and Job Tracker"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The demonstration uses a smartphone to generate sensor data, a network to carry the data, and a remote server to receive and process or visualize it.",
+          "lecture_reference": "Lecture 60 (Activity Monitoring - Part II)"
+        },
+        {
+          "id": "w12-q15",
+          "question_type": "MCQ",
+          "question": "Which sensor values are specifically logged in the activity-monitoring demonstration described in the lecture?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Accelerometer values"
+            },
+            {
+              "id": "B",
+              "text": "Soil-moisture values"
+            },
+            {
+              "id": "C",
+              "text": "Smart-grid voltage phasors"
+            },
+            {
+              "id": "D",
+              "text": "Water-level values"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "For the demonstration, the smartphone transmits accelerometer readings to the remote server, where the data are continuously logged.",
+          "lecture_reference": "Lecture 60 (Activity Monitoring - Part II)"
+        }
+      ]
+    }
+  ],
+  "total_weeks": 12,
+  "total_questions": 180
+}

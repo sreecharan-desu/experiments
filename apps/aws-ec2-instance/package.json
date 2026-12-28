@@ -1,0 +1,30 @@
+{
+  "name": "aws-ec2-instance",
+  "version": "1.0.0",
+  "description": "Minimal Express app for practicing Node deployment on AWS EC2",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sreecharan-desu/aws-ec2-instance.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sreecharan-desu/aws-ec2-instance/issues"
+  },
+  "homepage": "https://github.com/sreecharan-desu/aws-ec2-instance#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

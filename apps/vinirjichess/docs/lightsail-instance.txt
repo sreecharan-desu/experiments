@@ -1,0 +1,18 @@
+name=vinirjichess-ws
+region=ap-south-1
+ip=15.252.168.36
+bundle=small_3_1
+blueprint=ubuntu_24_04
+ws_url=https://ws.vinirjichess.org
+ws_fallback=https://15.252.168.36.sslip.io
+ws_direct=http://15.252.168.36:3001
+created_or_checked=2026-08-18T16:19:53.000Z
+
+Live Socket.IO sits behind Caddy on 443 (Let's Encrypt).
+Hostnames: ws.vinirjichess.org and 15.252.168.36.sslip.io
+systemd: vinirjichess-ws
+Redeploy: git push to main (server/**) or npm run lightsail:deploy
+
+DNS (Namecheap BasicDNS for vinirjichess.org):
+  A  ws  15.252.168.36
+Then set Vercel NEXT_PUBLIC_WS_URL=https://ws.vinirjichess.org

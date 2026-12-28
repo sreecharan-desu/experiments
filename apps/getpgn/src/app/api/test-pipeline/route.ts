@@ -1,0 +1,267 @@
+import { NextRequest, NextResponse } from 'next/server';
+import { GoogleGenAI } from '@google/genai';
+import sharp from 'sharp';
+import { requireVerifiedUser } from '@/lib/requireAuth';
+import { validateChessMoves } from '@/lib/chess-validator';
+import { normalizeExtractedMoves } from '@/lib/extractedNotation';
+import {
+  getScanUsage,
+  reserveScanForUser,
+  rollbackScanReservation,
+  type ScanReservation,
+} from '@/lib/scanLimits';
+import { isDevRouteAllowed, devRouteBlockedResponse } from '@/lib/security';
+import { rateLimitByIp } from '@/lib/rateLimit';
+import {
+  EXTRACTION_SYSTEM_PROMPT,
+  EXTRACTION_USER_MESSAGE,
+} from '@/lib/extractionPrompt';
+
+// ─── Image Compression ────────────────────────────────────────────────────────
+const MAX_WIDTH = 1200;
+const MAX_HEIGHT = 1600;
+const JPEG_QUALITY = 85;
+
+async function compressImage(buffer: Buffer): Promise<{ data: Buffer; mimeType: string }> {
+  try {
+    const metadata = await sharp(buffer).metadata();
+    const { width = 0, height = 0 } = metadata;
+    const needsResize = width > MAX_WIDTH || height > MAX_HEIGHT;
+    const resizeOptions = needsResize
+      ? { width: MAX_WIDTH, height: MAX_HEIGHT, fit: 'inside' as const }
+      : undefined;
+    const compressed = await sharp(buffer)
+      .resize(resizeOptions)
+      .jpeg({ quality: JPEG_QUALITY, mozjpeg: true })
+      .toBuffer();
+    return { data: compressed, mimeType: 'image/jpeg' };
+  } catch {
+    return { data: buffer, mimeType: 'image/jpeg' };
+  }
+}
+
+// ─── API Route ────────────────────────────────────────────────────────────────
+export async function POST(req: NextRequest) {
+  if (!isDevRouteAllowed()) return devRouteBlockedResponse();
+
+  const limited = rateLimitByIp(req, 'test-pipeline', 20, 60 * 60_000);
+  if (limited) return limited;
+
+  const apiStartTime = Date.now();
+  let reservation: ScanReservation | null = null;
+
+  try {
+    const auth = await requireVerifiedUser();
+    if (!auth.ok) return auth.response;
+    const user = auth.user;
+
+    const reserved = await reserveScanForUser(user);
+    if (!reserved.ok) return reserved.response;
+    reservation = reserved.reservation;
+
+    const usage = getScanUsage(user);
+
+    const apiKey = process.env.AI_API_KEY;
+    if (!apiKey) {
+      await rollbackScanReservation(reservation);
+      reservation = null;
+      return NextResponse.json(
+        { error: 'AI extraction is not configured.' },
+        { status: 503 },
+      );
+    }
+
+    const formData = await req.formData();
+    const file = formData.get('file') as File | null;
+    if (!file) {
+      await rollbackScanReservation(reservation);
+      reservation = null;
+      return NextResponse.json({ error: 'No file uploaded.' }, { status: 400 });
+    }
+
+    const rawBuffer = Buffer.from(await file.arrayBuffer());
+    const { data: imageBuffer, mimeType } = await compressImage(rawBuffer);
+    const base64Data = imageBuffer.toString('base64');
+
+    const ai = new GoogleGenAI({ apiKey });
+
+    const systemPrompt = `${EXTRACTION_SYSTEM_PROMPT}
+
+Also include uncertain_moves when confidence < 0.75:
+"uncertain_moves": [{"move_number": 5, "player": "white", "notation": "Bb5", "reason": "handwriting unclear"}]`;
+
+    const aiStartTime = Date.now();
+    const modelName = process.env.AI_MODEL_NAME || ['ge', 'mi', 'ni', '-2.5-flash-lite'].join('');
+    const response = await ai.models.generateContent({
+      model: modelName,
+      contents: [
+        {
+          role: 'user',
+          parts: [
+            { inlineData: { data: base64Data, mimeType } },
+            { text: EXTRACTION_USER_MESSAGE },
+          ],
+        },
+      ],
+      config: {
+        systemInstruction: systemPrompt,
+        responseMimeType: 'application/json',
+        responseSchema: {
+          type: 'object',
+          properties: {
+            moves: {
+              type: 'array',
+              items: {
+                type: 'object',
+                properties: {
+                  move_number: { type: 'integer' },
+                  white: { type: 'string' },
+                  black: { type: 'string' },
+                },
+                required: ['move_number', 'white', 'black'],
+              },
+            },
+            uncertain_moves: {
+              type: 'array',
+              items: {
+                type: 'object',
+                properties: {
+                  move_number: { type: 'integer' },
+                  player: { type: 'string' },
+                  notation: { type: 'string' },
+                  reason: { type: 'string' },
+                },
+                required: ['move_number', 'player', 'notation', 'reason'],
+              },
+            },
+          },
+          required: ['moves', 'uncertain_moves'],
+        },
+        temperature: 0.0,
+      },
+    });
+
+    const aiTimeMs = Date.now() - aiStartTime;
+    const responseText = response.text;
+    if (!responseText) {
+      await rollbackScanReservation(reservation);
+      reservation = null;
+      return NextResponse.json({ error: 'AI returned empty content.' }, { status: 500 });
+    }
+
+    const parsedData = JSON.parse(responseText);
+    const rawMovesList = parsedData.moves || [];
+    const uncertainList = parsedData.uncertain_moves || [];
+
+    interface ExtractedMove {
+      move_number: number;
+      white: string;
+      black: string;
+    }
+
+    const validatorPayload = {
+      moves: (rawMovesList as ExtractedMove[]).map((m) => ({
+        moveNumber: m.move_number,
+        white: m.white,
+        black: m.black,
+      })),
+    };
+
+    const validatorResult = validateChessMoves(
+      normalizeExtractedMoves(validatorPayload.moves),
+      { strictRecovery: true },
+    );
+
+    let movesDetected = 0;
+    let legalMovesCount = 0;
+    let appliedMovesCount = 0;
+
+    const illegalMoves: Array<{
+      move_number: number;
+      player: 'white' | 'black';
+      notation: string;
+      reason: string;
+    }> = [];
+
+    const recoveredMoves: Array<{
+      move_number: number;
+      player: 'white' | 'black';
+      notation: string;
+      applied_as: string;
+    }> = [];
+
+    const validatedTurns = validatorResult.moves || [];
+    for (const turn of validatedTurns) {
+      const moveNum = turn.moveNumber;
+
+      for (const player of ['white', 'black'] as const) {
+        const ply = turn[player];
+        if (!ply || !ply.original) continue;
+
+        const orig = ply.original.trim();
+        const isResult = ['1-0', '0-1', '1/2-1/2', '½-½', '*'].includes(orig);
+        if (isResult) continue;
+
+        movesDetected++;
+        const status = ply.status;
+        const san = ply.san;
+
+        if (status === 'valid') {
+          legalMovesCount++;
+          appliedMovesCount++;
+        } else if (status === 'ambiguous' || (status === 'illegal' && san !== null)) {
+          appliedMovesCount++;
+          recoveredMoves.push({
+            move_number: moveNum,
+            player: player,
+            notation: orig,
+            applied_as: san!,
+          });
+        } else if (status === 'illegal' && san === null) {
+          illegalMoves.push({
+            move_number: moveNum,
+            player: player,
+            notation: orig,
+            reason:
+              ply.suggestions && ply.suggestions.length > 0
+                ? `Illegal move. Suggestions: ${ply.suggestions.join(', ')}`
+                : 'Illegal move (no recovery suggestions found).',
+          });
+        }
+      }
+    }
+
+    const totalTimeMs = Date.now() - apiStartTime;
+    const generatedPgn = validatorResult.pgn || '';
+    const hasIllegal = illegalMoves.length > 0;
+    const hasRecovered = recoveredMoves.length > 0;
+    const pgnIsPartial = hasIllegal && !hasRecovered && appliedMovesCount < movesDetected;
+    const pgnHasRecoveries = hasRecovered;
+
+    reservation = null;
+
+    return NextResponse.json({
+      processing_time_ms: totalTimeMs,
+      ai_time_ms: aiTimeMs,
+      moves_detected: movesDetected,
+      legal_moves_count: legalMovesCount,
+      recovered_moves_count: recoveredMoves.length,
+      applied_moves_count: appliedMovesCount,
+      illegal_moves: illegalMoves,
+      recovered_moves: recoveredMoves,
+      uncertain_moves: uncertainList,
+      generated_pgn: generatedPgn,
+      pgn_is_partial: pgnIsPartial,
+      pgn_has_recoveries: pgnHasRecoveries,
+      moves: rawMovesList,
+      scan_count: usage.used + 1,
+    });
+  } catch (error) {
+    if (reservation) {
+      await rollbackScanReservation(reservation);
+    }
+    const err = error as Error;
+    console.error('Test pipeline error:', err);
+    return NextResponse.json({ error: err.message || 'Server error' }, { status: 500 });
+  }
+}

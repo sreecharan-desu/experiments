@@ -1,0 +1,43 @@
+services:
+  dynamodb-local:
+    command: "-jar DynamoDBLocal.jar -sharedDb -dbPath ./data"
+    image: "amazon/dynamodb-local:latest"
+    container_name: dynamodb-local
+    ports:
+      - "7777:8000"
+    volumes:
+      - "./docker/dynamodb:/home/dynamodblocal/data"
+    working_dir: /home/dynamodblocal
+
+  # Authoritative live game server for tournament play
+  ws:
+    build:
+      context: .
+      dockerfile: Dockerfile.ws
+    container_name: vinirjichess-ws
+    ports:
+      - "3001:3001"
+    environment:
+      - WS_PORT=3001
+      - WS_ALLOWED_ORIGINS=${WS_ALLOWED_ORIGINS:-http://localhost:3000}
+      - AWS_REGION=${AWS_REGION:-us-east-1}
+      - DDB_ENDPOINT=http://dynamodb-local:8000
+      - DDB_USERS_TABLE=${DDB_USERS_TABLE:-Users}
+      - DDB_GAMES_TABLE=${DDB_GAMES_TABLE:-Games}
+      - DDB_TOURNAMENT_ENTRIES_TABLE=${DDB_TOURNAMENT_ENTRIES_TABLE:-TournamentEntries}
+      - DDB_TOURNAMENT_PAIRINGS_TABLE=${DDB_TOURNAMENT_PAIRINGS_TABLE:-TournamentPairings}
+      - NEXT_PUBLIC_FIREBASE_PROJECT_ID=${NEXT_PUBLIC_FIREBASE_PROJECT_ID:-}
+      - FIREBASE_SERVICE_ACCOUNT=${FIREBASE_SERVICE_ACCOUNT:-}
+    depends_on:
+      - dynamodb-local
+
+  # Optional: A GUI to view your local DynamoDB tables
+  dynamodb-admin:
+    image: aaronshaf/dynamodb-admin
+    container_name: dynamodb-admin
+    ports:
+      - "8001:8001"
+    environment:
+      - DYNAMO_ENDPOINT=http://dynamodb-local:8000
+    depends_on:
+      - dynamodb-local

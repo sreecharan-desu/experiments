@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>country</title>
+    <script>
+      (() => {
+        const saved = localStorage.theme;
+        const dark =
+          saved === "dark" ||
+          (saved !== "light" &&
+            matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+    <style>
+      :root {
+        --text: #18181b;
+        --muted: #52525b;
+        --meta: #71717a;
+        --line: rgba(228, 228, 231, 0.8);
+        --underline: #d4d4d8;
+        --bg: #fff;
+        --ok: #16a34a;
+        --err: #dc2626;
+        --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      [data-theme="dark"] {
+        --text: #fafafa;
+        --muted: #a1a1aa;
+        --meta: #71717a;
+        --line: rgba(39, 39, 42, 0.9);
+        --underline: rgba(255, 255, 255, 0.3);
+        --bg: #09090b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: 2.5rem 1.25rem 4rem;
+        background: var(--bg);
+        color: var(--text);
+        font: 15px/1.65 ui-sans-serif, system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      @media (min-width: 640px) {
+        body {
+          font-size: 18px;
+          line-height: 1.75;
+        }
+      }
+
+      .shell {
+        width: 100%;
+        max-width: 36rem;
+        margin: 0 auto;
+        animation: rise 0.5s var(--ease);
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+
+      h1 {
+        margin: 0 0 2rem;
+        font-size: 1.875rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        line-height: 1.15;
+        text-transform: lowercase;
+      }
+
+      @media (min-width: 640px) {
+        h1 {
+          font-size: 2.5rem;
+        }
+      }
+
+      .rows {
+        border-top: 1px solid var(--line);
+      }
+
+      .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1.5rem;
+        padding: 1rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .meta {
+        font-size: 13px;
+        color: var(--meta);
+        text-transform: lowercase;
+      }
+
+      @media (min-width: 640px) {
+        .meta {
+          font-size: 15px;
+        }
+      }
+
+      .value {
+        font-weight: 600;
+        color: var(--text);
+        text-transform: lowercase;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .value.loading {
+        color: var(--meta);
+        font-weight: 400;
+        animation: pulse 1.2s ease infinite;
+      }
+
+      @keyframes pulse {
+        50% {
+          opacity: 0.4;
+        }
+      }
+
+      .actions {
+        margin-top: 2.5rem;
+      }
+
+      .link-btn {
+        border: 0;
+        background: none;
+        padding: 0;
+        font: inherit;
+        color: var(--muted);
+        text-transform: lowercase;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-color: var(--underline);
+        cursor: pointer;
+        transition: color 0.2s var(--ease), text-decoration-color 0.2s var(--ease);
+      }
+
+      .link-btn:hover {
+        color: var(--text);
+        text-decoration-color: var(--muted);
+      }
+
+      .panel {
+        margin-top: 2.5rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--line);
+        animation: rise 0.35s var(--ease);
+      }
+
+      .panel-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 1.5rem;
+      }
+
+      .panel-head h2 {
+        margin: 0;
+        font-size: 1.125rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        text-transform: lowercase;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-size: 13px;
+        color: var(--meta);
+        text-transform: lowercase;
+      }
+
+      input {
+        width: 100%;
+        padding: 0.65rem 0;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+        background: transparent;
+        color: var(--text);
+        font: inherit;
+        text-transform: lowercase;
+        transition: border-color 0.2s var(--ease);
+      }
+
+      input:focus {
+        outline: none;
+        border-bottom-color: var(--muted);
+      }
+
+      input::placeholder {
+        color: var(--meta);
+        opacity: 0.7;
+      }
+
+      .field + .field {
+        margin-top: 1.25rem;
+      }
+
+      .submit {
+        margin-top: 1.75rem;
+        border: 0;
+        background: none;
+        padding: 0;
+        font: inherit;
+        color: var(--text);
+        text-transform: lowercase;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-color: var(--underline);
+        cursor: pointer;
+        transition: text-decoration-color 0.2s var(--ease);
+      }
+
+      .submit:hover:not(:disabled) {
+        text-decoration-color: var(--text);
+      }
+
+      .submit:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+      }
+
+      .msg {
+        margin-top: 1rem;
+        min-height: 1.25rem;
+        font-size: 13px;
+        color: var(--meta);
+        text-transform: lowercase;
+      }
+
+      @media (min-width: 640px) {
+        .msg {
+          font-size: 15px;
+        }
+      }
+
+      .msg.ok {
+        color: var(--ok);
+      }
+
+      .msg.err {
+        color: var(--err);
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      #otp {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 1.05em;
+        letter-spacing: 0.2em;
+        text-align: left;
+        font-variant-numeric: tabular-nums;
+      }
+
+      #domain {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.95em;
+      }
+
+      .theme {
+        position: fixed;
+        top: 1.25rem;
+        right: 1.25rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.25rem;
+        height: 2.25rem;
+        border: 0;
+        border-radius: 999px;
+        background: transparent;
+        color: var(--meta);
+        cursor: pointer;
+        transition:
+          color 0.3s var(--ease),
+          background-color 0.3s var(--ease),
+          transform 0.3s var(--ease);
+      }
+
+      .theme:hover {
+        color: var(--text);
+        background: rgba(228, 228, 231, 0.45);
+        transform: translateY(-1px);
+      }
+
+      [data-theme="dark"] .theme:hover {
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .theme svg {
+        width: 1.1rem;
+        height: 1.1rem;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 1.5;
+      }
+
+      .theme .icon-sun {
+        display: none;
+      }
+
+      [data-theme="dark"] .theme .icon-moon {
+        display: none;
+      }
+
+      [data-theme="dark"] .theme .icon-sun {
+        display: block;
+      }
+
+      .site-footer {
+        margin-top: 4rem;
+        padding-top: 0;
+      }
+
+      .site-footer p {
+        margin: 0;
+        font-size: 15px;
+        color: var(--muted);
+        text-transform: lowercase;
+        line-height: 1.75;
+      }
+
+      @media (min-width: 640px) {
+        .site-footer p {
+          font-size: 18px;
+        }
+      }
+
+      .site-footer a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-color: var(--underline);
+        transition: text-decoration-color 0.2s var(--ease);
+      }
+
+      .site-footer a:hover {
+        text-decoration-color: var(--text);
+      }
+
+      .heart {
+        display: inline-block;
+        margin: 0 0.2em;
+        color: #f43f5e;
+        vertical-align: -0.05em;
+        animation: heart-pulse 1.4s var(--ease) infinite;
+      }
+
+      @keyframes heart-pulse {
+        0%,
+        100% {
+          transform: scale(1);
+          opacity: 0.85;
+        }
+        50% {
+          transform: scale(1.18);
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <button class="theme" id="themeBtn" type="button" aria-label="toggle theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+      </svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+      </svg>
+    </button>
+    <main class="shell">
+      <section id="home">
+        <h1>where am i</h1>
+        <div class="rows">
+          <div class="row">
+            <span class="meta">country</span>
+            <span class="value loading" id="country">--</span>
+          </div>
+          <div class="row">
+            <span class="meta">domain</span>
+            <span class="value loading" id="domain">--</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="link-btn" id="verifyBtn" type="button">verify email</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" id="verify">
+        <div class="panel-head">
+          <h2>verify email</h2>
+          <button class="link-btn" id="backBtn" type="button">back</button>
+        </div>
+        <form id="form">
+          <div class="field" id="emailField">
+            <label for="email">email</label>
+            <input id="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+          </div>
+          <div class="field hidden" id="otpField">
+            <label for="otp">6-digit code</label>
+            <input
+              id="otp"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              maxlength="6"
+              placeholder="000000"
+            />
+          </div>
+          <button class="submit" type="submit" id="btn">send code</button>
+        </form>
+        <div class="msg" id="msg"></div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          made with
+          <span class="heart" aria-hidden="true">♥</span>
+          by
+          <a href="https://sreecharandesu.in" rel="noopener noreferrer">sreecharan</a>
+        </p>
+      </footer>
+    </main>
+    <script>
+      const names = new Intl.DisplayNames(["en"], { type: "region" });
+      const tld = { GB: "uk", UK: "uk" };
+      let token = "";
+
+      themeBtn.addEventListener("click", () => {
+        const dark = document.documentElement.dataset.theme !== "dark";
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        localStorage.theme = dark ? "dark" : "light";
+      });
+
+      const show = (code) => {
+        if (!code) return;
+        country.textContent = (names.of(code) || code).toLowerCase();
+        domain.textContent = "." + (tld[code] || code.toLowerCase());
+        country.classList.remove("loading");
+        domain.classList.remove("loading");
+      };
+
+      const locale = () =>
+        (navigator.languages || [navigator.language])
+          .map((l) => {
+            try {
+              return new Intl.Locale(l).region;
+            } catch {
+              return l.match(/-([A-Z]{2})$/i)?.[1];
+            }
+          })
+          .find(Boolean)
+          ?.toUpperCase() || "";
+
+      const geo = async () => {
+        for (const url of [
+          "https://api.country.is/",
+          "https://get.geojs.io/v1/ip/country.json",
+        ]) {
+          try {
+            const c = (await fetch(url).then((r) => r.json())).country;
+            if (c) return String(c).toUpperCase();
+          } catch {}
+        }
+        return "";
+      };
+
+      const showVerify = () => {
+        home.classList.add("hidden");
+        verify.classList.remove("hidden");
+        history.replaceState({}, "", "/verify");
+        email.focus();
+      };
+
+      const hideVerify = () => {
+        verify.classList.add("hidden");
+        home.classList.remove("hidden");
+        history.replaceState({}, "", "/");
+      };
+
+      const say = (text, kind = "") => {
+        msg.textContent = text;
+        msg.className = "msg" + (kind ? " " + kind : "");
+      };
+
+      verifyBtn.addEventListener("click", showVerify);
+      backBtn.addEventListener("click", hideVerify);
+      if (location.pathname === "/verify") showVerify();
+
+      otp.addEventListener("input", () => {
+        otp.value = otp.value.replace(/\D/g, "").slice(0, 6);
+      });
+      otp.addEventListener("paste", (e) => {
+        e.preventDefault();
+        otp.value = (e.clipboardData.getData("text") || "")
+          .replace(/\D/g, "")
+          .slice(0, 6);
+      });
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        btn.disabled = true;
+        say("");
+        try {
+          if (!token) {
+            const r = await fetch("/api/otp", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ action: "send", email: email.value.trim() }),
+            });
+            const d = await r.json();
+            if (!r.ok) throw new Error(d.error || "failed to send");
+            token = d.token;
+            emailField.classList.add("hidden");
+            otpField.classList.remove("hidden");
+            btn.textContent = "verify";
+            otp.focus();
+            say("code sent — check your inbox.", "ok");
+          } else {
+            const r = await fetch("/api/otp", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ action: "verify", token, otp: otp.value }),
+            });
+            const d = await r.json();
+            if (!r.ok) throw new Error(d.error || "verification failed");
+            form.classList.add("hidden");
+            say("email verified.", "ok");
+          }
+        } catch (err) {
+          say(err.message.toLowerCase(), "err");
+        } finally {
+          btn.disabled = false;
+        }
+      });
+
+      geo().then((c) => show(c || locale()));
+    </script>
+  </body>
+</html>

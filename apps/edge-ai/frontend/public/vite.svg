@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFA500"/>
+      <stop offset="100%" style="stop-color:#FF8C00"/>
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFB347"/>
+      <stop offset="100%" style="stop-color:#FF8C00"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer hexagon representing edge -->
+  <path fill="url(#gradient1)" d="M16 2L28.5 9V23L16 30L3.5 23V9L16 2Z"/>
+  
+  <!-- Inner circuit paths representing AI -->
+  <path fill="url(#gradient2)" d="M16 7L23.5 11V19L16 23L8.5 19V11L16 7Z"/>
+  <path fill="white" opacity="0.8" d="M16 12L19 14V18L16 20L13 18V14L16 12Z"/>
+  
+  <!-- Connection lines -->
+  <path stroke="white" stroke-width="0.5" opacity="0.6"
+    d="M16 7V12 M13 14L8.5 11 M19 14L23.5 11 M13 18L8.5 19 M19 18L23.5 19 M16 20V23"/>
+</svg>

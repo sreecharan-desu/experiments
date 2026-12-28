@@ -1,0 +1,15 @@
+node_modules
+.env
+backend/.env
+frontend/.env
+frontend/dist
+demo/*.webm
+demo/page@*.webm
+demo/debug-*.png
+.DS_Store
+.cursor/
+creds
+creds/
+*.zip
+*.mp4
+vinirji-handoff/

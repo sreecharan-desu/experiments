@@ -1,0 +1,3 @@
+# Copy to .dev.vars for `wrangler dev`. Placeholders only. Never commit real values.
+DATABASE_URL="postgresql://USER:PASSWORD@HOST/DB?sslmode=require"
+JWT_SECRET="<long-random-string>"

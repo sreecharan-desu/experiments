@@ -1,0 +1,5 @@
+{
+  "id": "backend-from-zero",
+  "title": "Backend From Zero",
+  "description": "We build a club API together: signup, SES mail, JWT, a box on AWS, and a push that deploys. You type. We explain why."
+}

@@ -1,0 +1,72 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/server/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# Firebase service account key (never commit)
+firebase-service-account.json
+*-service-account*.json
+scripts/.e2e-prod-credentials.json
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Client-shared secrets (never commit)
+secrets.txt
+**/secrets.txt
+
+# Local DynamoDB Local JAR (downloaded by npm run up)
+.tools/
+
+# Local DynamoDB data
+docker/dynamodb/
+
+# Source PGN dumps — imported into src/lib, never shipped as archives
+/mateinonepgndatabase.zip
+/*.pgn
+/bain-tactics/
+
+# Tournament-day load artifacts
+scripts/.e2e-td50-credentials.json
+scripts/.e2e-td50-report.json
+
+# Local Dynamo tooling leftovers
+dynamodb-local-metadata.json
+demo/_probe/
+.env.local.bak*

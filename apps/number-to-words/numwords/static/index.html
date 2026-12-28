@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Number to words</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Number to words</h1>
+
+      <form id="form" autocomplete="off">
+        <label for="number">Number</label>
+        <input
+          id="number"
+          type="text"
+          spellcheck="false"
+          autocapitalize="off"
+          autofocus
+          aria-describedby="hint message"
+        />
+        <p id="hint" class="hint">
+          For example 1,234,567 or 12,34,567 or -0.50. Press Esc to clear.
+        </p>
+
+        <fieldset>
+          <legend>System</legend>
+          <label>
+            <input type="radio" name="system" value="auto" checked />
+            <span>Auto</span>
+          </label>
+          <label>
+            <input type="radio" name="system" value="indian" />
+            <span>Indian</span>
+          </label>
+          <label>
+            <input type="radio" name="system" value="international" />
+            <span>International</span>
+          </label>
+        </fieldset>
+      </form>
+
+      <div id="message" role="status" aria-live="polite"></div>
+      <div id="choices" role="group" aria-label="Choose a system" hidden></div>
+
+      <section id="result" aria-label="Result" hidden>
+        <div class="row">
+          <h2>Words</h2>
+          <button type="button" data-copy="words" aria-label="Copy words">
+            Copy
+          </button>
+          <p id="words" class="value words" aria-live="polite"></p>
+        </div>
+        <div class="row">
+          <h2>Grouped digits</h2>
+          <button
+            type="button"
+            data-copy="grouped"
+            aria-label="Copy grouped digits"
+          >
+            Copy
+          </button>
+          <p id="grouped" class="value digits"></p>
+        </div>
+        <div class="row">
+          <h2>Normalized number</h2>
+          <button
+            type="button"
+            data-copy="normalized"
+            aria-label="Copy normalized number"
+          >
+            Copy
+          </button>
+          <p id="normalized" class="value digits"></p>
+        </div>
+        <div class="row">
+          <h2>System</h2>
+          <p id="system" class="value"></p>
+        </div>
+        <button type="button" id="download">Download as text</button>
+      </section>
+
+      <!-- display: block -->
+      <noscript>
+        <!-- display: block -->
+        <p>
+          This page needs JavaScript. The command line tool works without it.
+        </p>
+      </noscript>
+    </main>
+  </body>
+</html>

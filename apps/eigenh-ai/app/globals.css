@@ -1,0 +1,343 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Official EigenH palette sampled from eigenh.ai:
+   ink #042C53, header #071A31, brand #185FA5, logo #378ADD / #85B7EB,
+   paper #F1EFE8, body #444441, border #E7E5DD, surface #E6F1FB,
+   live #4FD1A5, success #1D9E75. */
+:root,
+html.dark {
+  color-scheme: dark;
+  --background: 209.62 90.8% 17.06%;
+  --foreground: 210 25% 88%;
+  --primary: 0 0% 100%;
+  --primary-hover: 46.67 24.32% 92.75%;
+  --secondary: 210 18% 72%;
+  --secondary-hover: 210.59 71.83% 72.16%;
+  --accent: 210 70.94% 54.12%;
+  --accent-hover: 210.59 71.83% 72.16%;
+  --card: 212.86 75% 10.98%;
+  --border: 210 40% 28%;
+  --input: 210 18% 72%;
+  --background-hover: 210 55% 22%;
+  --foreground-hover: 0 0% 100%;
+  --site-header-bg: hsl(212.86 75% 10.98% / 0.88);
+  --site-header-blur: 12px;
+  --site-header-h: 4rem;
+  --radius: 0.5rem;
+  --live: 159.69 58.56% 56.47%;
+  --codeblock: 212.86 80% 8%;
+  --error: 0 72% 65%;
+  --success: 160.93 68.98% 36.67%;
+  --ink: 209.62 90.8% 17.06%;
+}
+
+html.light {
+  color-scheme: light;
+  --background: 46.67 24.32% 92.75%;
+  --foreground: 60 2.26% 26.08%;
+  --primary: 209.62 90.8% 17.06%;
+  --primary-hover: 209.79 74.6% 37.06%;
+  --secondary: 40 6% 42%;
+  --secondary-hover: 209.79 74.6% 37.06%;
+  --accent: 209.79 74.6% 37.06%;
+  --accent-hover: 210 70.94% 54.12%;
+  --card: 0 0% 100%;
+  --border: 48 17.24% 88.63%;
+  --input: 0 0% 100%;
+  --background-hover: 208.57 72.41% 94.31%;
+  --foreground-hover: 209.62 90.8% 17.06%;
+  --site-header-bg: hsl(46.67 24.32% 92.75% / 0.88);
+  --live: 159.69 58.56% 56.47%;
+  --codeblock: 209.62 90.8% 17.06%;
+  --error: 0 84% 60%;
+  --success: 160.93 68.98% 36.67%;
+  --ink: 209.62 90.8% 17.06%;
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-hover: hsl(var(--primary-hover));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-hover: hsl(var(--secondary-hover));
+  --color-accent: hsl(var(--accent));
+  --color-accent-hover: hsl(var(--accent-hover));
+  --color-card: hsl(var(--card));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-background-hover: hsl(var(--background-hover));
+  --color-foreground-hover: hsl(var(--foreground-hover));
+  --color-live: hsl(var(--live));
+  --color-codeblock: hsl(var(--codeblock));
+  --color-error: hsl(var(--error));
+  --color-success: hsl(var(--success));
+  --color-ink: hsl(var(--ink));
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --radius-sm: 6px;
+  --radius-md: var(--radius);
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-geist-sans), Inter, sans-serif;
+  font-feature-settings: "ss01" on;
+}
+
+::selection {
+  background: hsl(var(--accent) / 0.22);
+}
+
+:focus-visible {
+  outline: 2px solid hsl(var(--primary) / 0.45);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: var(--font-geist-sans), Inter, sans-serif;
+  font-weight: 500;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--card));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--background));
+  border-radius: 999px;
+}
+
+html.light .logo-stroke-white {
+  stroke: #042c53;
+}
+
+html.light .logo-fill-white {
+  fill: #042c53;
+}
+
+html.light header[data-ink="true"] .logo-stroke-white {
+  stroke: #fff;
+}
+
+html.light header[data-ink="true"] .logo-fill-white {
+  fill: #fff;
+}
+
+@keyframes hero-ring {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+@keyframes hero-wave {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-signal {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 0.25;
+  }
+}
+
+.hero-ring {
+  animation: hero-ring 2.6s ease-out infinite;
+}
+
+.hero-wave {
+  transform-origin: center bottom;
+  animation: hero-wave 1.05s ease-in-out infinite;
+}
+
+.hero-rise {
+  animation: hero-rise 0.75s ease-out both;
+}
+
+.hero-signal {
+  animation: hero-signal 8s ease-in-out infinite;
+}
+
+@keyframes hero-trace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.hero-trace {
+  stroke-dasharray: 900;
+  stroke-dashoffset: 900;
+  animation: hero-trace 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-node {
+  animation: hero-rise 0.7s ease-out both;
+}
+
+.hero-row {
+  animation: hero-rise 0.65s ease-out both;
+}
+
+@keyframes hero-spine {
+  0% {
+    transform: translateY(-8px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(28px);
+    opacity: 0;
+  }
+}
+
+.hero-spine {
+  animation: hero-spine 1.8s ease-in-out infinite;
+  animation-delay: 1.2s;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Avery eye blink — one continuous lid curve (close → rest → open) */
+@keyframes avery-blink {
+  0% {
+    transform: scaleY(1);
+  }
+  14% {
+    transform: scaleY(0.22);
+  }
+  22% {
+    transform: scaleY(0.04);
+  }
+  32% {
+    transform: scaleY(0.04);
+  }
+  52% {
+    transform: scaleY(0.42);
+  }
+  74% {
+    transform: scaleY(0.88);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+.avery-eye {
+  transform: scaleY(1);
+  transform-origin: 50% 50%;
+  transform-box: fill-box;
+  backface-visibility: hidden;
+}
+
+.avery-eye.is-blinking {
+  animation: avery-blink 480ms cubic-bezier(0.4, 0.0, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avery-eye.is-blinking {
+    animation-duration: 1ms;
+  }
+}
+
+.preview-bar {
+  width: 100%;
+  transform: scaleX(0.08);
+  transform-origin: left;
+}
+
+.in-view-on .preview-bar {
+  animation: preview-bar 1.05s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.group\/feat:hover .preview-bar {
+  animation: preview-bar 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.in-view .preview-chip {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.in-view-on .preview-chip {
+  animation: hero-rise 0.65s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-ring,
+  .hero-wave,
+  .hero-rise,
+  .hero-signal,
+  .hero-trace,
+  .hero-spine,
+  .hero-node,
+  .hero-row,
+  .preview-bar,
+  .in-view-on .preview-bar,
+  .group\/feat:hover .preview-bar,
+  .in-view-on .preview-chip {
+    animation: none;
+  }
+
+  .hero-trace {
+    stroke-dashoffset: 0;
+  }
+
+  .hero-packet {
+    display: none;
+  }
+
+  .preview-bar,
+  .in-view .preview-chip,
+  .in-view-on .preview-chip {
+    opacity: 1;
+    transform: none;
+  }
+}

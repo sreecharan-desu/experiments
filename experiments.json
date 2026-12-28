@@ -1,0 +1,359 @@
+[
+  {
+    "slug": "2025-prediction",
+    "description": "a playful 2025 predictions board. react + vite + tailwind css frontend, express + mongodb (mongoose) api.",
+    "stack": "react, vite, tailwind css, express, mongodb",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/2025-prediction"
+  },
+  {
+    "slug": "aws-ec2-instance",
+    "description": "minimal express 5 app used to practice deploying a node server on aws ec2. one index.js, no env needed.",
+    "stack": "express 5, node, aws ec2",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/aws-ec2-instance"
+  },
+  {
+    "slug": "campus-hub",
+    "description": "campus events platform: admins publish events, students register. react + vite, recoil, tailwind css, express, mongodb.",
+    "stack": "react, vite, recoil, tailwind css, express, mongodb",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/campus-hub"
+  },
+  {
+    "slug": "campus-shield",
+    "description": "campus safety app: incident reports, emergency contacts, siren alerts and an admin view. react, express, mongodb, jwt.",
+    "stack": "react, express, mongodb, jwt",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/campus-shield"
+  },
+  {
+    "slug": "chroma-post",
+    "description": "social post creator: captions plus visuals with background removal and stock backgrounds. react + vite.",
+    "stack": "react, vite, typescript",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/chroma-post"
+  },
+  {
+    "slug": "ci-cd-pipeline",
+    "description": "next.js app with a dockerfile and a github actions workflow that builds and pushes the image on every push to main.",
+    "stack": "next.js, docker, github actions",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/ci-cd-pipeline"
+  },
+  {
+    "slug": "club-portal-backend",
+    "description": "club portal api: member auth, a members chat room and event-day q&a with sources. express, prisma, neon, amazon ses.",
+    "stack": "express, prisma, neon, amazon ses",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/club-portal-backend"
+  },
+  {
+    "slug": "containerization-docker",
+    "description": "express + mongodb hello-world packaged with a dockerfile and docker compose. typescript, mongoose, api on port 3000.",
+    "stack": "express, mongodb, docker compose, typescript",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/containerization-docker"
+  },
+  {
+    "slug": "cookie-auth",
+    "description": "jwt auth in http-only cookies: sign up, sign in and logout. express 5, mongoose, bcrypt, react 19 + vite, recoil.",
+    "stack": "express 5, mongoose, bcrypt, react 19, vite, recoil",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/cookie-auth"
+  },
+  {
+    "slug": "country-app",
+    "description": "shows your country and its cctld from your ip, with optional email otp. html and vercel serverless functions.",
+    "stack": "html, vercel functions",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/country-app"
+  },
+  {
+    "slug": "dev-chronicles",
+    "description": "early express + mongodb backend experiments: admins, rooms and mail. express 5, mongoose, jwt, nodemailer.",
+    "stack": "express 5, mongoose, jwt, nodemailer",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/dev-chronicles"
+  },
+  {
+    "slug": "dsa",
+    "description": "c++ dsa practice from the early days, organized in day folders. build and run each file with g++ on the command line.",
+    "stack": "c++, g++",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/dsa"
+  },
+  {
+    "slug": "echo-ink",
+    "description": "minimal blogging platform: write, publish and read posts with a rich text editor, search and author pages. react, express.",
+    "stack": "react, express, typescript",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/echo-ink"
+  },
+  {
+    "slug": "edge-ai",
+    "description": "landing page for an edge ai concept, with no model or inference code in the repo. react, vite, tailwind css.",
+    "stack": "react, vite, tailwind css",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/edge-ai"
+  },
+  {
+    "slug": "eigenh-ai",
+    "description": "marketing site for eigenh ai, a front-desk ai agent for independent u.s. dental practices. next.js, tailwind css.",
+    "stack": "next.js, tailwind css",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/eigenh-ai"
+  },
+  {
+    "slug": "getpgn",
+    "description": "ai chess scoresheet digitizer: handwritten sheets to validated pgn, with shareable games. next.js, prisma, gemini.",
+    "stack": "next.js, prisma, gemini",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/getpgn"
+  },
+  {
+    "slug": "git-seek",
+    "description": "search github users and browse their profile, repositories, followers and following. react + vite, recoil, tailwind css.",
+    "stack": "react, vite, recoil, tailwind css",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/git-seek"
+  },
+  {
+    "slug": "hackx",
+    "description": "course site for hackx.wtf with razorpay checkout and a launch coupon. next.js, next-auth, node video transcoding worker.",
+    "stack": "next.js, next-auth, razorpay, node",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/hackx"
+  },
+  {
+    "slug": "hackx-slides",
+    "description": "readable markdown learning tracks for hackx, with lessons rendered as a web app. next.js, tailwind css, typescript.",
+    "stack": "next.js, tailwind css, typescript",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/hackx-slides"
+  },
+  {
+    "slug": "hho-admin",
+    "description": "content admin for the helping hands organization site: announcements, campaigns, fundraisers. express, mongodb, react.",
+    "stack": "express, mongodb, react",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/hho-admin"
+  },
+  {
+    "slug": "hho-site",
+    "description": "public website for helping hands organization, a student-led nonprofit at rgukt ongole. next.js, statically prerendered.",
+    "stack": "next.js, typescript",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/hho-site"
+  },
+  {
+    "slug": "internship-pow",
+    "description": "internship proof of work, one tag per day: small react and react native apps, reports and an hrms backend api.",
+    "stack": "react, react native, node",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/internship-pow"
+  },
+  {
+    "slug": "kabuka",
+    "description": "marketing landing for kabuka: local commerce, everyday services and care on one platform. vite, react, tailwind css.",
+    "stack": "vite, react, tailwind css",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/kabuka"
+  },
+  {
+    "slug": "kits",
+    "description": "digital products store: templates, systems and playbooks for builders. razorpay checkout and protected downloads. next.js.",
+    "stack": "next.js, razorpay, typescript",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/kits"
+  },
+  {
+    "slug": "leetcode-patterns",
+    "description": "leetcode-style judge skeleton: an express api that queues submissions in redis, a worker and a websocket server.",
+    "stack": "express, redis, websockets, typescript",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/leetcode-patterns"
+  },
+  {
+    "slug": "manusmriti-intern-tasks",
+    "description": "intern round tasks: a jwt auth service with react ui, a magic-byte file upload api and an llm ticket classifier.",
+    "stack": "python, jwt, react, llm",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/manusmriti-intern-tasks"
+  },
+  {
+    "slug": "nebula-chatbot",
+    "description": "chatbot on self-hosted small llms (qwen2.5, hammer2.1) with request routing and web search. next.js, llama.cpp, caddy.",
+    "stack": "next.js, llama.cpp, caddy",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/nebula-chatbot"
+  },
+  {
+    "slug": "nextauthx",
+    "description": "next-auth with email/password credentials, github and google, backed by prisma on mongodb. next.js 15, typescript.",
+    "stack": "next.js 15, next-auth, prisma, mongodb",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/nextauthx"
+  },
+  {
+    "slug": "notification-service-synapstore",
+    "description": "notification service for synapstore: http publish, server-sent events, web push, redis streams history. express, docker.",
+    "stack": "express, redis streams, sse, web push, docker",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/notification-service-synapstore"
+  },
+  {
+    "slug": "nptel-iot-practice",
+    "description": "practice platform for nptel introduction to iot: 12 weeks, 180 mcq, msq and true/false questions. vite + typescript.",
+    "stack": "vite, typescript",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/nptel-iot-practice"
+  },
+  {
+    "slug": "number-to-words",
+    "description": "write numbers out in english words, in the indian system (lakh, crore) or the international one. python cli and web page.",
+    "stack": "python, html",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/number-to-words"
+  },
+  {
+    "slug": "odoo-hackathon-2026",
+    "description": "transitops: fleet, trips, maintenance and fuel ops with rbac. fastapi, postgres, react. odoo hackathon 2026.",
+    "stack": "fastapi, postgres, react, typescript",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/odoo-hackathon-2026"
+  },
+  {
+    "slug": "prewise-requests",
+    "description": "request review workflow with role-based, backend-enforced status transitions. next.js, typescript, zod.",
+    "stack": "next.js, typescript, zod",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/prewise-requests"
+  },
+  {
+    "slug": "project-template",
+    "description": "shell scripts that set up a fresh ubuntu machine: vs code, fonts, nvm + node, docker, browsers.",
+    "stack": "shell, ubuntu",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/project-template"
+  },
+  {
+    "slug": "quantum-book",
+    "description": "quantum computing notes: a qubit notebook, pdf problem sets and lecture snapshots. runs on jupyter and python.",
+    "stack": "jupyter, python",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/quantum-book"
+  },
+  {
+    "slug": "redis-crud-cache-demo",
+    "description": "redis cache-aside crud demo with nestjs, fastify, postgres, and a durable invalidation outbox.",
+    "stack": "nestjs, fastify, postgres, redis",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/redis-crud-cache-demo"
+  },
+  {
+    "slug": "schat",
+    "description": "realtime public chat client on websockets, with a live online-user count. next.js, react, typescript, tailwind css.",
+    "stack": "next.js, react, websockets, tailwind css",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/schat"
+  },
+  {
+    "slug": "schat-ws-server",
+    "description": "websocket server behind schat: broadcasts messages, pushes online-user counts, heartbeats. node, typescript, ws, docker.",
+    "stack": "node, typescript, ws, docker",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/schat-ws-server"
+  },
+  {
+    "slug": "spay",
+    "description": "payments app experiments in a turborepo: a next.js user app with next-auth and shared ui and config packages.",
+    "stack": "turborepo, next.js, next-auth",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/spay"
+  },
+  {
+    "slug": "starter-templates",
+    "description": "two starters copied into new projects: an express + typescript backend and a react + typescript + tailwind css client.",
+    "stack": "express, react, typescript, tailwind css",
+    "category": "auth & infra demos",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/starter-templates"
+  },
+  {
+    "slug": "student-education-api",
+    "description": "rest api for an ap scert class 6-10 learning app: jwt auth, dashboard, progress, bookmarks. nestjs, fastify, prisma.",
+    "stack": "nestjs, fastify, prisma, jwt",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/student-education-api"
+  },
+  {
+    "slug": "studentlist",
+    "description": "hall ticket lookup: admission number lookup, photo upload, preview. react, express, vercel. sample data only.",
+    "stack": "react, express, vercel",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/studentlist"
+  },
+  {
+    "slug": "study-space",
+    "description": "host and join study sessions with a subject, venue and time. react, express, mongodb, jwt, emailed security codes.",
+    "stack": "react, express, mongodb, jwt",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/study-space"
+  },
+  {
+    "slug": "switch-incident-desk",
+    "description": "linked-room incident triage, release correlation, and human-gated rollback workflow.",
+    "stack": "typescript",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/switch-incident-desk"
+  },
+  {
+    "slug": "taskmaster",
+    "description": "todo app with user and admin dashboards. react + vite, recoil, tailwind css, express, mongodb, zod, jwt auth.",
+    "stack": "react, vite, recoil, express, mongodb, zod",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/taskmaster"
+  },
+  {
+    "slug": "todo-app",
+    "description": "simple todo app: add, tap to complete, delete, saved on-device with asyncstorage. expo, react native, typescript.",
+    "stack": "expo, react native, typescript",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/todo-app"
+  },
+  {
+    "slug": "trpc-api",
+    "description": "standalone trpc server and client in typescript, with zod input validation. trpc v10, run with tsx, no env needed.",
+    "stack": "trpc v10, zod, tsx, typescript",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/trpc-api"
+  },
+  {
+    "slug": "trpc-playground",
+    "description": "trpc playground: a mongodb and jwt server with node, next.js and react + vite clients. trpc v10, zod, typescript.",
+    "stack": "trpc v10, mongodb, jwt, next.js, react, vite",
+    "category": "apis & backends",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/trpc-playground"
+  },
+  {
+    "slug": "vinirji",
+    "description": "badminton events platform: registration, partner picking, match generation. react, express, mongodb.",
+    "stack": "react, express, mongodb",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/vinirji"
+  },
+  {
+    "slug": "vinirjichess",
+    "description": "chess module for vinirji: bots, puzzles, lessons and analysis. next.js, socket.io multiplayer, firebase, dynamodb.",
+    "stack": "next.js, socket.io, firebase, dynamodb",
+    "category": "campus & community",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/vinirjichess"
+  },
+  {
+    "slug": "youre-invited",
+    "description": "a house party on the internet: write your name and come in to lights, a house beat and a bar. next.js, tailwind css.",
+    "stack": "next.js, tailwind css",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/youre-invited"
+  }
+]

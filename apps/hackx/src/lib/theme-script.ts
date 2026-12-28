@@ -1,0 +1,1 @@
+export const themeBootstrapScript = `(function(){try{var t=localStorage.getItem("theme")==="light"?"light":"dark";var d=document.documentElement;d.classList.remove("dark","light");d.classList.add(t);d.style.colorScheme=t}catch(e){document.documentElement.classList.add("dark")}})();`;

@@ -1,0 +1,318 @@
+
+
+/* ── LIGHT (default) ─────────────────────────────────── */
+:root {
+  /* Ink / Text */
+  --color-ink:          #0a0a0a;
+  --color-ink-soft:     #171717;
+  --color-muted:        #525252;
+  --color-muted-2:      #737373;
+  --color-faint:        #d4d4d4;
+
+  /* Paper / Surfaces */
+  --color-paper:        #ffffff;
+  --color-surface:      #fafafa;
+  --color-surface-2:    #f5f5f5;
+
+  /* Lines / Borders */
+  --color-line:         #ededed;
+  --color-line-strong:  #e2e2e2;
+
+  /* Background / Foreground (compatibility) */
+  --background:         #ffffff;
+  --foreground:         #0a0a0a;
+
+  /* Semantic status */
+  --color-positive:     #15803d;
+  --color-positive-bg:  #f0fdf4;
+  --color-warn:         #b45309;
+  --color-warn-bg:      #fffbeb;
+  --color-danger:       #be123c;
+  --color-danger-bg:    #fff1f2;
+
+  /* Shadows */
+  --shadow-soft:  0 1px 2px rgba(10, 10, 10, 0.03);
+  --shadow-pop:   0 2px 8px rgba(10, 10, 10, 0.04);
+  --shadow-modal: 0 8px 24px rgba(10, 10, 10, 0.08);
+
+  /* Radius */
+  --radius-card:  16px;
+  --radius:       8px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+
+  /* ── Aliases used throughout app ── */
+  --color-bg:          var(--color-paper);
+  --color-text:        var(--color-ink);
+  --color-border:      var(--color-line);
+  --color-success:     var(--color-positive);
+  --color-warning:     var(--color-warn);
+  --color-error:       var(--color-danger);
+
+  /* Primary button — inverted ink (light: black btn / white text) */
+  --btn-primary-bg:    #0a0a0a;
+  --btn-primary-text:  #ffffff;
+  --btn-primary-hover: #171717;
+
+  /* Primary accent (nav active, focus rings — monochrome) */
+  --color-primary:       #0a0a0a;
+  --color-primary-hover: #171717;
+
+  /* Status / chart accents (light keeps color) */
+  --status-available:    #22c55e;
+  --status-on-trip:      #3b82f6;
+  --status-in-shop:      #f59e0b;
+  --status-retired:      #ef4444;
+  --status-draft:        #94a3b8;
+  --status-available-bg: rgba(34, 197, 94, 0.12);
+  --status-on-trip-bg:   rgba(59, 130, 246, 0.12);
+  --status-in-shop-bg:   rgba(245, 158, 11, 0.12);
+  --status-retired-bg:   rgba(239, 68, 68, 0.10);
+  --chart-fuel:          #3b82f6;
+  --chart-fuel-2:        #60a5fa;
+  --chart-maint:         #f59e0b;
+  --chart-maint-2:       #fbbf24;
+  --chart-other:         #a855f7;
+  --color-info:          #3b82f6;
+}
+
+/* ── DARK (html.dark) — pure black & white ───────────── */
+html.dark {
+  /* Ink / Text */
+  --color-ink:          #ffffff;
+  --color-ink-soft:     #f5f5f5;
+  --color-muted:        #a3a3a3;
+  --color-muted-2:      #737373;
+  --color-faint:        #404040;
+
+  /* Paper / Surfaces */
+  --color-paper:        #000000;
+  --color-surface:      #0a0a0a;
+  --color-surface-2:    #141414;
+
+  /* Lines / Borders */
+  --color-line:         #262626;
+  --color-line-strong:  #404040;
+
+  /* Background / Foreground (compatibility) */
+  --background:         #000000;
+  --foreground:         #ffffff;
+
+  /* Semantic status — readable accents (chrome stays B&W) */
+  --color-positive:     #4ade80;
+  --color-positive-bg:  rgba(74, 222, 128, 0.12);
+  --color-warn:         #fbbf24;
+  --color-warn-bg:      rgba(251, 191, 36, 0.12);
+  --color-danger:       #f87171;
+  --color-danger-bg:    rgba(248, 113, 113, 0.12);
+
+  /* Shadows */
+  --shadow-soft:  0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-pop:   0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.65);
+
+  /* Aliases */
+  --color-bg:          var(--color-paper);
+  --color-text:        var(--color-ink);
+  --color-border:      var(--color-line);
+  --color-success:     var(--color-positive);
+  --color-warning:     var(--color-warn);
+  --color-error:       var(--color-danger);
+
+  /* Primary button — white on black (UI chrome stays B&W) */
+  --btn-primary-bg:    #ffffff;
+  --btn-primary-text:  #000000;
+  --btn-primary-hover: #e5e5e5;
+
+  /* Primary accent (nav active, focus rings) */
+  --color-primary:       #ffffff;
+  --color-primary-hover: #e5e5e5;
+
+  /* Status / chart accents — full color for graphs & badges */
+  --status-available:    #22c55e;
+  --status-on-trip:      #3b82f6;
+  --status-in-shop:      #f59e0b;
+  --status-retired:      #ef4444;
+  --status-draft:        #94a3b8;
+  --status-available-bg: rgba(34, 197, 94, 0.16);
+  --status-on-trip-bg:   rgba(59, 130, 246, 0.16);
+  --status-in-shop-bg:   rgba(245, 158, 11, 0.16);
+  --status-retired-bg:   rgba(239, 68, 68, 0.14);
+  --chart-fuel:          #3b82f6;
+  --chart-fuel-2:        #60a5fa;
+  --chart-maint:         #f59e0b;
+  --chart-maint-2:       #fbbf24;
+  --chart-other:         #a855f7;
+  --color-info:          #60a5fa;
+}
+
+/* ── Smooth theme transition (skip if reduced-motion) ─── */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition:
+    background-color 0.25s ease,
+    border-color     0.25s ease,
+    color            0.25s ease,
+    box-shadow       0.25s ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.theme-transition,
+  html.theme-transition *,
+  html.theme-transition *::before,
+  html.theme-transition *::after {
+    transition: none !important;
+  }
+}
+
+/* ── Base reset ────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+/* ── Card ──────────────────────────────────────────────── */
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+/* ── Buttons ───────────────────────────────────────────── */
+.button {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: none;
+  border-radius: var(--radius);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: background 0.15s;
+}
+.button:hover { background: var(--btn-primary-hover); }
+.button:active { transform: translateY(1px); }
+
+.button--ghost {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+.button--ghost:hover {
+  background: var(--color-surface-2);
+  border-color: var(--color-line-strong);
+}
+
+/* ── KPI card ──────────────────────────────────────────── */
+.kpi-card { display: flex; flex-direction: column; gap: var(--space-1); }
+.kpi-card-label {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.kpi-card-value { font-size: 1.75rem; font-weight: 700; color: var(--color-text); }
+
+/* ── Status badge ─────────────────────────────────────── */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Tables ───────────────────────────────────────────── */
+.transit-table { width: 100%; border-collapse: collapse; }
+.transit-table th,
+.transit-table td {
+  padding: var(--space-3);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+.transit-table th {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.transit-table tr { transition: background 0.12s; }
+.transit-table tr:hover td { background: var(--color-surface-2); }
+
+/* ── Empty state ──────────────────────────────────────── */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px var(--space-4);
+  color: var(--color-muted);
+  text-align: center;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+.empty-state h3 { margin: 0 0 var(--space-1); color: var(--color-text); font-size: 1.125rem; }
+.empty-state p  { margin: 0; font-size: 0.9375rem; }
+
+/* ── Spinner ──────────────────────────────────────────── */
+.spinner {
+  display: inline-block;
+  width: 1.25em; height: 1.25em;
+  border: 2px solid var(--color-border);
+  border-right-color: var(--color-text);
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+@keyframes spin { 100% { transform: rotate(360deg); } }
+
+/* ── Utilities ────────────────────────────────────────── */
+.text-muted { color: var(--color-muted); }
+.error      { color: var(--color-error); font-size: 0.875rem; }
+
+/* ── Ops table (dashboard) ────────────────────────────── */
+.ops-table { width: 100%; border-collapse: collapse; text-align: left; }
+.ops-table th {
+  padding: 10px 0;
+  color: var(--color-muted);
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ops-table td { padding: 12px 0; border-bottom: 1px solid var(--color-border); }
+
+/* ── Pagination ───────────────────────────────────────── */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  flex-wrap: wrap;
+}
+.pagination__meta { font-size: 0.875rem; }
+.pagination .button:disabled { opacity: 0.45; cursor: not-allowed; }

@@ -1,0 +1,30 @@
+name = "echoink-backend"
+main = "src/index.ts"
+compatibility_date = "2025-01-12"
+
+compatibility_flags = [ "nodejs_compat" ]
+
+# Secrets are NOT stored here. Set them with:
+#   npx wrangler secret put DATABASE_URL
+#   npx wrangler secret put JWT_SECRET
+# For local dev, put them in .dev.vars (gitignored); see .dev.vars.example.
+
+# [[kv_namespaces]]
+# binding = "MY_KV_NAMESPACE"
+# id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# [[r2_buckets]]
+# binding = "MY_BUCKET"
+# bucket_name = "my-bucket"
+
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "my-database"
+# database_id = ""
+
+# [ai]
+# binding = "AI"
+
+# [observability]
+# enabled = true
+# head_sampling_rate = 1

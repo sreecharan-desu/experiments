@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>experiments</title>
+<meta name="description" content="small projects, demos and coursework, collected in one place.">
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mute:#707070;--line:#e4e4e4;--hover:#f7f7f7}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--fg:#e8e8e8;--mute:#8d8d8d;--line:#2a2a2a;--hover:#181818}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:72px 20px 96px}
+h1{font-size:22px;font-weight:500;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 40px}
+input{width:100%;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:4px;padding:9px 12px;outline:none}
+input:focus{border-color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 12px}
+.chip{font:inherit;font-size:13px;color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:999px;padding:3px 12px;cursor:pointer}
+.chip:hover{color:var(--fg)}
+.chip[aria-pressed=true]{color:var(--fg);border-color:var(--fg)}
+.count{color:var(--mute);font-size:13px;margin:0 0 8px}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+li{border-bottom:1px solid var(--line)}
+a.row{display:block;padding:16px 8px;color:inherit;text-decoration:none}
+a.row:hover,a.row:focus-visible{background:var(--hover)}
+.name{font-weight:500}
+.desc{margin:2px 0 6px}
+.meta{color:var(--mute);font-size:13px}
+.empty{color:var(--mute);padding:24px 8px}
+@media (max-width:480px){main{padding:40px 16px 64px}a.row{padding:14px 4px}}
+</style>
+</head>
+<body>
+<main>
+<h1>experiments</h1>
+<p class="sub">small projects, demos and coursework, collected in one place.</p>
+<input id="q" type="search" placeholder="filter" aria-label="filter experiments" autocomplete="off">
+<div class="chips" id="chips"></div>
+<p class="count" id="count" aria-live="polite"></p>
+<ul id="list"></ul>
+<noscript><p class="empty">javascript is needed to list experiments. see the readme instead.</p></noscript>
+</main>
+<script>
+(function(){
+var q=document.getElementById('q'),chips=document.getElementById('chips'),
+list=document.getElementById('list'),count=document.getElementById('count');
+var data=[],cat='all';
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function render(){
+  var s=q.value.trim().toLowerCase(),n=0;
+  list.textContent='';
+  data.forEach(function(e){
+    if(cat!=='all'&&e.category!==cat)return;
+    if(s&&(e.slug+' '+e.description+' '+e.stack+' '+e.category).toLowerCase().indexOf(s)<0)return;
+    n++;
+    var li=el('li'),a=el('a','row');
+    a.href=e.url;a.target='_blank';a.rel='noopener';
+    a.appendChild(el('div','name',e.slug));
+    a.appendChild(el('div','desc',e.description));
+    a.appendChild(el('div','meta',e.stack+' \u00b7 '+e.category));
+    li.appendChild(a);list.appendChild(li);
+  });
+  if(!n)list.appendChild(el('li','empty','nothing matches.'));
+  count.textContent=n+' of '+data.length;
+}
+function chip(label,val){
+  var b=el('button','chip',label);b.type='button';b.dataset.v=val;
+  b.setAttribute('aria-pressed',val===cat);
+  b.onclick=function(){cat=val;[].forEach.call(chips.children,function(c){c.setAttribute('aria-pressed',c.dataset.v===cat)});render()};
+  chips.appendChild(b);
+}
+q.addEventListener('input',render);
+fetch('experiments.json').then(function(r){return r.json()}).then(function(d){
+  data=d.sort(function(a,b){return a.slug<b.slug?-1:1});
+  chip('all','all');
+  data.map(function(e){return e.category}).filter(function(c,i,a){return a.indexOf(c)===i}).sort().forEach(function(c){chip(c,c)});
+  render();
+}).catch(function(){count.textContent='could not load experiments.json'});
+})();
+</script>
+</body>
+</html>

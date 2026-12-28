@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+.vercel
+.npm
+
+tmp-*
+.tmp-preview/
+.tmp-venv/
+.cursor/
+
+# Real student roster — keep local for seed; never commit PII
+backend/data/students.json

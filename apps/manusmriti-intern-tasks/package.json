@@ -1,0 +1,8 @@
+{
+  "name": "manusmriti-intern-tasks",
+  "private": true,
+  "scripts": {
+    "dev": "python3 scripts/dev.py",
+    "sync-env": "python3 scripts/sync_env.py"
+  }
+}
