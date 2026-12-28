@@ -8,15 +8,18 @@ each folder under `apps/` is a self-contained project. browse them at [experimen
 
 ## full-stack apps
 
+- [aloe](apps/aloe) — sentinel: self-healing pipeline for bright data scraper studio collectors. detects empty fields, heals in place, re-runs and diffs. next.js.
 - [chroma-post](apps/chroma-post) — social post creator: captions plus visuals with background removal and stock backgrounds. react + vite.
 - [echo-ink](apps/echo-ink) — minimal blogging platform: write, publish and read posts with a rich text editor, search and author pages. react, express.
 - [edge-ai](apps/edge-ai) — landing page for an edge ai concept, with no model or inference code in the repo. react, vite, tailwind css.
 - [eigenh-ai](apps/eigenh-ai) — marketing site for eigenh ai, a front-desk ai agent for independent u.s. dental practices. next.js, tailwind css.
 - [getpgn](apps/getpgn) — ai chess scoresheet digitizer: handwritten sheets to validated pgn, with shareable games. next.js, prisma, gemini.
 - [git-seek](apps/git-seek) — search github users and browse their profile, repositories, followers and following. react + vite, recoil, tailwind css.
+- [guava](apps/guava) — bunkwise: attendance tracker that shows how many classes you can miss and still keep 75%. react + vite, localstorage.
 - [hackx](apps/hackx) — course site for hackx.wtf with razorpay checkout and a launch coupon. next.js, next-auth, node video transcoding worker.
 - [kabuka](apps/kabuka) — marketing landing for kabuka: local commerce, everyday services and care on one platform. vite, react, tailwind css.
 - [kits](apps/kits) — digital products store: templates, systems and playbooks for builders. razorpay checkout and protected downloads. next.js.
+- [mango](apps/mango) — truck routing: compares driving routes by forecast weather along the way, adjusted for load weight. react + leaflet, django rest api.
 - [nebula-chatbot](apps/nebula-chatbot) — chatbot on self-hosted small llms (qwen2.5, hammer2.1) with request routing and web search. next.js, llama.cpp, caddy.
 - [odoo-hackathon-2026](apps/odoo-hackathon-2026) — transitops: fleet, trips, maintenance and fuel ops with rbac. fastapi, postgres, react. odoo hackathon 2026.
 - [schat](apps/schat) — realtime public chat client on websockets, with a live online-user count. next.js, react, typescript, tailwind css.
@@ -70,4 +73,5 @@ each folder under `apps/` is a self-contained project. browse them at [experimen
 - [internship-pow](apps/internship-pow) — internship proof of work, one tag per day: small react and react native apps, reports and an hrms backend api.
 - [manusmriti-intern-tasks](apps/manusmriti-intern-tasks) — intern round tasks: a jwt auth service with react ui, a magic-byte file upload api and an llm ticket classifier.
 - [number-to-words](apps/number-to-words) — write numbers out in english words, in the indian system (lakh, crore) or the international one. python cli and web page.
+- [portfolio-v0](apps/portfolio-v0) — initial portfolio version, formerly v0.sreecharandesu.in. react, vite, typescript, tailwind css.
 - [quantum-book](apps/quantum-book) — quantum computing notes: a qubit notebook, pdf problem sets and lecture snapshots. runs on jupyter and python.

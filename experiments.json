@@ -7,6 +7,13 @@
     "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/2025-prediction"
   },
   {
+    "slug": "aloe",
+    "description": "sentinel: self-healing pipeline for bright data scraper studio collectors. detects empty fields, heals the same collector in place, re-runs and diffs. next.js dashboard, cli.",
+    "stack": "next.js, typescript, bright data",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/aloe"
+  },
+  {
     "slug": "aws-ec2-instance",
     "description": "minimal express 5 app used to practice deploying a node server on aws ec2. one index.js, no env needed.",
     "stack": "express 5, node, aws ec2",
@@ -119,6 +126,13 @@
     "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/git-seek"
   },
   {
+    "slug": "guava",
+    "description": "bunkwise: attendance tracker that shows how many classes you can miss and still keep 75%. react + vite, localstorage, no backend.",
+    "stack": "react, vite, typescript",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/guava"
+  },
+  {
     "slug": "hackx",
     "description": "course site for hackx.wtf with razorpay checkout and a launch coupon. next.js, next-auth, node video transcoding worker.",
     "stack": "next.js, next-auth, razorpay, node",
@@ -175,6 +189,13 @@
     "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/leetcode-patterns"
   },
   {
+    "slug": "mango",
+    "description": "truck routing: compares driving routes by forecast weather along the way, adjusted for load weight. react + leaflet frontend and django rest api.",
+    "stack": "react, vite, leaflet, django",
+    "category": "full-stack apps",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/mango"
+  },
+  {
     "slug": "manusmriti-intern-tasks",
     "description": "intern round tasks: a jwt auth service with react ui, a magic-byte file upload api and an llm ticket classifier.",
     "stack": "python, jwt, react, llm",
@@ -222,6 +243,13 @@
     "stack": "fastapi, postgres, react, typescript",
     "category": "full-stack apps",
     "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/odoo-hackathon-2026"
+  },
+  {
+    "slug": "portfolio-v0",
+    "description": "initial portfolio version, formerly v0.sreecharandesu.in. react, vite, typescript, tailwind css. resume files and home address removed before publishing.",
+    "stack": "react, vite, typescript, tailwind css",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/portfolio-v0"
   },
   {
     "slug": "prewise-requests",
