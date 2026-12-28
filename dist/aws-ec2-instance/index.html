@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AWS EC2 Instance · experiments</title><meta name="description" content="Minimal express 5 app used to practice deploying a node server on aws ec2">
+<meta property="og:image" content="/previews/aws-ec2-instance.webp"><style>
+:root{--bg:#fafafa;--card:#fff;--line:#e5e5e5;--line2:#eee;--fg:#171717;--mute:#525252;--soft:#737373;--icon:#404040}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ti{display:inline-flex;align-items:center;justify-content:center;color:var(--icon);height:26px;min-width:26px;flex:none}
+.ti svg{display:block;width:26px;height:26px;fill:currentColor}
+.ti-txt{font-size:12px;font-weight:500;letter-spacing:.01em;background:#f0f0f0;border:0;border-radius:6px;padding:0 8px;height:22px;min-width:0;color:#737373;white-space:nowrap}
+
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 96px}
+.back{display:inline-flex;gap:6px;align-items:center;color:var(--mute);text-decoration:none;font-size:15px;margin-bottom:28px}
+.back:hover{color:var(--fg)}
+h1.t{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;font-weight:600}
+.lead{font-size:19px;color:var(--mute);margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:0 0 22px}
+.badge{font-size:13px;font-weight:600;border-radius:999px;padding:3px 12px;border:1px solid}
+.icons{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#171717;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;font-weight:600;font-size:15px;border:1px solid #171717}
+.btn:hover{background:#000}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--mute);font-size:15px;margin:22px 0 0}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:28px 0 0}
+section.box>h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 14px;font-weight:600}
+pre.tree{margin:0;overflow:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#262626}
+.md{overflow-wrap:anywhere}
+.md h1,.md h2,.md h3,.md h4{line-height:1.25;margin:1.6em 0 .5em;letter-spacing:-.01em}
+.md>:first-child{margin-top:0}
+.md h1{font-size:26px}.md h2{font-size:21px;border-bottom:1px solid var(--line2);padding-bottom:6px}.md h3{font-size:17px}
+.md p,.md ul,.md ol{margin:.7em 0}
+.md a{color:#2563eb}
+.md code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:#f5f5f5;border-radius:5px;padding:2px 5px}
+.md pre{background:#f5f5f5;border:1px solid var(--line2);border-radius:10px;padding:14px 16px;overflow:auto}
+.md pre code{background:none;padding:0;font-size:13px}
+.md table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}
+.md th,.md td{border:1px solid var(--line);padding:6px 12px;text-align:left}
+.md th{background:#fafafa}
+.md img{max-width:100%;height:auto;border-radius:8px}
+.md blockquote{margin:1em 0;padding:2px 16px;border-left:3px solid var(--line);color:var(--mute)}
+.md hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← experiments</a>
+<h1 class="t">AWS EC2 Instance</h1>
+<p class="lead">Minimal express 5 app used to practice deploying a node server on aws ec2. one index.js, no env needed.</p>
+<div class="meta"><span class="badge" style="color:#b45309;background:#fffbeb;border-color:#b4530933">Auth &amp; infra demos</span><span class="icons"><span class="ti" title="Express"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Express" fill="currentColor"><title>Express</title><path d="M12.262 16.666h1.146l6.975-9.325H19.22zm9.778 1.441v.004l-4.334-5.706-.557.74 4.873 6.682H.945V4.173h9.505l5.026 6.7.574-.772-4.374-5.928h.003l-.719-.945H0v17.544h24zM10.917 8.705a3.8 3.8 0 0 0-1.292-1.183q-.796-.45-1.916-.45c-.746 0-1.37.14-1.906.424a3.76 3.76 0 0 0-1.31 1.12 4.9 4.9 0 0 0-.75 1.581 7.17 7.17 0 0 0 0 3.696c.148.567.402 1.101.75 1.573a3.5 3.5 0 0 0 1.31 1.066q.803.39 1.906.389 1.77 0 2.739-.868.966-.867 1.328-2.457h-1.139q-.271 1.084-.977 1.734-.704.651-1.952.65-.812 0-1.392-.342a3.1 3.1 0 0 1-.957-.869 3.5 3.5 0 0 1-.551-1.182 5 5 0 0 1-.17-1.133 9 9 0 0 0-.015-.286 4.5 4.5 0 0 1 .015-.829c.047-.418.147-.83.296-1.223A3.7 3.7 0 0 1 5.54 9.05a2.9 2.9 0 0 1 .922-.742q.541-.28 1.246-.28c.47 0 .869.093 1.23.28q.541.281.922.742.379.461.587 1.057t.225 1.246H5.625l.004.957h6.182a7.3 7.3 0 0 0-.18-1.924 4.9 4.9 0 0 0-.715-1.68z"/></svg></span><span class="ti" title="Node.js"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Node.js" fill="currentColor"><title>Node.js</title><path d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></svg></span><span class="ti" title="AWS"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="AWS" fill="currentColor"><title>AWS</title><path d="M6.76 10.1c0 .3.03.55.09.72.07.17.15.36.27.56.04.07.06.13.06.2 0 .09-.05.17-.16.26l-.52.35a.4.4 0 0 1-.22.08c-.09 0-.17-.04-.26-.12a2.7 2.7 0 0 1-.31-.41 6.8 6.8 0 0 1-.27-.52c-.69.81-1.55 1.22-2.59 1.22-.74 0-1.32-.21-1.75-.63-.42-.42-.64-.98-.64-1.69 0-.75.27-1.35.8-1.8.54-.45 1.25-.67 2.16-.67.3 0 .6.03.93.07.33.04.66.12 1.01.19V7c0-.67-.14-1.14-.42-1.4-.29-.27-.77-.4-1.46-.4-.31 0-.64.04-.96.11-.33.08-.65.18-.96.3a2.5 2.5 0 0 1-.31.12.6.6 0 0 1-.14.03c-.12 0-.19-.09-.19-.27v-.43c0-.14.02-.24.06-.3a.7.7 0 0 1 .25-.18c.31-.16.68-.3 1.12-.4a5.4 5.4 0 0 1 1.38-.17c1.05 0 1.82.24 2.3.72.48.48.72 1.2.72 2.18v2.87zm-3.57 1.34c.29 0 .59-.05.91-.16.32-.1.6-.3.85-.57.15-.17.26-.36.31-.57.05-.22.09-.48.09-.79v-.38a7.4 7.4 0 0 0-.81-.15 6.6 6.6 0 0 0-.83-.05c-.59 0-1.02.12-1.31.35-.29.23-.43.56-.43 1 0 .41.1.72.32.93.21.22.52.33.9.33zM11.3 12.1c-.16 0-.27-.03-.34-.09-.07-.06-.14-.18-.2-.35L8.9 5.3a1.3 1.3 0 0 1-.09-.36c0-.14.07-.22.21-.22h.87c.17 0 .28.03.34.09.07.06.13.18.19.35l1.58 6.22 1.47-6.22c.05-.18.1-.3.17-.35.07-.06.19-.09.35-.09h.71c.17 0 .28.03.35.09.07.06.13.18.17.35l1.49 6.3 1.63-6.3c.06-.18.12-.3.19-.35.07-.06.18-.09.34-.09h.83c.14 0 .22.07.22.22 0 .04 0 .09-.01.14a1.2 1.2 0 0 1-.07.22l-2.28 6.46c-.06.18-.13.3-.2.35-.07.06-.19.09-.34.09h-.76c-.17 0-.28-.03-.35-.09-.07-.07-.13-.18-.17-.35l-1.46-6.06-1.45 6.05c-.04.18-.1.3-.17.36-.07.06-.19.09-.35.09zM20.1 12.66c-.5 0-1-.06-1.48-.17-.48-.11-.85-.24-1.1-.37-.16-.09-.27-.19-.3-.27a.6.6 0 0 1-.06-.27v-.45c0-.18.07-.27.2-.27.05 0 .1.01.16.03l.2.09c.27.12.56.22.88.28.32.06.64.1.95.1.5 0 .89-.09 1.16-.26.27-.18.42-.42.42-.74 0-.22-.07-.4-.21-.55-.14-.15-.4-.28-.78-.41l-1.12-.35c-.56-.18-.98-.44-1.24-.78a1.8 1.8 0 0 1-.39-1.13c0-.33.07-.62.21-.87.14-.25.33-.47.57-.64.24-.18.51-.31.83-.4.32-.09.65-.13 1-.13.17 0 .35.01.53.04.18.02.35.06.51.09.16.04.31.08.45.13.14.05.25.1.33.16a.7.7 0 0 1 .23.2.5.5 0 0 1 .07.28v.41c0 .18-.07.28-.2.28a.9.9 0 0 1-.34-.1 4.1 4.1 0 0 0-1.73-.35c-.45 0-.8.07-1.05.22-.25.15-.37.38-.37.69 0 .22.08.41.23.56.16.15.45.3.86.43l1.1.35c.55.18.96.42 1.2.74.25.32.37.69.37 1.1 0 .34-.07.65-.2.92-.14.27-.33.51-.57.7-.24.2-.53.34-.87.45-.35.11-.72.16-1.12.16z"/></svg></span></span></div>
+<a class="btn" href="https://github.com/sreecharan-desu/experiments/tree/main/apps/aws-ec2-instance" rel="noopener">View source on GitHub <span aria-hidden="true">↗</span></a>
+<section class="box"><h2>Files</h2><pre class="tree">apps/aws-ec2-instance/
+├── .github/
+│   ├── workflows/
+│   └── dependabot.yml
+├── test/
+│   └── app.test.js
+├── app.js
+├── index.js
+├── package.json
+└── README.md</pre></section>
+<section class="box"><h2>README</h2><div class="md"><h1>aws-ec2-instance</h1>
+<p>Minimal Express 5 app used to practice deploying a Node.js server on AWS EC2.</p>
+<h2>Stack</h2>
+<p>Node.js (22+ recommended) · Express 5</p>
+<h2>Run locally</h2>
+<pre><code class="language-bash">npm ci
+npm start
+curl http://localhost:8080/   # Hello World from EC2!
+</code></pre>
+<p>The server listens on port <code>8080</code> by default. Set <code>PORT</code> to override it.</p>
+<h2>Test</h2>
+<pre><code class="language-bash">npm test
+</code></pre>
+<p>Uses the built-in <code>node --test</code> runner; no extra dependencies.</p>
+<h2>Deploying to EC2 (generic notes)</h2>
+<ol>
+<li>Launch an instance with Node.js installed and clone this repository onto it.</li>
+<li>Run <code>npm ci --omit=dev</code>.</li>
+<li>In the instance&#39;s security group, allow inbound TCP on the port the app uses (8080 by default) from the sources you want to permit.</li>
+<li>Start the app with <code>npm start</code>, ideally under a process manager such as systemd or pm2 so it restarts on failure.</li>
+<li>Visit <code>http://&lt;instance-public-address&gt;:8080/</code>.</li>
+</ol>
+<h2>Environment</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Default</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>PORT</code></td>
+<td><code>8080</code></td>
+<td>Listening port</td>
+</tr>
+</tbody></table>
+<p>No secrets are required.</p>
+</div></section>
+</div></body></html>

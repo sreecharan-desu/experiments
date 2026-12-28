@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tRPC Playground · experiments</title><meta name="description" content="Trpc playground: a mongodb and jwt server with node, next.js and react + vite clients">
+<meta property="og:image" content="/previews/trpc-playground.webp"><style>
+:root{--bg:#fafafa;--card:#fff;--line:#e5e5e5;--line2:#eee;--fg:#171717;--mute:#525252;--soft:#737373;--icon:#404040}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ti{display:inline-flex;align-items:center;justify-content:center;color:var(--icon);height:26px;min-width:26px;flex:none}
+.ti svg{display:block;width:26px;height:26px;fill:currentColor}
+.ti-txt{font-size:12px;font-weight:500;letter-spacing:.01em;background:#f0f0f0;border:0;border-radius:6px;padding:0 8px;height:22px;min-width:0;color:#737373;white-space:nowrap}
+
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 96px}
+.back{display:inline-flex;gap:6px;align-items:center;color:var(--mute);text-decoration:none;font-size:15px;margin-bottom:28px}
+.back:hover{color:var(--fg)}
+h1.t{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;font-weight:600}
+.lead{font-size:19px;color:var(--mute);margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:0 0 22px}
+.badge{font-size:13px;font-weight:600;border-radius:999px;padding:3px 12px;border:1px solid}
+.icons{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#171717;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;font-weight:600;font-size:15px;border:1px solid #171717}
+.btn:hover{background:#000}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--mute);font-size:15px;margin:22px 0 0}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:28px 0 0}
+section.box>h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 14px;font-weight:600}
+pre.tree{margin:0;overflow:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#262626}
+.md{overflow-wrap:anywhere}
+.md h1,.md h2,.md h3,.md h4{line-height:1.25;margin:1.6em 0 .5em;letter-spacing:-.01em}
+.md>:first-child{margin-top:0}
+.md h1{font-size:26px}.md h2{font-size:21px;border-bottom:1px solid var(--line2);padding-bottom:6px}.md h3{font-size:17px}
+.md p,.md ul,.md ol{margin:.7em 0}
+.md a{color:#2563eb}
+.md code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:#f5f5f5;border-radius:5px;padding:2px 5px}
+.md pre{background:#f5f5f5;border:1px solid var(--line2);border-radius:10px;padding:14px 16px;overflow:auto}
+.md pre code{background:none;padding:0;font-size:13px}
+.md table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}
+.md th,.md td{border:1px solid var(--line);padding:6px 12px;text-align:left}
+.md th{background:#fafafa}
+.md img{max-width:100%;height:auto;border-radius:8px}
+.md blockquote{margin:1em 0;padding:2px 16px;border-left:3px solid var(--line);color:var(--mute)}
+.md hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← experiments</a>
+<h1 class="t">tRPC Playground</h1>
+<p class="lead">Trpc playground: a mongodb and jwt server with node, next.js and react + vite clients. trpc v10, zod, typescript.</p>
+<div class="meta"><span class="badge" style="color:#0f766e;background:#f0fdfa;border-color:#0f766e33">Apis &amp; backends</span><span class="icons"><span class="ti" title="tRPC"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="tRPC" fill="currentColor"><title>tRPC</title><path d="M24 12c0 6.62-5.38 12-12 12S0 18.62 0 12 5.38 0 12 0s12 5.38 12 12ZM1.21 12A10.78 10.78 0 0 0 12 22.79 10.78 10.78 0 0 0 22.79 12 10.78 10.78 0 0 0 12 1.21 10.78 10.78 0 0 0 1.21 12Zm10.915-6.086 2.162 1.248a.25.25 0 0 1 .125.217v1.103l2.473 1.428a.25.25 0 0 1 .125.217v2.355l.955.551a.25.25 0 0 1 .125.217v2.496a.25.25 0 0 1-.125.217l-2.162 1.248a.25.25 0 0 1-.25 0l-.956-.552-2.472 1.427a.25.25 0 0 1-.25 0l-2.472-1.427-.956.552a.25.25 0 0 1-.25 0l-2.162-1.248a.25.25 0 0 1-.125-.217V13.25a.25.25 0 0 1 .125-.217l.955-.551v-2.355a.25.25 0 0 1 .125-.217l2.473-1.428V7.38a.25.25 0 0 1 .125-.217l2.162-1.248a.25.25 0 0 1 .25 0Zm1.268 10.049a.25.25 0 0 1-.125-.217V13.25a.25.25 0 0 1 .125-.217l2.16-1.248a.25.25 0 0 1 .25 0l.707.408v-1.922l-2.098-1.21v.814a.25.25 0 0 1-.125.217l-2.162 1.248a.25.25 0 0 1-.25 0l-2.162-1.248a.25.25 0 0 1-.125-.217V9.06L7.49 10.271v1.922l.707-.408a.25.25 0 0 1 .25 0l2.16 1.248a.25.25 0 0 1 .125.217v2.496a.25.25 0 0 1-.125.217l-.705.408L12 17.582l2.098-1.211ZM10.088 9.73l1.662.96V8.766l-1.662-.955Zm3.824 0V7.811l-1.662.955v1.924ZM12 6.418l-1.66.96 1.66.954 1.66-.954Zm-5.59 9.184 1.66.958v-1.921l-1.66-.956Zm3.822 0v-1.92l-1.662.957v1.923Zm-1.91-3.311-1.662.96 1.661.955 1.66-.956Zm5.446 3.31 1.66.96v-1.922l-1.66-.956Zm3.822 0v-1.918l-1.662.956v1.922Zm-1.912-3.31-1.66.96 1.66.955 1.66-.956Z"/></svg></span><span class="ti" title="MongoDB"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="MongoDB" fill="currentColor"><title>MongoDB</title><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342 11.342 0 003.639-8.464c.01-.814-.103-1.662-.197-2.218zm-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405z"/></svg></span><span class="ti" title="JSON Web Tokens"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="JSON Web Tokens" fill="currentColor"><title>JSON Web Tokens</title><path d="M10.2 0v6.456L12 8.928l1.8-2.472V0zm3.6 6.456v3.072l2.904-.96L20.52 3.36l-2.928-2.136zm2.904 2.112l-1.8 2.496 2.928.936 6.144-1.992-1.128-3.432zM17.832 12l-2.928.936 1.8 2.496 6.144 1.992 1.128-3.432zm-1.128 3.432l-2.904-.96v3.072l3.792 5.232 2.928-2.136zM13.8 17.544L12 15.072l-1.8 2.472V24h3.6zm-3.6 0v-3.072l-2.904.96L3.48 20.64l2.928 2.136zm-2.904-2.112l1.8-2.496L6.168 12 .024 13.992l1.128 3.432zM6.168 12l2.928-.936-1.8-2.496-6.144-1.992-1.128 3.432zm1.128-3.432l2.904.96V6.456L6.408 1.224 3.48 3.36Z"/></svg></span><span class="ti" title="Next.js"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Next.js" fill="currentColor"><title>Next.js</title><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></svg></span><span class="ti" title="React"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="React" fill="currentColor"><title>React</title><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></svg></span><span class="ti" title="Vite"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Vite" fill="currentColor"><title>Vite</title><path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/></svg></span></span></div>
+<a class="btn" href="https://github.com/sreecharan-desu/experiments/tree/main/apps/trpc-playground" rel="noopener">View source on GitHub <span aria-hidden="true">↗</span></a>
+<section class="box"><h2>Files</h2><pre class="tree">apps/trpc-playground/
+├── client/
+│   └── index.ts
+├── next/
+│   ├── public/
+│   ├── src/
+│   ├── next.config.js
+│   ├── package.json
+│   ├── README.md
+│   └── tsconfig.json
+├── react/
+│   ├── public/
+│   ├── src/
+│   ├── index.html
+│   ├── package.json
+│   ├── README.md
+│   ├── tsconfig.json
+│   ├── tsconfig.node.json
+│   └── … 1 more
+├── server/
+│   ├── db/
+│   ├── middleware/
+│   ├── routers/
+│   ├── index.ts
+│   └── trpc.ts
+├── package.json
+├── README.md
+└── tsconfig.json</pre></section>
+<section class="box"><h2>README</h2><div class="md"><h1>trpc-playground</h1>
+<p>trpc playground: a standalone server with mongodb and jwt middleware, plus next.js and react clients.</p>
+<pre><code>server/   trpc server (mongoose, jwt)
+client/   node client
+next/     next.js app with trpc api route (todo and user routers)
+react/    react + vite client
+</code></pre>
+<h2>stack</h2>
+<p>@trpc/server 10 · zod · mongoose · jsonwebtoken · next.js 13 · react 18 · vite · typescript</p>
+<h2>run locally</h2>
+<pre><code class="language-bash">npm install &amp;&amp; cp .env.example .env
+npx tsx --env-file=.env server/index.ts      # :3000
+cd next &amp;&amp; npm install &amp;&amp; npm run dev
+cd react &amp;&amp; npm install &amp;&amp; npm run dev
+</code></pre>
+<h2>env</h2>
+<p>copy <code>.env.example</code> to <code>.env</code>: <code>MONGODB_URI</code>, <code>JWT_SECRET</code>.</p>
+<h2>Consistency &amp; Discipline</h2>
+<p>This project is maintained regularly to ensure documentation clarity and code quality. Small, daily improvements are prioritized over large, infrequent updates.</p>
+</div></section>
+</div></body></html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none">
+  <!-- Background circle with gradient -->
+  <defs>
+    <radialGradient id="grad1" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color: #2e2e2e; stop-opacity: 1" />
+      <stop offset="100%" style="stop-color: #000000; stop-opacity: 1" />
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="50" r="48" fill="url(#grad1)" stroke="white" stroke-width="2" />
+
+  <!-- Ink droplet with a smoother curve -->
+  <path d="M60 25 C66 40, 74 50, 60 65 C46 50, 54 40, 60 25 Z" fill="white" />
+
+  <!-- Echo waves with refined curvature -->
+  <path d="M40 40 Q38 50, 40 60 Q42 55, 40 50" stroke="white" stroke-width="2" stroke-linecap="round" />
+  <path d="M80 40 Q82 50, 80 60 Q78 55, 80 50" stroke="white" stroke-width="2" stroke-linecap="round" />
+</svg>

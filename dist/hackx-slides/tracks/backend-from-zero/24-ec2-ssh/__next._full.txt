@@ -1,0 +1,65 @@
+1:"$Sreact.fragment"
+2:I[59919,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"ThemeProvider"]
+3:I[39756,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"default"]
+4:I[37457,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"default"]
+6:I[97367,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+a:I[97367,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"ViewportBoundary"]
+c:I[97367,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"MetadataBoundary"]
+e:I[68027,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"default",1]
+:HL["/hackx-slides/_next/static/chunks/0i9dr0ph2hsl1.css","style"]
+:HL["/hackx-slides/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hackx-slides/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hackx-slides/_next/static/media/8e6fa89aa22d24ec-s.p.2o7m9ogm38dql.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hackx-slides/_next/static/media/a218039a3287bcfd-s.p.43zbiuwnnoiok.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hackx-slides/_next/static/media/e2334d715941921e-s.p.3o_v2fun1jzxk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+9:X
+0:{"P":null,"c":["","tracks","backend-from-zero","24-ec2-ssh",""],"q":"","i":false,"f":[[["",{"children":["tracks",{"children":[["trackId","backend-from-zero","d",[]],{"children":[["lessonId","24-ec2-ssh","d",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/hackx-slides/_next/static/chunks/0i9dr0ph2hsl1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"poppins_39de20a3-module__8LurOG__variable geist_mono_8d43a2aa-module__8Li5zG__variable h-full antialiased","suppressHydrationWarning":true,"children":["$","body",null,{"className":"min-h-full bg-background text-foreground font-sans","children":["$","$L2",null,{"children":["$","div",null,{"className":"flex min-h-full flex-col","children":[["$","div",null,{"className":"flex-1","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"children":["$","div",null,{"className":"flex justify-end px-4 py-4 sm:px-6 sm:py-5","children":["$","p",null,{"className":"flex items-center gap-1 text-[11px] leading-none text-muted sm:text-xs","children":[["$","span",null,{"children":"Made with"}],["$","span",null,{"className":"text-[0.85em] text-[var(--brand-coral)]","aria-hidden":true,"children":"♥"}],["$","span",null,{"children":"by"}],["$","a",null,{"href":"https://sreecharandesu.in","target":"_blank","rel":"noreferrer","className":"text-muted underline decoration-border underline-offset-[3px] transition-colors hover:text-foreground hover:decoration-foreground/40","children":"Sreecharan"}]]}]}]}]]}]}]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L5",[["$","script","script-0",{"src":"/hackx-slides/_next/static/chunks/344mxhisvybwo.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/hackx-slides/_next/static/chunks/1wycz2o5ikc9c.js","async":true,"nonce":"$undefined"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],{},null,false,null]},null,false,"$9"]},null,false,"$9"]},null,false,"$9"]},null,false,null],["$","$1","h",{"children":[null,["$","$La",null,{"children":"$Lb"}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":"$Ld"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],false]],"m":"$undefined","G":["$e",[["$","link","0",{"rel":"stylesheet","href":"/hackx-slides/_next/static/chunks/0i9dr0ph2hsl1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"a4Pg9R4VIMq4FuQ_t__nH"}
+f:I[56628,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js","/hackx-slides/_next/static/chunks/344mxhisvybwo.js","/hackx-slides/_next/static/chunks/1wycz2o5ikc9c.js"],"ClassicNavbar"]
+10:I[9308,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js","/hackx-slides/_next/static/chunks/344mxhisvybwo.js","/hackx-slides/_next/static/chunks/1wycz2o5ikc9c.js"],"MarkdownContent"]
+9:C
+11:T5ca,
+# A tiny Ubuntu box
+
+Laptop was fine. Now we want a public address. One Ubuntu machine, **same region as SES** (`ap-south-1`). We click the console together. Don't jump ahead.
+
+### Open EC2
+
+1. [console.aws.amazon.com](https://console.aws.amazon.com) → search **EC2**
+2. Region top-right: **Mumbai `ap-south-1`**
+
+### Launch
+
+1. **Instances** → **Launch instances**
+2. Name: `club-portal-api`
+3. AMI: **Ubuntu Server 24.04 LTS** · 64-bit (x86)
+4. Type: `t3.micro` (or `t2.micro`)
+5. Key pair: create `club-portal` → RSA → **`.pem`** → download once
+
+### Who can knock
+
+Network → **Edit**: public IP **Enable**. Security group `club-portal-sg`:
+
+| Door | Port | Who | Why |
+| --- | ---: | --- | --- |
+| SSH | 22 | **My IP** | only your laptop |
+| HTTP | 80 | Anywhere | Nginx / Certbot |
+| HTTPS | 443 | Anywhere | TLS |
+
+Leave **4000 closed**. Nginx talks to Express on localhost. Don't expose 4000 "just to test."
+
+Launch. Wait for Running + 2/2 checks. Copy **Public IPv4**. After Nginx that's `http://THAT_IP/health` — **no domain**. Elastic IP only if you care about stop/start or you actually have DNS.
+
+```bash
+chmod 400 ~/Downloads/club-portal.pem
+ssh -i ~/Downloads/club-portal.pem ubuntu@PASTE_PUBLIC_IP
+```
+
+Type `yes`. Then `sudo apt update && sudo apt upgrade -y`.
+
+Database stays on Neon. This box is just Node, Nginx, PM2. Neon still needs `DATABASE_URL` **on this machine** (next slide). Without it, public `/health` works and live register does not.
+5:["$","div",null,{"className":"min-h-screen","children":[["$","$Lf",null,{"trackId":"backend-from-zero","trackTitle":"Backend From Zero","currentIndex":23,"total":35,"lessons":[{"id":"01-what-you-own","title":"1. Let's read the map together","order":1,"slug":"01-what-you-own"},{"id":"02-backend-like-youre-5","title":"2. Why the browser is not allowed near the database","order":2,"slug":"02-backend-like-youre-5"},{"id":"03-our-architecture","title":"3. Folders you can explain out loud","order":3,"slug":"03-our-architecture"},{"id":"04-install-tools","title":"4. Node, and a robot on AWS","order":4,"slug":"04-install-tools"},{"id":"05-npm-init","title":"5. Empty folder, dump packages in","order":5,"slug":"05-npm-init"},{"id":"06-first-express-server","title":"6. Just make it say hello","order":6,"slug":"06-first-express-server"},{"id":"07-neon-prisma","title":"7. Postgres, but not on your machine","order":7,"slug":"07-neon-prisma"},{"id":"08-connect-db","title":"8. People, and the tokens we email them","order":8,"slug":"08-connect-db"},{"id":"09-auth-flow-big-picture","title":"9. One person, start to finish","order":9,"slug":"09-auth-flow-big-picture"},{"id":"10-register","title":"10. Someone wants in","order":10,"slug":"10-register"},{"id":"11-mail-helper","title":"11. One sendMail","order":11,"slug":"11-mail-helper"},{"id":"12-amazon-ses","title":"12. SES, without buying a domain","order":12,"slug":"12-amazon-ses"},{"id":"13-verify-email","title":"13. They prove they own the inbox","order":13,"slug":"13-verify-email"},{"id":"14-login-jwt","title":"14. Come back tomorrow","order":14,"slug":"14-login-jwt"},{"id":"15-auth-middleware","title":"15. The bouncer","order":15,"slug":"15-auth-middleware"},{"id":"16-get-me","title":"16. Who am I right now?","order":16,"slug":"16-get-me"},{"id":"17-forgot-reset","title":"17. They lost the password","order":17,"slug":"17-forgot-reset"},{"id":"18-chat-stub","title":"18. The members room","order":18,"slug":"18-chat-stub"},{"id":"19-wire-server","title":"19. Open the building","order":19,"slug":"19-wire-server"},{"id":"20-curl-demo","title":"20. Walk someone through the door","order":20,"slug":"20-curl-demo"},{"id":"21-git-github","title":"21. Get it off your laptop","order":21,"slug":"21-git-github"},{"id":"22-cicd-why","title":"22. Push, and the box updates","order":22,"slug":"22-cicd-why"},{"id":"23-github-actions","title":"23. Secrets, the DB, and proving deploy","order":23,"slug":"23-github-actions"},{"id":"24-ec2-ssh","title":"24. A tiny Ubuntu box","order":24,"slug":"24-ec2-ssh"},{"id":"25-server-setup","title":"25. Clone it on the box","order":25,"slug":"25-server-setup"},{"id":"26-nginx","title":"26. Nginx, not port 4000","order":26,"slug":"26-nginx"},{"id":"27-attach-domain","title":"27. Domain? Only if you already have one","order":27,"slug":"27-attach-domain"},{"id":"28-https","title":"28. HTTPS is extra","order":28,"slug":"28-https"},{"id":"29-aws-pitch","title":"29. What would you say if they ask about AWS?","order":29,"slug":"29-aws-pitch"},{"id":"30-ps-checklist","title":"30. Can you show what they asked for?","order":30,"slug":"30-ps-checklist"},{"id":"31-teach-order","title":"31. How we use the hours","order":31,"slug":"31-teach-order"},{"id":"32-common-mistakes","title":"32. What actually breaks","order":32,"slug":"32-common-mistakes"},{"id":"33-sources-pack","title":"33. Links, after people pack up","order":33,"slug":"33-sources-pack"},{"id":"34-teardown","title":"34. Turn it off","order":34,"slug":"34-teardown"},{"id":"35-close","title":"35. You can explain this now","order":35,"slug":"35-close"}],"prevId":"23-github-actions","nextId":"25-server-setup"}],["$","$L10",null,{"content":"$11"}]]}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+12:I[27201,["/hackx-slides/_next/static/chunks/1kn5cq3syqn-n.js"],"IconMark"]
+8:null
+d:[["$","title","0",{"children":"hackx"}],["$","meta","1",{"name":"description","content":"Learn by building — classic, readable tracks."}],["$","link","2",{"rel":"shortcut icon","href":"/hackx-slides/hackx-logo.png"}],["$","link","3",{"rel":"icon","href":"/hackx-slides/hackx-logo.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/hackx-slides/hackx-logo.png"}],["$","$L12","5",{}]]

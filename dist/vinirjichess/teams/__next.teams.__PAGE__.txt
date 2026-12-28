@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[47257,["/vinirjichess/_next/static/chunks/ff1a16fafef87110.js","/vinirjichess/_next/static/chunks/a2dfb6fc5208ab9b.js"],"ClientPageRoot"]
+3:I[21388,["/vinirjichess/_next/static/chunks/71ac08c01f206ef3.js","/vinirjichess/_next/static/chunks/47c3bb43a2f8de80.js","/vinirjichess/_next/static/chunks/429853cd66e562db.js","/vinirjichess/_next/static/chunks/460afbdc96002a6d.js","/vinirjichess/_next/static/chunks/d83295ae0c8af667.js","/vinirjichess/_next/static/chunks/7e71eb20160e23ae.js","/vinirjichess/_next/static/chunks/6633c9f2a41f2f1a.js","/vinirjichess/_next/static/chunks/4bc6dde0cb6d8310.js","/vinirjichess/_next/static/chunks/5a6b98dae4183f8c.js","/vinirjichess/_next/static/chunks/1be266ce1b6b6749.js"],"default"]
+6:I[97367,["/vinirjichess/_next/static/chunks/ff1a16fafef87110.js","/vinirjichess/_next/static/chunks/a2dfb6fc5208ab9b.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"buildId":"GZt9-aQPv7iE3Bd7cOUxO","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/vinirjichess/_next/static/chunks/1be266ce1b6b6749.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+4:{}
+5:{}
+8:null

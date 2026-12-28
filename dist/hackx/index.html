@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HackX · experiments</title><meta name="description" content="Course site for hackx.wtf with razorpay checkout and a launch coupon">
+<meta property="og:image" content="/previews/hackx.webp"><style>
+:root{--bg:#fafafa;--card:#fff;--line:#e5e5e5;--line2:#eee;--fg:#171717;--mute:#525252;--soft:#737373;--icon:#404040}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ti{display:inline-flex;align-items:center;justify-content:center;color:var(--icon);height:26px;min-width:26px;flex:none}
+.ti svg{display:block;width:26px;height:26px;fill:currentColor}
+.ti-txt{font-size:12px;font-weight:500;letter-spacing:.01em;background:#f0f0f0;border:0;border-radius:6px;padding:0 8px;height:22px;min-width:0;color:#737373;white-space:nowrap}
+
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 96px}
+.back{display:inline-flex;gap:6px;align-items:center;color:var(--mute);text-decoration:none;font-size:15px;margin-bottom:28px}
+.back:hover{color:var(--fg)}
+h1.t{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;font-weight:600}
+.lead{font-size:19px;color:var(--mute);margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:0 0 22px}
+.badge{font-size:13px;font-weight:600;border-radius:999px;padding:3px 12px;border:1px solid}
+.icons{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#171717;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;font-weight:600;font-size:15px;border:1px solid #171717}
+.btn:hover{background:#000}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--mute);font-size:15px;margin:22px 0 0}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:28px 0 0}
+section.box>h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 14px;font-weight:600}
+pre.tree{margin:0;overflow:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#262626}
+.md{overflow-wrap:anywhere}
+.md h1,.md h2,.md h3,.md h4{line-height:1.25;margin:1.6em 0 .5em;letter-spacing:-.01em}
+.md>:first-child{margin-top:0}
+.md h1{font-size:26px}.md h2{font-size:21px;border-bottom:1px solid var(--line2);padding-bottom:6px}.md h3{font-size:17px}
+.md p,.md ul,.md ol{margin:.7em 0}
+.md a{color:#2563eb}
+.md code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:#f5f5f5;border-radius:5px;padding:2px 5px}
+.md pre{background:#f5f5f5;border:1px solid var(--line2);border-radius:10px;padding:14px 16px;overflow:auto}
+.md pre code{background:none;padding:0;font-size:13px}
+.md table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}
+.md th,.md td{border:1px solid var(--line);padding:6px 12px;text-align:left}
+.md th{background:#fafafa}
+.md img{max-width:100%;height:auto;border-radius:8px}
+.md blockquote{margin:1em 0;padding:2px 16px;border-left:3px solid var(--line);color:var(--mute)}
+.md hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← experiments</a>
+<h1 class="t">HackX</h1>
+<p class="lead">Course site for hackx.wtf with razorpay checkout and a launch coupon. next.js, next-auth, node video transcoding worker.</p>
+<div class="meta"><span class="badge" style="color:#4f46e5;background:#eef2ff;border-color:#4f46e533">Full-stack apps</span><span class="icons"><span class="ti" title="Next.js"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Next.js" fill="currentColor"><title>Next.js</title><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></svg></span><span class="ti ti-txt" title="NextAuth">NextAuth</span><span class="ti" title="Razorpay"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Razorpay" fill="currentColor"><title>Razorpay</title><path d="M22.436 0l-11.91 7.773-1.174 4.276 6.625-4.297L11.65 24h4.391l6.395-24zM14.26 10.098L3.389 17.166 1.564 24h9.008l3.688-13.902Z"/></svg></span><span class="ti" title="Node.js"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Node.js" fill="currentColor"><title>Node.js</title><path d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></svg></span></span></div>
+<a class="btn" href="https://github.com/sreecharan-desu/experiments/tree/main/apps/hackx" rel="noopener">View source on GitHub <span aria-hidden="true">↗</span></a>
+<section class="box"><h2>Files</h2><pre class="tree">apps/hackx/
+├── public/
+│   ├── covers/
+│   ├── syllabus/
+│   ├── globe.svg
+│   ├── icon.svg
+│   ├── logo.png
+│   ├── logo.svg
+│   └── next.svg
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── lib/
+│   ├── types/
+│   ├── auth.ts
+│   └── proxy.ts
+├── worker/
+│   ├── package.json
+│   └── transcode.mjs
+├── eslint.config.mjs
+├── next.config.ts
+├── package.json
+├── postcss.config.mjs
+├── README.md
+└── tsconfig.json</pre></section>
+<section class="box"><h2>README</h2><div class="md"><h1>hackx</h1>
+<p>course site for <a rel="noopener" href="https://hackx.wtf">hackx.wtf</a> with razorpay checkout and a launch coupon.</p>
+<h2>stack</h2>
+<p>next.js 16 · react 19 · next-auth · razorpay · tailwind css 4 · typescript · node worker for video transcoding (<code>worker/</code>)</p>
+<h2>run locally</h2>
+<pre><code class="language-bash">npm install
+cp .env.example .env.local
+npm run dev
+npm run worker          # optional transcode worker
+</code></pre>
+<h2>env</h2>
+<p>copy <code>.env.example</code> to <code>.env.local</code>.</p>
+</div></section>
+</div></body></html>

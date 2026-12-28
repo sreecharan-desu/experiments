@@ -1,0 +1,5 @@
+node_modules/
+portal/.work/
+portal/.tmp/
+.next/
+portal/shots/

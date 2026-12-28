@@ -1,0 +1,191 @@
+{
+ "portfolio-v0": {
+  "type": "vite",
+  "dir": ".",
+  "settleMs": 9000
+ },
+ "guava": {
+  "type": "vite",
+  "dir": "."
+ },
+ "nptel-iot-practice": {
+  "type": "vite",
+  "dir": "."
+ },
+ "chroma-post": {
+  "type": "vite",
+  "dir": ".",
+  "previewHide": [
+   "div.bg-red-50"
+  ]
+ },
+ "git-seek": {
+  "type": "vite",
+  "dir": "."
+ },
+ "kabuka": {
+  "type": "vite",
+  "dir": "."
+ },
+ "edge-ai": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "2025-prediction": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "echo-ink": {
+  "type": "vite",
+  "dir": "echoink-frontend",
+  "previewHide": [
+   "[role=status]",
+   "[class*=toast i]",
+   "[class*=Toastify]"
+  ]
+ },
+ "campus-hub": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "taskmaster": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "cookie-auth": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "studentlist": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "study-space": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "hho-admin": {
+  "type": "vite",
+  "dir": "frontend",
+  "force": "overview",
+  "reason": "admin panel behind a login that needs the Express/MongoDB API (frontend also imports react-router-dom, which is only declared at the repo root, so it does not build standalone)"
+ },
+ "vinirji": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "mango": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "aloe": {
+  "type": "next",
+  "dir": ".",
+  "forceStatic": [
+   "src/app/api/state/route.ts"
+  ],
+  "replace": [
+   {
+    "file": "src/app/page.tsx",
+    "from": "fetch(\"/api/state\"",
+    "to": "fetch(\"{{base}}/api/state\""
+   }
+  ]
+ },
+ "ci-cd-pipeline": {
+  "type": "next",
+  "dir": "."
+ },
+ "eigenh-ai": {
+  "type": "next",
+  "dir": "."
+ },
+ "hackx-slides": {
+  "type": "next",
+  "dir": "."
+ },
+ "hho-site": {
+  "type": "next",
+  "dir": "."
+ },
+ "youre-invited": {
+  "type": "next",
+  "dir": "."
+ },
+ "schat": {
+  "type": "next",
+  "dir": "."
+ },
+ "kits": {
+  "type": "next",
+  "dir": ".",
+  "failReason": "static export fails: server actions/headers() and API routes for razorpay checkout and protected downloads"
+ },
+ "hackx": {
+  "type": "next",
+  "dir": ".",
+  "failReason": "static export fails: server actions, next-auth and razorpay checkout need a Node runtime"
+ },
+ "getpgn": {
+  "type": "next",
+  "dir": ".",
+  "failReason": "static export fails: server actions and prisma/gemini API routes need a Node runtime"
+ },
+ "country-app": {
+  "type": "html",
+  "dir": "."
+ },
+ "internship-pow": {
+  "type": "vite",
+  "dir": "manuscripts"
+ },
+ "odoo-hackathon-2026": {
+  "type": "vite",
+  "dir": "apps/web"
+ },
+ "starter-templates": {
+  "type": "vite",
+  "dir": "react + ts + tailwind "
+ },
+ "campus-shield": {
+  "type": "vite",
+  "dir": "frontend"
+ },
+ "nebula-chatbot": {
+  "type": "next",
+  "dir": "llm-chatbot"
+ },
+ "vinirjichess": {
+  "type": "next",
+  "dir": ".",
+  "env": {
+   "NEXT_PUBLIC_FIREBASE_API_KEY": "placeholder-key",
+   "NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN": "example.firebaseapp.com",
+   "NEXT_PUBLIC_FIREBASE_PROJECT_ID": "example",
+   "NEXT_PUBLIC_FIREBASE_APP_ID": "1:000000000000:web:0000000000000000"
+  }
+ },
+ "prewise-requests": {
+  "type": "next",
+  "dir": "."
+ },
+ "trpc-playground": {
+  "type": "vite",
+  "dir": "react",
+  "force": "overview",
+  "reason": "the client is a single unstyled signup form for the tRPC server demo; nothing to explore without the API"
+ },
+ "redis-crud-cache-demo": {
+  "type": "html",
+  "dir": "frontend"
+ },
+ "spay": {
+  "type": "next",
+  "dir": "apps/user-app",
+  "dropDeps": [
+   "@repo/db",
+   "@repo/ui",
+   "bcrypt"
+  ]
+ }
+}

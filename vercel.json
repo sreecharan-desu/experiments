@@ -1,4 +1,808 @@
 {
   "cleanUrls": false,
-  "trailingSlash": false
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/2025-prediction",
+      "destination": "/2025-prediction/index.html"
+    },
+    {
+      "source": "/2025-prediction/:path((?!.*\\.).*)",
+      "destination": "/2025-prediction/index.html"
+    },
+    {
+      "source": "/aloe",
+      "destination": "/aloe/index.html"
+    },
+    {
+      "source": "/aloe/404",
+      "destination": "/aloe/404/index.html"
+    },
+    {
+      "source": "/aws-ec2-instance",
+      "destination": "/aws-ec2-instance/index.html"
+    },
+    {
+      "source": "/campus-hub",
+      "destination": "/campus-hub/index.html"
+    },
+    {
+      "source": "/campus-hub/:path((?!.*\\.).*)",
+      "destination": "/campus-hub/index.html"
+    },
+    {
+      "source": "/campus-shield",
+      "destination": "/campus-shield/index.html"
+    },
+    {
+      "source": "/campus-shield/:path((?!.*\\.).*)",
+      "destination": "/campus-shield/index.html"
+    },
+    {
+      "source": "/chroma-post",
+      "destination": "/chroma-post/index.html"
+    },
+    {
+      "source": "/chroma-post/:path((?!.*\\.).*)",
+      "destination": "/chroma-post/index.html"
+    },
+    {
+      "source": "/ci-cd-pipeline",
+      "destination": "/ci-cd-pipeline/index.html"
+    },
+    {
+      "source": "/ci-cd-pipeline/404",
+      "destination": "/ci-cd-pipeline/404/index.html"
+    },
+    {
+      "source": "/club-portal-backend",
+      "destination": "/club-portal-backend/index.html"
+    },
+    {
+      "source": "/containerization-docker",
+      "destination": "/containerization-docker/index.html"
+    },
+    {
+      "source": "/cookie-auth",
+      "destination": "/cookie-auth/index.html"
+    },
+    {
+      "source": "/cookie-auth/:path((?!.*\\.).*)",
+      "destination": "/cookie-auth/index.html"
+    },
+    {
+      "source": "/country-app",
+      "destination": "/country-app/index.html"
+    },
+    {
+      "source": "/dev-chronicles",
+      "destination": "/dev-chronicles/index.html"
+    },
+    {
+      "source": "/dsa",
+      "destination": "/dsa/index.html"
+    },
+    {
+      "source": "/echo-ink",
+      "destination": "/echo-ink/index.html"
+    },
+    {
+      "source": "/echo-ink/:path((?!.*\\.).*)",
+      "destination": "/echo-ink/index.html"
+    },
+    {
+      "source": "/edge-ai",
+      "destination": "/edge-ai/index.html"
+    },
+    {
+      "source": "/edge-ai/:path((?!.*\\.).*)",
+      "destination": "/edge-ai/index.html"
+    },
+    {
+      "source": "/eigenh-ai",
+      "destination": "/eigenh-ai/index.html"
+    },
+    {
+      "source": "/eigenh-ai/404",
+      "destination": "/eigenh-ai/404/index.html"
+    },
+    {
+      "source": "/eigenh-ai/_not-found",
+      "destination": "/eigenh-ai/_not-found/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents",
+      "destination": "/eigenh-ai/agents/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/appointment-agent",
+      "destination": "/eigenh-ai/agents/appointment-agent/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/appointment-agent/analytics",
+      "destination": "/eigenh-ai/agents/appointment-agent/analytics/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/follow-up-agent",
+      "destination": "/eigenh-ai/agents/follow-up-agent/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/follow-up-agent/analytics",
+      "destination": "/eigenh-ai/agents/follow-up-agent/analytics/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/insurance-agent",
+      "destination": "/eigenh-ai/agents/insurance-agent/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/insurance-agent/analytics",
+      "destination": "/eigenh-ai/agents/insurance-agent/analytics/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/payment-agent",
+      "destination": "/eigenh-ai/agents/payment-agent/index.html"
+    },
+    {
+      "source": "/eigenh-ai/agents/reputation-agent",
+      "destination": "/eigenh-ai/agents/reputation-agent/index.html"
+    },
+    {
+      "source": "/eigenh-ai/analytics",
+      "destination": "/eigenh-ai/analytics/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog",
+      "destination": "/eigenh-ai/blog/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/ai-answering-service-vs-front-desk-staff",
+      "destination": "/eigenh-ai/blog/ai-answering-service-vs-front-desk-staff/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/ai-dental-appointment-scheduling-and-recall",
+      "destination": "/eigenh-ai/blog/ai-dental-appointment-scheduling-and-recall/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/ai-front-desk-dental-clinics",
+      "destination": "/eigenh-ai/blog/ai-front-desk-dental-clinics/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/ai-front-desk-rollout-playbook",
+      "destination": "/eigenh-ai/blog/ai-front-desk-rollout-playbook/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/ai-voice-agents-for-dental-offices",
+      "destination": "/eigenh-ai/blog/ai-voice-agents-for-dental-offices/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/cost-of-a-missed-call-dental-practice",
+      "destination": "/eigenh-ai/blog/cost-of-a-missed-call-dental-practice/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/how-to-evaluate-ai-front-desk-dental",
+      "destination": "/eigenh-ai/blog/how-to-evaluate-ai-front-desk-dental/index.html"
+    },
+    {
+      "source": "/eigenh-ai/blog/unworked-recall-list-cost-dental",
+      "destination": "/eigenh-ai/blog/unworked-recall-list-cost-dental/index.html"
+    },
+    {
+      "source": "/eigenh-ai/book-demo",
+      "destination": "/eigenh-ai/book-demo/index.html"
+    },
+    {
+      "source": "/eigenh-ai/company",
+      "destination": "/eigenh-ai/company/index.html"
+    },
+    {
+      "source": "/eigenh-ai/company/careers",
+      "destination": "/eigenh-ai/company/careers/index.html"
+    },
+    {
+      "source": "/eigenh-ai/company/trust",
+      "destination": "/eigenh-ai/company/trust/index.html"
+    },
+    {
+      "source": "/eigenh-ai/company/values",
+      "destination": "/eigenh-ai/company/values/index.html"
+    },
+    {
+      "source": "/eigenh-ai/contact",
+      "destination": "/eigenh-ai/contact/index.html"
+    },
+    {
+      "source": "/eigenh-ai/cookies",
+      "destination": "/eigenh-ai/cookies/index.html"
+    },
+    {
+      "source": "/eigenh-ai/demo",
+      "destination": "/eigenh-ai/demo/index.html"
+    },
+    {
+      "source": "/eigenh-ai/faq",
+      "destination": "/eigenh-ai/faq/index.html"
+    },
+    {
+      "source": "/eigenh-ai/features",
+      "destination": "/eigenh-ai/features/index.html"
+    },
+    {
+      "source": "/eigenh-ai/features/communications",
+      "destination": "/eigenh-ai/features/communications/index.html"
+    },
+    {
+      "source": "/eigenh-ai/features/forms",
+      "destination": "/eigenh-ai/features/forms/index.html"
+    },
+    {
+      "source": "/eigenh-ai/features/schedules",
+      "destination": "/eigenh-ai/features/schedules/index.html"
+    },
+    {
+      "source": "/eigenh-ai/pricing",
+      "destination": "/eigenh-ai/pricing/index.html"
+    },
+    {
+      "source": "/eigenh-ai/privacy-policy",
+      "destination": "/eigenh-ai/privacy-policy/index.html"
+    },
+    {
+      "source": "/eigenh-ai/refund-policy",
+      "destination": "/eigenh-ai/refund-policy/index.html"
+    },
+    {
+      "source": "/eigenh-ai/schedule",
+      "destination": "/eigenh-ai/schedule/index.html"
+    },
+    {
+      "source": "/eigenh-ai/sitemap",
+      "destination": "/eigenh-ai/sitemap/index.html"
+    },
+    {
+      "source": "/eigenh-ai/specialties",
+      "destination": "/eigenh-ai/specialties/index.html"
+    },
+    {
+      "source": "/eigenh-ai/specialties/dental",
+      "destination": "/eigenh-ai/specialties/dental/index.html"
+    },
+    {
+      "source": "/eigenh-ai/terms-of-use",
+      "destination": "/eigenh-ai/terms-of-use/index.html"
+    },
+    {
+      "source": "/eigenh-ai/tools",
+      "destination": "/eigenh-ai/tools/index.html"
+    },
+    {
+      "source": "/eigenh-ai/tools/recall-backlog",
+      "destination": "/eigenh-ai/tools/recall-backlog/index.html"
+    },
+    {
+      "source": "/getpgn",
+      "destination": "/getpgn/index.html"
+    },
+    {
+      "source": "/git-seek",
+      "destination": "/git-seek/index.html"
+    },
+    {
+      "source": "/git-seek/:path((?!.*\\.).*)",
+      "destination": "/git-seek/index.html"
+    },
+    {
+      "source": "/guava",
+      "destination": "/guava/index.html"
+    },
+    {
+      "source": "/guava/:path((?!.*\\.).*)",
+      "destination": "/guava/index.html"
+    },
+    {
+      "source": "/hackx",
+      "destination": "/hackx/index.html"
+    },
+    {
+      "source": "/hackx-slides",
+      "destination": "/hackx-slides/index.html"
+    },
+    {
+      "source": "/hackx-slides/404",
+      "destination": "/hackx-slides/404/index.html"
+    },
+    {
+      "source": "/hackx-slides/_not-found",
+      "destination": "/hackx-slides/_not-found/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero",
+      "destination": "/hackx-slides/tracks/backend-from-zero/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/01-what-you-own",
+      "destination": "/hackx-slides/tracks/backend-from-zero/01-what-you-own/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/02-backend-like-youre-5",
+      "destination": "/hackx-slides/tracks/backend-from-zero/02-backend-like-youre-5/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/03-our-architecture",
+      "destination": "/hackx-slides/tracks/backend-from-zero/03-our-architecture/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/04-install-tools",
+      "destination": "/hackx-slides/tracks/backend-from-zero/04-install-tools/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/05-npm-init",
+      "destination": "/hackx-slides/tracks/backend-from-zero/05-npm-init/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/06-first-express-server",
+      "destination": "/hackx-slides/tracks/backend-from-zero/06-first-express-server/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/07-neon-prisma",
+      "destination": "/hackx-slides/tracks/backend-from-zero/07-neon-prisma/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/08-connect-db",
+      "destination": "/hackx-slides/tracks/backend-from-zero/08-connect-db/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/09-auth-flow-big-picture",
+      "destination": "/hackx-slides/tracks/backend-from-zero/09-auth-flow-big-picture/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/10-register",
+      "destination": "/hackx-slides/tracks/backend-from-zero/10-register/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/11-mail-helper",
+      "destination": "/hackx-slides/tracks/backend-from-zero/11-mail-helper/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/12-amazon-ses",
+      "destination": "/hackx-slides/tracks/backend-from-zero/12-amazon-ses/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/13-verify-email",
+      "destination": "/hackx-slides/tracks/backend-from-zero/13-verify-email/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/14-login-jwt",
+      "destination": "/hackx-slides/tracks/backend-from-zero/14-login-jwt/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/15-auth-middleware",
+      "destination": "/hackx-slides/tracks/backend-from-zero/15-auth-middleware/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/16-get-me",
+      "destination": "/hackx-slides/tracks/backend-from-zero/16-get-me/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/17-forgot-reset",
+      "destination": "/hackx-slides/tracks/backend-from-zero/17-forgot-reset/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/18-chat-stub",
+      "destination": "/hackx-slides/tracks/backend-from-zero/18-chat-stub/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/19-wire-server",
+      "destination": "/hackx-slides/tracks/backend-from-zero/19-wire-server/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/20-curl-demo",
+      "destination": "/hackx-slides/tracks/backend-from-zero/20-curl-demo/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/21-git-github",
+      "destination": "/hackx-slides/tracks/backend-from-zero/21-git-github/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/22-cicd-why",
+      "destination": "/hackx-slides/tracks/backend-from-zero/22-cicd-why/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/23-github-actions",
+      "destination": "/hackx-slides/tracks/backend-from-zero/23-github-actions/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/24-ec2-ssh",
+      "destination": "/hackx-slides/tracks/backend-from-zero/24-ec2-ssh/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/25-server-setup",
+      "destination": "/hackx-slides/tracks/backend-from-zero/25-server-setup/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/26-nginx",
+      "destination": "/hackx-slides/tracks/backend-from-zero/26-nginx/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/27-attach-domain",
+      "destination": "/hackx-slides/tracks/backend-from-zero/27-attach-domain/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/28-https",
+      "destination": "/hackx-slides/tracks/backend-from-zero/28-https/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/29-aws-pitch",
+      "destination": "/hackx-slides/tracks/backend-from-zero/29-aws-pitch/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/30-ps-checklist",
+      "destination": "/hackx-slides/tracks/backend-from-zero/30-ps-checklist/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/31-teach-order",
+      "destination": "/hackx-slides/tracks/backend-from-zero/31-teach-order/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/32-common-mistakes",
+      "destination": "/hackx-slides/tracks/backend-from-zero/32-common-mistakes/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/33-sources-pack",
+      "destination": "/hackx-slides/tracks/backend-from-zero/33-sources-pack/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/34-teardown",
+      "destination": "/hackx-slides/tracks/backend-from-zero/34-teardown/index.html"
+    },
+    {
+      "source": "/hackx-slides/tracks/backend-from-zero/35-close",
+      "destination": "/hackx-slides/tracks/backend-from-zero/35-close/index.html"
+    },
+    {
+      "source": "/hho-admin",
+      "destination": "/hho-admin/index.html"
+    },
+    {
+      "source": "/hho-site",
+      "destination": "/hho-site/index.html"
+    },
+    {
+      "source": "/hho-site/404",
+      "destination": "/hho-site/404/index.html"
+    },
+    {
+      "source": "/internship-pow",
+      "destination": "/internship-pow/index.html"
+    },
+    {
+      "source": "/internship-pow/:path((?!.*\\.).*)",
+      "destination": "/internship-pow/index.html"
+    },
+    {
+      "source": "/kabuka",
+      "destination": "/kabuka/index.html"
+    },
+    {
+      "source": "/kabuka/:path((?!.*\\.).*)",
+      "destination": "/kabuka/index.html"
+    },
+    {
+      "source": "/kits",
+      "destination": "/kits/index.html"
+    },
+    {
+      "source": "/leetcode-patterns",
+      "destination": "/leetcode-patterns/index.html"
+    },
+    {
+      "source": "/mango",
+      "destination": "/mango/index.html"
+    },
+    {
+      "source": "/mango/:path((?!.*\\.).*)",
+      "destination": "/mango/index.html"
+    },
+    {
+      "source": "/manusmriti-intern-tasks",
+      "destination": "/manusmriti-intern-tasks/index.html"
+    },
+    {
+      "source": "/nebula-chatbot",
+      "destination": "/nebula-chatbot/index.html"
+    },
+    {
+      "source": "/nebula-chatbot/404",
+      "destination": "/nebula-chatbot/404/index.html"
+    },
+    {
+      "source": "/nebula-chatbot/_not-found",
+      "destination": "/nebula-chatbot/_not-found/index.html"
+    },
+    {
+      "source": "/nebula-chatbot/chat",
+      "destination": "/nebula-chatbot/chat/index.html"
+    },
+    {
+      "source": "/nebula-chatbot/keys",
+      "destination": "/nebula-chatbot/keys/index.html"
+    },
+    {
+      "source": "/nebula-chatbot/login",
+      "destination": "/nebula-chatbot/login/index.html"
+    },
+    {
+      "source": "/nextauthx",
+      "destination": "/nextauthx/index.html"
+    },
+    {
+      "source": "/notification-service-synapstore",
+      "destination": "/notification-service-synapstore/index.html"
+    },
+    {
+      "source": "/nptel-iot-practice",
+      "destination": "/nptel-iot-practice/index.html"
+    },
+    {
+      "source": "/nptel-iot-practice/:path((?!.*\\.).*)",
+      "destination": "/nptel-iot-practice/index.html"
+    },
+    {
+      "source": "/number-to-words",
+      "destination": "/number-to-words/index.html"
+    },
+    {
+      "source": "/odoo-hackathon-2026",
+      "destination": "/odoo-hackathon-2026/index.html"
+    },
+    {
+      "source": "/odoo-hackathon-2026/:path((?!.*\\.).*)",
+      "destination": "/odoo-hackathon-2026/index.html"
+    },
+    {
+      "source": "/portfolio-v0",
+      "destination": "/portfolio-v0/index.html"
+    },
+    {
+      "source": "/portfolio-v0/:path((?!.*\\.).*)",
+      "destination": "/portfolio-v0/index.html"
+    },
+    {
+      "source": "/prewise-requests",
+      "destination": "/prewise-requests/index.html"
+    },
+    {
+      "source": "/project-template",
+      "destination": "/project-template/index.html"
+    },
+    {
+      "source": "/quantum-book",
+      "destination": "/quantum-book/index.html"
+    },
+    {
+      "source": "/redis-crud-cache-demo",
+      "destination": "/redis-crud-cache-demo/index.html"
+    },
+    {
+      "source": "/schat",
+      "destination": "/schat/index.html"
+    },
+    {
+      "source": "/schat/404",
+      "destination": "/schat/404/index.html"
+    },
+    {
+      "source": "/schat/chat",
+      "destination": "/schat/chat/index.html"
+    },
+    {
+      "source": "/schat-ws-server",
+      "destination": "/schat-ws-server/index.html"
+    },
+    {
+      "source": "/spay",
+      "destination": "/spay/index.html"
+    },
+    {
+      "source": "/spay/404",
+      "destination": "/spay/404/index.html"
+    },
+    {
+      "source": "/starter-templates",
+      "destination": "/starter-templates/index.html"
+    },
+    {
+      "source": "/student-education-api",
+      "destination": "/student-education-api/index.html"
+    },
+    {
+      "source": "/studentlist",
+      "destination": "/studentlist/index.html"
+    },
+    {
+      "source": "/studentlist/:path((?!.*\\.).*)",
+      "destination": "/studentlist/index.html"
+    },
+    {
+      "source": "/study-space",
+      "destination": "/study-space/index.html"
+    },
+    {
+      "source": "/study-space/:path((?!.*\\.).*)",
+      "destination": "/study-space/index.html"
+    },
+    {
+      "source": "/switch-incident-desk",
+      "destination": "/switch-incident-desk/index.html"
+    },
+    {
+      "source": "/taskmaster",
+      "destination": "/taskmaster/index.html"
+    },
+    {
+      "source": "/taskmaster/:path((?!.*\\.).*)",
+      "destination": "/taskmaster/index.html"
+    },
+    {
+      "source": "/todo-app",
+      "destination": "/todo-app/index.html"
+    },
+    {
+      "source": "/trpc-api",
+      "destination": "/trpc-api/index.html"
+    },
+    {
+      "source": "/trpc-playground",
+      "destination": "/trpc-playground/index.html"
+    },
+    {
+      "source": "/vinirji",
+      "destination": "/vinirji/index.html"
+    },
+    {
+      "source": "/vinirji/:path((?!.*\\.).*)",
+      "destination": "/vinirji/index.html"
+    },
+    {
+      "source": "/vinirjichess",
+      "destination": "/vinirjichess/index.html"
+    },
+    {
+      "source": "/vinirjichess/404",
+      "destination": "/vinirjichess/404/index.html"
+    },
+    {
+      "source": "/vinirjichess/_not-found",
+      "destination": "/vinirjichess/_not-found/index.html"
+    },
+    {
+      "source": "/vinirjichess/admin",
+      "destination": "/vinirjichess/admin/index.html"
+    },
+    {
+      "source": "/vinirjichess/admin/feedback",
+      "destination": "/vinirjichess/admin/feedback/index.html"
+    },
+    {
+      "source": "/vinirjichess/coach",
+      "destination": "/vinirjichess/coach/index.html"
+    },
+    {
+      "source": "/vinirjichess/lab",
+      "destination": "/vinirjichess/lab/index.html"
+    },
+    {
+      "source": "/vinirjichess/lab/coordinates",
+      "destination": "/vinirjichess/lab/coordinates/index.html"
+    },
+    {
+      "source": "/vinirjichess/lab/mate-in-one",
+      "destination": "/vinirjichess/lab/mate-in-one/index.html"
+    },
+    {
+      "source": "/vinirjichess/lab/mate-in-two",
+      "destination": "/vinirjichess/lab/mate-in-two/index.html"
+    },
+    {
+      "source": "/vinirjichess/lab/vinirji-storm",
+      "destination": "/vinirjichess/lab/vinirji-storm/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn",
+      "destination": "/vinirjichess/learn/index.html"
+    },
+    {
+      "source": "/vinirjichess/login",
+      "destination": "/vinirjichess/login/index.html"
+    },
+    {
+      "source": "/vinirjichess/play",
+      "destination": "/vinirjichess/play/index.html"
+    },
+    {
+      "source": "/vinirjichess/play/analysis",
+      "destination": "/vinirjichess/play/analysis/index.html"
+    },
+    {
+      "source": "/vinirjichess/play/computer",
+      "destination": "/vinirjichess/play/computer/index.html"
+    },
+    {
+      "source": "/vinirjichess/play/mini-4x8",
+      "destination": "/vinirjichess/play/mini-4x8/index.html"
+    },
+    {
+      "source": "/vinirjichess/play/mini-5x8",
+      "destination": "/vinirjichess/play/mini-5x8/index.html"
+    },
+    {
+      "source": "/vinirjichess/play/pawn-race",
+      "destination": "/vinirjichess/play/pawn-race/index.html"
+    },
+    {
+      "source": "/vinirjichess/profile",
+      "destination": "/vinirjichess/profile/index.html"
+    },
+    {
+      "source": "/vinirjichess/puzzles",
+      "destination": "/vinirjichess/puzzles/index.html"
+    },
+    {
+      "source": "/vinirjichess/puzzles/daily",
+      "destination": "/vinirjichess/puzzles/daily/index.html"
+    },
+    {
+      "source": "/vinirjichess/signup",
+      "destination": "/vinirjichess/signup/index.html"
+    },
+    {
+      "source": "/vinirjichess/teams",
+      "destination": "/vinirjichess/teams/index.html"
+    },
+    {
+      "source": "/youre-invited",
+      "destination": "/youre-invited/index.html"
+    },
+    {
+      "source": "/youre-invited/404",
+      "destination": "/youre-invited/404/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/previews/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/:slug/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/:slug/_next/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/experiments.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, stale-while-revalidate=3600"
+        }
+      ]
+    }
+  ]
 }

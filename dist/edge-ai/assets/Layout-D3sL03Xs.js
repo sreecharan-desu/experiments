@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/Footer-GdBdowF0.js","assets/index-0WCkyte_.js","assets/index-BsAHms7u.css"])))=>i.map(i=>d[i]);
+import{j as e,R as a,_ as o}from"./index-0WCkyte_.js";const t=a.lazy(()=>o(()=>import("./Footer-GdBdowF0.js"),__vite__mapDeps([0,1,2])));function i({children:s}){return e.jsxs("div",{className:"min-h-screen flex flex-col",children:[e.jsx("main",{className:"flex-grow",children:s}),e.jsx(t,{})]})}export{i as default};

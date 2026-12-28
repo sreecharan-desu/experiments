@@ -1,0 +1,172 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switch Incident Desk · experiments</title><meta name="description" content="Linked-room incident triage, release correlation, and human-gated rollback workflow">
+<meta property="og:image" content="/previews/switch-incident-desk.webp"><style>
+:root{--bg:#fafafa;--card:#fff;--line:#e5e5e5;--line2:#eee;--fg:#171717;--mute:#525252;--soft:#737373;--icon:#404040}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ti{display:inline-flex;align-items:center;justify-content:center;color:var(--icon);height:26px;min-width:26px;flex:none}
+.ti svg{display:block;width:26px;height:26px;fill:currentColor}
+.ti-txt{font-size:12px;font-weight:500;letter-spacing:.01em;background:#f0f0f0;border:0;border-radius:6px;padding:0 8px;height:22px;min-width:0;color:#737373;white-space:nowrap}
+
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 96px}
+.back{display:inline-flex;gap:6px;align-items:center;color:var(--mute);text-decoration:none;font-size:15px;margin-bottom:28px}
+.back:hover{color:var(--fg)}
+h1.t{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;font-weight:600}
+.lead{font-size:19px;color:var(--mute);margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:0 0 22px}
+.badge{font-size:13px;font-weight:600;border-radius:999px;padding:3px 12px;border:1px solid}
+.icons{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#171717;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;font-weight:600;font-size:15px;border:1px solid #171717}
+.btn:hover{background:#000}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--mute);font-size:15px;margin:22px 0 0}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:28px 0 0}
+section.box>h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 14px;font-weight:600}
+pre.tree{margin:0;overflow:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#262626}
+.md{overflow-wrap:anywhere}
+.md h1,.md h2,.md h3,.md h4{line-height:1.25;margin:1.6em 0 .5em;letter-spacing:-.01em}
+.md>:first-child{margin-top:0}
+.md h1{font-size:26px}.md h2{font-size:21px;border-bottom:1px solid var(--line2);padding-bottom:6px}.md h3{font-size:17px}
+.md p,.md ul,.md ol{margin:.7em 0}
+.md a{color:#2563eb}
+.md code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:#f5f5f5;border-radius:5px;padding:2px 5px}
+.md pre{background:#f5f5f5;border:1px solid var(--line2);border-radius:10px;padding:14px 16px;overflow:auto}
+.md pre code{background:none;padding:0;font-size:13px}
+.md table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}
+.md th,.md td{border:1px solid var(--line);padding:6px 12px;text-align:left}
+.md th{background:#fafafa}
+.md img{max-width:100%;height:auto;border-radius:8px}
+.md blockquote{margin:1em 0;padding:2px 16px;border-left:3px solid var(--line);color:var(--mute)}
+.md hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← experiments</a>
+<h1 class="t">Switch Incident Desk</h1>
+<p class="lead">Linked-room incident triage, release correlation, and human-gated rollback workflow.</p>
+<div class="meta"><span class="badge" style="color:#0f766e;background:#f0fdfa;border-color:#0f766e33">Apis &amp; backends</span><span class="icons"><span class="ti" title="TypeScript"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="TypeScript" fill="currentColor"><title>TypeScript</title><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg></span></span></div>
+<a class="btn" href="https://github.com/sreecharan-desu/experiments/tree/main/apps/switch-incident-desk" rel="noopener">View source on GitHub <span aria-hidden="true">↗</span></a>
+<section class="box"><h2>Files</h2><pre class="tree">apps/switch-incident-desk/
+├── .github/
+│   └── workflows/
+├── docs/
+│   └── ALERT_FLOW.md
+├── src/
+│   ├── agents/
+│   ├── mock-bridge/
+│   ├── protocol/
+│   ├── webhook/
+│   └── demo.ts
+├── templates/
+│   ├── incident-desk.template.yaml
+│   └── incident-desk.v2.template.yaml
+├── tests/
+│   ├── alert-normalizer.test.ts
+│   ├── incident-desk.test.ts
+│   ├── release-correlation.test.ts
+│   └── switch-client.test.ts
+├── package.json
+├── README.md
+└── tsconfig.json</pre></section>
+<section class="box"><h2>README</h2><div class="md"><h1>switch-incident-desk</h1>
+<p>Linked-room incident triage, release correlation, and human-gated rollback for <a rel="noopener" href="https://github.com/sandbox-quantum/switch">Agent Switch</a>.</p>
+<h2>Architecture</h2>
+<pre><code>+-------------------------------------------------------------------+
+| Group: payments operations                                        |
+|                                                                   |
+|  +---------------------------+      incidents     +-------------+ |
+|  | Room: payments-releases   | -----------------&gt; |   Room:     | |
+|  |                           | &lt;----------------- |  payments-  | |
+|  | - Doc: release-ledger.md  |       parent       |  incidents  | |
+|  | - Role: release-manager   |                    |             | |
+|  |   (exclusive)             |                    | - Doc:      | |
+|  +---------------------------+                    |   incident- | |
+|                ^                                  |   &lt;id&gt;.md   | |
+|                |                                  +-------------+ |
++----------------|-----------------------------------------^--------+
+                 |                                         |
+        +--------+--------+                       +--------+--------+
+        | release-auditor |                       | incident-triager|
+        +-----------------+                       +-----------------+
+</code></pre>
+<h3>Alert flow (short)</h3>
+<ol>
+<li>Alertmanager webhook lands in <code>payments-incidents</code>.</li>
+<li><code>incident-triager</code> follows the linked <code>payments-releases</code> room, matches the failing endpoint to a recent deploy, and writes an incident timeline doc.</li>
+<li><code>release-auditor</code> verifies the diff and posts a rollback command, but does not run it until an operator confirms in-room.</li>
+<li>On confirm, the release ledger is updated and the incident is marked resolved.</li>
+</ol>
+<p>Full walkthrough with sample payloads: <a rel="noopener" href="https://github.com/sreecharan-desu/experiments/blob/main/apps/switch-incident-desk/docs/ALERT_FLOW.md">docs/ALERT_FLOW.md</a>.</p>
+<h2>Setup</h2>
+<p>Requires Node.js 22+. No environment variables or external services are needed: the agents talk to an in-memory Switch bridge (<code>src/mock-bridge</code>) in tests and in the demo.</p>
+<pre><code class="language-bash">npm ci
+npm run demo    # runs the two-room incident scenario end to end
+</code></pre>
+<p>Import a Switch Console template from <code>templates/</code> (<strong>Templates → Create from YAML</strong>) to provision the rooms and roles in a real Switch deployment.</p>
+<h2>Layout</h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>src/protocol/</code></td>
+<td>Switch client (SSE frame handling, heartbeats, ops) and protocol types</td>
+</tr>
+<tr>
+<td><code>src/agents/</code></td>
+<td><code>IncidentTriagerAgent</code> and <code>ReleaseAuditorAgent</code></td>
+</tr>
+<tr>
+<td><code>src/webhook/</code></td>
+<td>Alertmanager payload normalizer</td>
+</tr>
+<tr>
+<td><code>src/mock-bridge/</code></td>
+<td>Deterministic in-memory Switch server used by tests and the demo</td>
+</tr>
+<tr>
+<td><code>templates/</code></td>
+<td>Switch Console YAML templates (v1, v2)</td>
+</tr>
+</tbody></table>
+<h2>Scripts</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>npm run lint</code></td>
+<td>Strict TypeScript check, including unused locals and parameters</td>
+</tr>
+<tr>
+<td><code>npm run typecheck</code></td>
+<td>Same compiler pass without extra options</td>
+</tr>
+<tr>
+<td><code>npm run build</code></td>
+<td>Compile to <code>dist/</code></td>
+</tr>
+<tr>
+<td><code>npm test</code></td>
+<td>Vitest suite, fully offline</td>
+</tr>
+<tr>
+<td><code>npm run demo</code></td>
+<td>Scripted incident scenario</td>
+</tr>
+</tbody></table>
+<h2>Tests</h2>
+<pre><code class="language-bash">npm test
+</code></pre>
+<p>All tests run offline against the in-memory bridge or an injected <code>fetch</code>. They cover release-ledger parsing, endpoint-to-deploy correlation, the two-room triage and human-gated rollback flow, exclusive role leases, SSE gap and filter handling, Alertmanager normalization (including malformed payloads), and client error paths.</p>
+<h2>Deployment notes</h2>
+<p>This repo is a reference workflow, not a hosted service. To use it against a real Switch instance, construct <code>SwitchAgentClient</code> with your <code>baseUrl</code>, agent id and API key (read from your own secret store, not committed), and feed Alertmanager webhooks through <code>normalizeAlertmanagerPayload</code>. CI runs lint, build, tests and the demo on every PR.</p>
+<h2>License</h2>
+<p>MIT</p>
+</div></section>
+</div></body></html>

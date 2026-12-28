@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GetPGN · experiments</title><meta name="description" content="Ai chess scoresheet digitizer: handwritten sheets to validated pgn, with shareable games">
+<meta property="og:image" content="/previews/getpgn.webp"><style>
+:root{--bg:#fafafa;--card:#fff;--line:#e5e5e5;--line2:#eee;--fg:#171717;--mute:#525252;--soft:#737373;--icon:#404040}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ti{display:inline-flex;align-items:center;justify-content:center;color:var(--icon);height:26px;min-width:26px;flex:none}
+.ti svg{display:block;width:26px;height:26px;fill:currentColor}
+.ti-txt{font-size:12px;font-weight:500;letter-spacing:.01em;background:#f0f0f0;border:0;border-radius:6px;padding:0 8px;height:22px;min-width:0;color:#737373;white-space:nowrap}
+
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 96px}
+.back{display:inline-flex;gap:6px;align-items:center;color:var(--mute);text-decoration:none;font-size:15px;margin-bottom:28px}
+.back:hover{color:var(--fg)}
+h1.t{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;font-weight:600}
+.lead{font-size:19px;color:var(--mute);margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:0 0 22px}
+.badge{font-size:13px;font-weight:600;border-radius:999px;padding:3px 12px;border:1px solid}
+.icons{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#171717;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;font-weight:600;font-size:15px;border:1px solid #171717}
+.btn:hover{background:#000}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--mute);font-size:15px;margin:22px 0 0}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:28px 0 0}
+section.box>h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 14px;font-weight:600}
+pre.tree{margin:0;overflow:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#262626}
+.md{overflow-wrap:anywhere}
+.md h1,.md h2,.md h3,.md h4{line-height:1.25;margin:1.6em 0 .5em;letter-spacing:-.01em}
+.md>:first-child{margin-top:0}
+.md h1{font-size:26px}.md h2{font-size:21px;border-bottom:1px solid var(--line2);padding-bottom:6px}.md h3{font-size:17px}
+.md p,.md ul,.md ol{margin:.7em 0}
+.md a{color:#2563eb}
+.md code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:#f5f5f5;border-radius:5px;padding:2px 5px}
+.md pre{background:#f5f5f5;border:1px solid var(--line2);border-radius:10px;padding:14px 16px;overflow:auto}
+.md pre code{background:none;padding:0;font-size:13px}
+.md table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}
+.md th,.md td{border:1px solid var(--line);padding:6px 12px;text-align:left}
+.md th{background:#fafafa}
+.md img{max-width:100%;height:auto;border-radius:8px}
+.md blockquote{margin:1em 0;padding:2px 16px;border-left:3px solid var(--line);color:var(--mute)}
+.md hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← experiments</a>
+<h1 class="t">GetPGN</h1>
+<p class="lead">Ai chess scoresheet digitizer: handwritten sheets to validated pgn, with shareable games. next.js, prisma, gemini.</p>
+<div class="meta"><span class="badge" style="color:#4f46e5;background:#eef2ff;border-color:#4f46e533">Full-stack apps</span><span class="icons"><span class="ti" title="Next.js"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Next.js" fill="currentColor"><title>Next.js</title><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></svg></span><span class="ti" title="Prisma"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Prisma" fill="currentColor"><title>Prisma</title><path d="M21.8068 18.2848L13.5528.7565c-.207-.4382-.639-.7273-1.1286-.7541-.5023-.0293-.9523.213-1.2062.6253L2.266 15.1271c-.2773.4518-.2718 1.0091.0158 1.4555l4.3759 6.7786c.2608.4046.7127.6388 1.1823.6388.1332 0 .267-.0188.3987-.0577l12.7019-3.7568c.3891-.1151.7072-.3904.8737-.7553s.1633-.7828-.0075-1.1454zm-1.8481.7519L9.1814 22.2242c-.3292.0975-.6448-.1873-.5756-.5194l3.8501-18.4386c.072-.3448.5486-.3996.699-.0803l7.1288 15.138c.1344.2856-.019.6224-.325.7128z"/></svg></span><span class="ti ti-txt" title="gemini">gemini</span></span></div>
+<a class="btn" href="https://github.com/sreecharan-desu/experiments/tree/main/apps/getpgn" rel="noopener">View source on GitHub <span aria-hidden="true">↗</span></a>
+<section class="box"><h2>Files</h2><pre class="tree">apps/getpgn/
+├── .github/
+│   ├── workflows/
+│   └── dependabot.yml
+├── docs/
+│   ├── chess-sounds.md
+│   ├── DATABASE_SCHEMA.md
+│   ├── ORGANIZER_PLAN.md
+│   └── PLATFORM_UPDATES.md
+├── prisma/
+│   ├── safe-additive-migration.sql
+│   └── schema.prisma
+├── public/
+│   ├── showcase/
+│   ├── sounds/
+│   ├── 5Neo-1.jpg
+│   ├── 77YJ-1.jpg
+│   ├── apple-touch-icon.png
+│   ├── favicon.ico
+│   ├── favicon.svg
+│   └── … 9 more
+├── scripts/
+│   ├── backfill-organizer-public-links.mjs
+│   ├── benchmark-gemini-extract.mjs
+│   ├── benchmark-scoresheets.mjs
+│   ├── check-razorpay-pause-resume.mjs
+│   ├── check-setup.mjs
+│   ├── generate_icons.py
+│   ├── razorpay-setup-plans.mjs
+│   └── … 5 more
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── hooks/
+│   └── lib/
+├── CONTRIBUTING.md
+├── eslint.config.mjs
+├── next.config.ts
+├── package.json
+├── postcss.config.mjs
+├── README.md
+├── requirements.txt
+├── SECURITY.md
+├── tsconfig.json
+└── vercel.json</pre></section>
+<section class="box"><h2>README</h2><div class="md"><h1>GetPGN</h1>
+<p><strong>Live:</strong> <a rel="noopener" href="https://getpgn.in">getpgn.in</a> · <strong>Repo:</strong> <a rel="noopener" href="https://github.com/azeezchess/getpgn">github.com/azeezchess/getpgn</a> · <strong>Maintainer:</strong> <a rel="noopener" href="https://github.com/sreecharan-desu">@sreecharandesu</a></p>
+<p>GetPGN is a state-of-the-art AI-powered chess scoresheet digitizer. It allows players, arbiters, and organizers to instantly convert handwritten chess scoresheets (in photos or scans) into standard PGN (Portable Game Notation) files. </p>
+<p>Powered by Next.js 15, Prisma, python-chess validation, and advanced Gemini Multimodal models, GetPGN offers a seamless, modern, light-themed web interface for uploading, validating, playing through, and sharing chess games.</p>
+<h2>Features</h2>
+<ul>
+<li><strong>AI Digitization</strong>: Instantly extracts move-lists from handwritten scoresheets using advanced multimodal models.</li>
+<li><strong>Move Validation</strong>: Integrates logic (using custom python scripts) to validate legality of chess moves, track positions, and generate clean FEN notations.</li>
+<li><strong>Interactive Chessboard</strong>: View and play through your digitized chess game side-by-side using Chessground and <code>chess.js</code>.</li>
+<li><strong>Easy Sharing</strong>: Generate unique, public shareable links for your games so you can showcase them.</li>
+<li><strong>Game History &amp; Search</strong>: Save all your processed games to a personal dashboard with title searches.</li>
+<li><strong>Premium Subscription</strong>: Premium tier powered by Razorpay subscriptions for unlimited scoresheet scans.</li>
+</ul>
+<h2>Tech Stack</h2>
+<ul>
+<li><strong>Frontend</strong>: Next.js 15 (App Router), React 19, TailwindCSS, Chessground, Lucide Icons</li>
+<li><strong>Backend / DB</strong>: Next.js Server Actions &amp; API Routes, PostgreSQL, Prisma ORM</li>
+<li><strong>AI Integration</strong>: Google GenAI SDK (Gemini 2.5 Flash / Gemini 2.0)</li>
+<li><strong>Email Service</strong>: Resend (auth emails, forgot-password, magic links)</li>
+<li><strong>Payments</strong>: Razorpay Subscriptions (Standard Monthly &amp; Yearly)</li>
+<li><strong>Verification Engine</strong>: Python 3 backend runner with <code>python-chess</code> for game legality validation.</li>
+</ul>
+<hr>
+<h2>Getting Started</h2>
+<h3>Prerequisites</h3>
+<ol>
+<li><strong>Node.js</strong>: v20.x or higher</li>
+<li><strong>Python</strong>: v3.10+ (needed for executing move validation scripts)</li>
+<li><strong>PostgreSQL</strong>: Local database instance or a managed service (e.g. Neon)</li>
+</ol>
+<h3>Installation</h3>
+<ol>
+<li><p>Clone the repository:</p>
+<pre><code class="language-bash">git clone https://github.com/sreecharan-desu/getpgn.git
+cd getpgn
+</code></pre>
+</li>
+<li><p>Install Node.js dependencies:</p>
+<pre><code class="language-bash">npm install
+</code></pre>
+<p>(<code>npm ci</code> for a clean, lockfile-exact install.)</p>
+</li>
+<li><p>Set up the Python virtual environment and dependencies:</p>
+<pre><code class="language-bash">python -m venv venv
+source venv/bin/activate # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+</code></pre>
+</li>
+<li><p>Environment Setup:
+Copy the example environment file and configure the variables:</p>
+<pre><code class="language-bash">cp .env.example .env
+</code></pre>
+<p>Fill in the required keys:</p>
+<ul>
+<li><code>DATABASE_URL</code>: Your PostgreSQL connection string.</li>
+<li><code>AI_API_KEY</code>: Your Google Gemini API Key.</li>
+<li><code>JWT_SECRET</code>: Random hash for JWT authentication.</li>
+<li><code>RESEND_API_KEY</code>: API Key from Resend.</li>
+<li><code>RAZORPAY_KEY_ID</code> / <code>RAZORPAY_KEY_SECRET</code>: Matching Test or Live keys from Razorpay.</li>
+<li><code>RAZORPAY_MONTHLY_PLAN_ID</code> / <code>RAZORPAY_YEARLY_PLAN_ID</code>: Subscription <strong>plan</strong> IDs (must have <code>period</code> + <code>interval</code> — see below).</li>
+<li><code>RAZORPAY_WEBHOOK_SECRET</code>: Webhook signing secret for subscription events.</li>
+<li>Razorpay webhook URL (production): <code>https://getpgn.com/api/webhooks/razorpay</code></li>
+<li>Enable webhook events: <code>subscription.*</code>, <code>refund.created</code>, <code>refund.processed</code> (refunds revoke Pro immediately).</li>
+</ul>
+<p><strong>Razorpay plans (required):</strong> Plans must be created as recurring subscription plans with billing cycle:</p>
+<ul>
+<li>Monthly: <code>period=monthly</code>, <code>interval=1</code>, amount <code>10000</code> paise (₹100)</li>
+<li>Yearly: <code>period=yearly</code>, <code>interval=1</code>, amount <code>100000</code> paise (₹1,000)</li>
+</ul>
+<p>Create them via Dashboard (<strong>Subscriptions → Plans</strong>) or run:</p>
+<pre><code class="language-bash">node --env-file=.env scripts/razorpay-setup-plans.mjs
+</code></pre>
+<p>Then set the printed plan IDs in env. Subscriptions are created by the API with <code>total_count</code> and <code>expire_by</code> per <a rel="noopener" href="https://razorpay.com/docs/api/payments/subscriptions/create-subscription/">Razorpay docs</a>.</p>
+</li>
+<li><p>Initialize Database:</p>
+<pre><code class="language-bash">npm run db:sync
+</code></pre>
+</li>
+<li><p>Start Development Server:</p>
+<pre><code class="language-bash">npm run dev
+</code></pre>
+<p>Visit <code>http://localhost:3000</code> to access the application.</p>
+</li>
+</ol>
+<hr>
+<h2>Deployment to Vercel</h2>
+<p>This application is fully compatible and optimized for Vercel deployment. </p>
+<h3>Vercel Build Setup</h3>
+<ol>
+<li><strong>Python Dependency</strong>: The validation engine uses Python. Vercel automatically supports running Python scripts if Python is requested, but for serverless routes invoking Python, we run it as a subprocess. Ensure you do not depend on system binary packages that require complex compilation.</li>
+<li><strong>Environment Variables</strong>: Make sure to add all environment variables listed in your <code>.env</code> to the Vercel Project Dashboard.</li>
+<li><strong>Database Migration</strong>: Ensure the database schema is updated before deployment or run <code>npx prisma db push</code> as part of your Vercel build command:<pre><code class="language-bash">npx prisma generate &amp;&amp; next build
+</code></pre>
+</li>
+</ol>
+<hr>
+<h2>Checks</h2>
+<p>There is no automated test suite. Run lint, typecheck and build:</p>
+<pre><code class="language-bash">npm run lint
+npx tsc --noEmit
+npm run build   # needs DATABASE_URL, JWT_SECRET, APP_URL set (placeholders are fine)
+</code></pre>
+<p>See <a rel="noopener" href="https://github.com/sreecharan-desu/experiments/blob/main/apps/getpgn/CONTRIBUTING.md">CONTRIBUTING.md</a> and <a rel="noopener" href="https://github.com/sreecharan-desu/experiments/blob/main/apps/getpgn/SECURITY.md">SECURITY.md</a>.</p>
+<hr>
+<h2>License</h2>
+<p>No license file is currently included; all rights reserved unless stated otherwise by the maintainer. Personal project of <a rel="noopener" href="https://github.com/azeezchess">azeezchess</a>.</p>
+</div></section>
+</div></body></html>

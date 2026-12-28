@@ -1,0 +1,1 @@
+{"name":"experiments-portal-build","private":true,"type":"module","version":"1.0.0","dependencies":{"marked":"^18.4.4","playwright":"^1.66.1","sharp":"^0.35.6","simple-icons":"^16.42.0"}}

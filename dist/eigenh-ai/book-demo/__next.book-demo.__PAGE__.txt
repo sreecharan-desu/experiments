@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+2:I[97367,["/eigenh-ai/_next/static/chunks/0h2qsuyze9ds1.js","/eigenh-ai/_next/static/chunks/2-uo1pd3q8tsq.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[97367,["/eigenh-ai/_next/static/chunks/0h2qsuyze9ds1.js","/eigenh-ai/_next/static/chunks/2-uo1pd3q8tsq.js"],"ViewportBoundary"]
+8:I[97367,["/eigenh-ai/_next/static/chunks/0h2qsuyze9ds1.js","/eigenh-ai/_next/static/chunks/2-uo1pd3q8tsq.js"],"MetadataBoundary"]
+6:X
+26:X
+26:C
+0:{"buildId":"24vHGr5y6D9rvc__t02Yi","data":[{"rsc":["$","$1","c",{"children":[[["$","section",null,{"className":"mx-auto max-w-7xl px-4 pb-16 pt-14 sm:px-6","children":[["$","div",null,{"className":"max-w-3xl","children":[["$","p",null,{"className":"text-[13px] font-medium tracking-wide text-secondary","children":"EigenH AI Demo"}],["$","h1",null,{"className":"font-display tracking-tight text-primary text-balance leading-[1.05] mt-3 text-4xl sm:text-5xl lg:text-6xl","children":"See how EigenH AI would handle your front-desk workflow"}],["$","p",null,{"className":"max-w-xl text-pretty leading-relaxed text-secondary mt-5 text-lg","children":"Bring the calls, appointment rules, follow-up queues, and systems that matter to your practice. We will show what EigenH AI can handle now and name what still needs staff."}],null]}],["$","ul",null,{"className":"mt-8 max-w-2xl space-y-3 text-sm leading-relaxed text-secondary","children":[["$","li","Find where patient calls and appointment requests stop today.",{"className":"rounded-2xl border border-primary/[0.06] bg-card px-5 py-4","children":"Find where patient calls and appointment requests stop today."}],["$","li","Map one appointment or follow-up workflow from start to staff handoff.",{"className":"rounded-2xl border border-primary/[0.06] bg-card px-5 py-4","children":"Map one appointment or follow-up workflow from start to staff handoff."}],["$","li","Confirm the availability of the practice-management connection you need.",{"className":"rounded-2xl border border-primary/[0.06] bg-card px-5 py-4","children":"Confirm the availability of the practice-management connection you need."}],["$","li","Leave with a clear first workflow and the next implementation questions.",{"className":"rounded-2xl border border-primary/[0.06] bg-card px-5 py-4","children":"Leave with a clear first workflow and the next implementation questions."}]]}],["$","p",null,{"className":"mt-6 text-sm text-secondary","children":"Focused product walkthrough"}]]}],["$","section",null,{"className":"mx-auto max-w-7xl px-4 py-24 sm:px-6","children":[["$","h2",null,{"className":"font-display text-4xl tracking-tight text-primary sm:text-5xl","children":"Pick a time that works"}],["$","div",null,{"className":"mt-10 overflow-hidden rounded-2xl border border-primary/[0.06] bg-card","aria-label":"Pick a time that works","children":["$","iframe",null,{"title":"Pick a time that works","src":"https://calendly.com/eigenh/product-demo-eigenh?primary_color=185FA5&text_color=444441&background_color=ffffff","className":"h-[720px] w-full"}]}],["$","div",null,{"className":"mt-8","children":["$","a",null,{"href":"https://calendly.com/eigenh/product-demo-eigenh","target":"_blank","rel":"noopener noreferrer","className":"inline-flex h-11 items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-medium text-background transition-colors duration-150 hover:opacity-90 active:scale-[0.98]","children":"Open the booking page"}]}],["$","p",null,{"className":"mt-6 max-w-2xl text-sm leading-relaxed text-secondary","children":"Please do not include medical information, patient records, insurance information, or other PHI when you book."}]]}]],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Book an EigenH AI Demo | Healthcare Practices | EigenH AI"}],["$","meta","1",{"name":"description","content":"Book a focused EigenH AI demo for patient calls, appointment requests, follow-up, analytics, and implementation fit."}],"$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]}]}],"$L22"]}],"isPartial":"$@23","staleTime":"$6","varyParams":null},{"rsc":"$L24","isPartial":"$@25","staleTime":"$6","varyParams":"$26"}],"isUpgradeableISRFallback":false,"a":"$@27","rootVaryParams":null,"needsRuntimeRequest":"$@28"}
+29:I[27201,["/eigenh-ai/_next/static/chunks/0h2qsuyze9ds1.js","/eigenh-ai/_next/static/chunks/2-uo1pd3q8tsq.js"],"IconMark"]
+2a:I[39756,["/eigenh-ai/_next/static/chunks/0h2qsuyze9ds1.js","/eigenh-ai/_next/static/chunks/2-uo1pd3q8tsq.js"],"default"]
+2b:I[37457,["/eigenh-ai/_next/static/chunks/0h2qsuyze9ds1.js","/eigenh-ai/_next/static/chunks/2-uo1pd3q8tsq.js"],"default"]
+4:null
+9:["$","meta","2",{"name":"application-name","content":"EigenH AI"}]
+a:["$","link","3",{"rel":"author","href":"https://eigenh-ai.vercel.app"}]
+b:["$","meta","4",{"name":"author","content":"EigenH AI, Inc."}]
+c:["$","meta","5",{"name":"keywords","content":"EigenH AI,healthcare AI agent,dental AI front desk,AI appointment scheduling,HIPAA,NexHealth,patient call answering,dental practice management"}]
+d:["$","meta","6",{"name":"creator","content":"EigenH AI, Inc."}]
+e:["$","meta","7",{"name":"publisher","content":"EigenH AI, Inc."}]
+f:["$","meta","8",{"name":"robots","content":"index, follow"}]
+10:["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+11:["$","meta","10",{"name":"category","content":"healthcare"}]
+12:["$","link","11",{"rel":"canonical","href":"https://eigenh-ai.vercel.app/"}]
+13:["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://eigenh-ai.vercel.app/blog/feed.xml"}]
+14:["$","meta","13",{"property":"og:title","content":"EigenH AI — The Healthcare AI Agent Operating System"}]
+15:["$","meta","14",{"property":"og:description","content":"AI agents that answer patient calls around the clock, schedule into your practice-management system, and hand the complex cases to your team."}]
+16:["$","meta","15",{"property":"og:url","content":"https://eigenh-ai.vercel.app/"}]
+17:["$","meta","16",{"property":"og:site_name","content":"EigenH AI"}]
+18:["$","meta","17",{"property":"og:locale","content":"en_US"}]
+19:["$","meta","18",{"property":"og:type","content":"website"}]
+1a:["$","meta","19",{"name":"twitter:card","content":"summary_large_image"}]
+1b:["$","meta","20",{"name":"twitter:site","content":"@EigenH_AI"}]
+1c:["$","meta","21",{"name":"twitter:creator","content":"@EigenH_AI"}]
+1d:["$","meta","22",{"name":"twitter:title","content":"EigenH AI — The Healthcare AI Agent Operating System"}]
+1e:["$","meta","23",{"name":"twitter:description","content":"AI agents that answer patient calls around the clock, schedule into your practice-management system, and hand the complex cases to your team."}]
+1f:["$","link","24",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}]
+20:["$","link","25",{"rel":"apple-touch-icon","href":"/apple-icon","type":"image/png","sizes":"180x180"}]
+21:["$","$L29","26",{}]
+22:["$","meta",null,{"name":"next-size-adjust","content":""}]
+24:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+28:true
+6:300
+6:C
+27:0
+23:"$undefined"
+25:"$undefined"
+5:"$undefined"

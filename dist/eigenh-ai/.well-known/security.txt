@@ -1,0 +1,5 @@
+Contact: mailto:support@eigenh.ai
+Expires: 2027-08-07T00:00:00.000Z
+Canonical: https://eigenh.ai/.well-known/security.txt
+Preferred-Languages: en
+Policy: https://eigenh.ai/company/trust/

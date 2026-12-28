@@ -1,0 +1,882 @@
+{
+  "2025-prediction": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/2025-prediction",
+    "buildDir": "portal/.work/2025-prediction",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 80,
+      "visible": 5,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "aloe": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/aloe",
+    "buildDir": "portal/.work/aloe",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 1659,
+      "visible": 29,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "aws-ec2-instance": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/aws-ec2-instance",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "campus-hub": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/campus-hub",
+    "buildDir": "portal/.work/campus-hub",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 1124,
+      "visible": 38,
+      "failedRequests": [
+        "404 /dashboard-preview.png"
+      ],
+      "consoleErrors": 1,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "campus-shield": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/campus-shield",
+    "buildDir": "portal/.work/campus-shield",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 592,
+      "visible": 24,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "chroma-post": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/chroma-post",
+    "buildDir": "portal/.work/chroma-post",
+    "attempted": true,
+    "notes": [
+      "preview hides transient error element(s) caused by the offline backend: div.bg-red-50"
+    ],
+    "appDir": ".",
+    "framework": "vite",
+    "verify": {
+      "textLen": 269,
+      "visible": 11,
+      "failedRequests": [],
+      "consoleErrors": 3,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "ci-cd-pipeline": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/ci-cd-pipeline",
+    "buildDir": "portal/.work/ci-cd-pipeline",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 283,
+      "visible": 21,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "club-portal-backend": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/club-portal-backend",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "containerization-docker": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/containerization-docker",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "cookie-auth": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/cookie-auth",
+    "buildDir": "portal/.work/cookie-auth",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 116,
+      "visible": 4,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "country-app": {
+    "kind": "live",
+    "type": "html",
+    "source": "apps/country-app",
+    "buildDir": "portal/.work/country-app",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "html",
+    "verify": {
+      "textLen": 75,
+      "visible": 6,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "dev-chronicles": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/dev-chronicles",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "dsa": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/dsa",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "echo-ink": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/echo-ink",
+    "buildDir": "portal/.work/echo-ink",
+    "attempted": true,
+    "notes": [
+      "preview hides transient error element(s) caused by the offline backend: [role=status], [class*=toast i], [class*=Toastify]"
+    ],
+    "appDir": "echoink-frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 224,
+      "visible": 12,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "edge-ai": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/edge-ai",
+    "buildDir": "portal/.work/edge-ai",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 839,
+      "visible": 11,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "eigenh-ai": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/eigenh-ai",
+    "buildDir": "portal/.work/eigenh-ai",
+    "attempted": true,
+    "notes": [
+      "removed app/apple-icon.tsx (dynamic metadata route)",
+      "removed app/blog/feed.xml/route.ts (dynamic metadata route)",
+      "removed app/opengraph-image.tsx (dynamic metadata route)",
+      "removed app/robots.ts (dynamic metadata route)",
+      "removed app/sitemap.ts (dynamic metadata route)"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 8797,
+      "visible": 225,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "getpgn": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/getpgn",
+    "buildDir": "portal/.work/getpgn",
+    "attempted": true,
+    "notes": [
+      "attempted live build: static export fails: server actions and prisma/gemini API routes need a Node runtime"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "fallbackReason": "static export fails: server actions and prisma/gemini API routes need a Node runtime"
+  },
+  "git-seek": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/git-seek",
+    "buildDir": "portal/.work/git-seek",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "vite",
+    "verify": {
+      "textLen": 380,
+      "visible": 6,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "guava": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/guava",
+    "buildDir": "portal/.work/guava",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "vite",
+    "verify": {
+      "textLen": 406,
+      "visible": 15,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "hackx": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/hackx",
+    "buildDir": "portal/.work/hackx",
+    "attempted": true,
+    "notes": [
+      "attempted live build: static export fails: server actions, next-auth and razorpay checkout need a Node runtime"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "fallbackReason": "static export fails: server actions, next-auth and razorpay checkout need a Node runtime"
+  },
+  "hackx-slides": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/hackx-slides",
+    "buildDir": "portal/.work/hackx-slides",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 424,
+      "visible": 11,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "hho-admin": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/hho-admin",
+    "buildDir": "portal/.work/hho-admin",
+    "attempted": true,
+    "notes": [
+      "attempted: admin panel behind a login that needs the Express/MongoDB API (frontend also imports react-router-dom, which is only declared at the repo root, so it does not build standalone)"
+    ],
+    "appDir": "frontend",
+    "framework": "vite",
+    "fallbackReason": "admin panel behind a login that needs the Express/MongoDB API (frontend also imports react-router-dom, which is only declared at the repo root, so it does not build standalone)"
+  },
+  "hho-site": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/hho-site",
+    "buildDir": "portal/.work/hho-site",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 7907,
+      "visible": 1396,
+      "failedRequests": [],
+      "consoleErrors": 2,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "internship-pow": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/internship-pow",
+    "buildDir": "portal/.work/internship-pow",
+    "attempted": true,
+    "notes": [],
+    "appDir": "manuscripts",
+    "framework": "vite",
+    "verify": {
+      "textLen": 830,
+      "visible": 21,
+      "failedRequests": [
+        "404 /icon.png"
+      ],
+      "consoleErrors": 1,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "kabuka": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/kabuka",
+    "buildDir": "portal/.work/kabuka",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "vite",
+    "verify": {
+      "textLen": 2103,
+      "visible": 93,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "kits": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/kits",
+    "buildDir": "portal/.work/kits",
+    "attempted": true,
+    "notes": [
+      "attempted live build: static export fails: server actions/headers() and API routes for razorpay checkout and protected downloads"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "fallbackReason": "static export fails: server actions/headers() and API routes for razorpay checkout and protected downloads"
+  },
+  "leetcode-patterns": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/leetcode-patterns",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "mango": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/mango",
+    "buildDir": "portal/.work/mango",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 398,
+      "visible": 30,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "manusmriti-intern-tasks": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/manusmriti-intern-tasks",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "nebula-chatbot": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/nebula-chatbot",
+    "buildDir": "portal/.work/nebula-chatbot",
+    "attempted": true,
+    "notes": [
+      "removed app/api for static export",
+      "removed middleware.ts for static export",
+      "removed app/v1/chat/completions/route.ts (dynamic metadata route)",
+      "removed app/v1/models/route.ts (dynamic metadata route)"
+    ],
+    "appDir": "llm-chatbot",
+    "framework": "next",
+    "verify": {
+      "textLen": 287,
+      "visible": 9,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "nextauthx": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/nextauthx",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "notification-service-synapstore": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/notification-service-synapstore",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "nptel-iot-practice": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/nptel-iot-practice",
+    "buildDir": "portal/.work/nptel-iot-practice",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "vite",
+    "verify": {
+      "textLen": 1407,
+      "visible": 234,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "number-to-words": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/number-to-words",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "odoo-hackathon-2026": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/odoo-hackathon-2026",
+    "buildDir": "portal/.work/odoo-hackathon-2026",
+    "attempted": true,
+    "notes": [],
+    "appDir": "apps/web",
+    "framework": "vite",
+    "verify": {
+      "textLen": 2441,
+      "visible": 56,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "portfolio-v0": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/portfolio-v0",
+    "buildDir": "portal/.work/portfolio-v0",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "vite",
+    "verify": {
+      "textLen": 4275,
+      "visible": 224,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "prewise-requests": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/prewise-requests",
+    "buildDir": "portal/.work/prewise-requests",
+    "attempted": true,
+    "notes": [
+      "removed src/app/api for static export",
+      "live build failed verification: /<slug>/ variant failed to load cleanly; uncaught error: Cannot read properties of undefined (reading 'find')"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 70,
+      "visible": 5,
+      "failedRequests": [
+        "404 /api/users"
+      ],
+      "consoleErrors": 1,
+      "errorBannerText": null,
+      "slashVariantOk": false
+    },
+    "fallbackReason": "/<slug>/ variant failed to load cleanly; uncaught error: Cannot read properties of undefined (reading 'find')"
+  },
+  "project-template": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/project-template",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "quantum-book": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/quantum-book",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "redis-crud-cache-demo": {
+    "kind": "live",
+    "type": "html",
+    "source": "apps/redis-crud-cache-demo",
+    "buildDir": "portal/.work/redis-crud-cache-demo",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "html",
+    "verify": {
+      "textLen": 490,
+      "visible": 15,
+      "failedRequests": [],
+      "consoleErrors": 2,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "schat": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/schat",
+    "buildDir": "portal/.work/schat",
+    "attempted": true,
+    "notes": [],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 447,
+      "visible": 24,
+      "failedRequests": [],
+      "consoleErrors": 1,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "schat-ws-server": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/schat-ws-server",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "spay": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/spay",
+    "buildDir": "portal/.work/spay",
+    "attempted": true,
+    "notes": [],
+    "appDir": "apps/user-app",
+    "framework": "next",
+    "verify": {
+      "textLen": 945,
+      "visible": 47,
+      "failedRequests": [
+        "404 /api/auth/session",
+        "404 /api/auth/_log"
+      ],
+      "consoleErrors": 3,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "starter-templates": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/starter-templates",
+    "buildDir": "portal/.work/starter-templates",
+    "attempted": true,
+    "notes": [
+      "live build failed verification: blank page; /<slug>/ variant failed to load cleanly"
+    ],
+    "appDir": "react + ts + tailwind ",
+    "framework": "vite",
+    "verify": {
+      "textLen": 0,
+      "visible": 0,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": false
+    },
+    "fallbackReason": "blank page; /<slug>/ variant failed to load cleanly"
+  },
+  "student-education-api": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/student-education-api",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "studentlist": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/studentlist",
+    "buildDir": "portal/.work/studentlist",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 586,
+      "visible": 11,
+      "failedRequests": [],
+      "consoleErrors": 1,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "study-space": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/study-space",
+    "buildDir": "portal/.work/study-space",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 665,
+      "visible": 53,
+      "failedRequests": [],
+      "consoleErrors": 3,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "switch-incident-desk": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/switch-incident-desk",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "taskmaster": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/taskmaster",
+    "buildDir": "portal/.work/taskmaster",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 611,
+      "visible": 19,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "todo-app": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/todo-app",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "trpc-api": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/trpc-api",
+    "buildDir": null,
+    "attempted": false,
+    "notes": [
+      "backend/CLI/infra/non-web project; overview page"
+    ]
+  },
+  "trpc-playground": {
+    "kind": "overview",
+    "type": "overview",
+    "source": "apps/trpc-playground",
+    "buildDir": "portal/.work/trpc-playground",
+    "attempted": true,
+    "notes": [
+      "attempted: the client is a single unstyled signup form for the tRPC server demo; nothing to explore without the API"
+    ],
+    "appDir": "react",
+    "framework": "vite",
+    "fallbackReason": "the client is a single unstyled signup form for the tRPC server demo; nothing to explore without the API"
+  },
+  "vinirji": {
+    "kind": "live",
+    "type": "vite",
+    "source": "apps/vinirji",
+    "buildDir": "portal/.work/vinirji",
+    "attempted": true,
+    "notes": [],
+    "appDir": "frontend",
+    "framework": "vite",
+    "verify": {
+      "textLen": 802,
+      "visible": 30,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "vinirjichess": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/vinirjichess",
+    "buildDir": "portal/.work/vinirjichess",
+    "attempted": true,
+    "notes": [
+      "removed src/app/api for static export",
+      "removed src/middleware.ts for static export",
+      "removed src/app/[username]/opengraph-image.tsx (dynamic metadata route)",
+      "removed src/app/opengraph-image.tsx (dynamic metadata route)",
+      "removed src/app/teams/[teamId]/opengraph-image.tsx (dynamic metadata route)",
+      "removed src/app/tournaments/[tournamentId]/opengraph-image.tsx (dynamic metadata route)",
+      "removed dynamic route /play/live/[gameId] (needs a server)",
+      "removed dynamic route /learn/[lessonId] (needs a server)",
+      "removed dynamic route /play/computer/report/[gameId] (needs a server)",
+      "removed dynamic route /puzzles/[mode] (needs a server)",
+      "removed dynamic route /join/[code] (needs a server)",
+      "removed dynamic route /tournaments/[tournamentId] (needs a server)",
+      "removed dynamic route /[username] (needs a server)",
+      "removed dynamic route /teams/[teamId] (needs a server)"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 1346,
+      "visible": 120,
+      "failedRequests": [
+        "404 /api/puzzles/daily",
+        "404 /vinirjichess/puzzles/storm/"
+      ],
+      "consoleErrors": 3,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "youre-invited": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/youre-invited",
+    "buildDir": "portal/.work/youre-invited",
+    "attempted": true,
+    "notes": [
+      "removed src/app/opengraph-image.tsx (dynamic metadata route)"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 197,
+      "visible": 6,
+      "failedRequests": [],
+      "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="queen avatar">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#FFD0D8"/>
+      <stop offset="100%" stop-color="#BE123C"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#FFFDF6" stroke-opacity="0.12" stroke-width="2"/>
+  <path d="M16 20l5 4 5-10 6 10 5-10 5 10 6-4-3 16H19l-3-16zm6.5 28h19v4h-19z" fill="#FFFDF6" fill-opacity="0.92"/>
+</svg>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="/redis-crud-cache-demo/">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A product catalog you can browse with photos, and update after signing in." />
+  <title>Catalog — Redis cache-aside</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <main class="auth" id="authView">
+    <header class="auth-masthead">
+      <a class="wordmark" href="#" data-auth-link="store" aria-label="Catalog home">
+        <span class="wordmark-name">Catalog</span>
+        <span class="wordmark-meta">cache-aside</span>
+      </a>
+      <p class="meta">Vendor access</p>
+    </header>
+
+    <div class="auth-cover">
+      <section class="auth-identity" aria-label="Catalog">
+        <h1>Update the catalog</h1>
+        <p class="auth-lede">Sign in to change products, prices, stock, and photos. Anyone can browse the storefront without an account.</p>
+        <dl class="auth-facts">
+          <div>
+            <dt>Browse</dt>
+            <dd>Open to everyone</dd>
+          </div>
+          <div>
+            <dt>Edits</dt>
+            <dd>Saved in Postgres</dd>
+          </div>
+          <div>
+            <dt>Photos</dt>
+            <dd class="accent">Shown on each product</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="auth-panel">
+        <div class="auth-form">
+          <div class="auth-heading">
+            <p class="meta">Vendor access</p>
+            <h2>Sign in</h2>
+            <p>Use the vendor username and password. Customer reads stay public.</p>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <label class="field">
+              <span>Username</span>
+              <input id="loginUsername" name="username" autocomplete="username" spellcheck="false" placeholder="vendor" />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Password" />
+            </label>
+            <p class="form-error" id="loginError" role="alert" hidden></p>
+            <button class="button button-primary button-block" type="submit" id="loginSubmit">Sign in</button>
+          </form>
+
+          <div class="auth-links">
+            <button class="text-link" type="button" id="browseStore">Browse the storefront</button>
+            <button class="text-link" type="button" id="authSettings">Endpoints</button>
+          </div>
+
+          <div class="demo-key">
+            <span class="meta">Demo account</span>
+            <code>vendor</code>
+            <code>catalog-demo</code>
+            <button class="text-link" type="button" id="useDemoAccount" data-demo-username="vendor" data-demo-password="catalog-demo">Use</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="auth-footer">
+      <span>NestJS · Fastify · Postgres · Redis</span>
+      <span><a data-vendor-docs href="http://127.0.0.1:3001/api/docs" target="_blank" rel="noreferrer">Vendor docs</a><span class="footer-sep">/</span><a data-customer-docs href="http://127.0.0.1:3002/api/docs" target="_blank" rel="noreferrer">Customer docs</a></span>
+    </footer>
+  </main>
+
+  <div class="app" id="appShell" hidden>
+    <header class="topbar">
+      <a class="wordmark" href="#" data-view-link="store" aria-label="Catalog home">
+        <span class="wordmark-name">Catalog</span>
+        <span class="wordmark-meta">cache-aside</span>
+      </a>
+
+      <nav class="view-switch" aria-label="Primary views">
+        <button class="view-tab is-active" type="button" data-view="store">Storefront</button>
+        <button class="view-tab" type="button" data-view="admin">Vendor</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="api-status" id="apiStatus" title="API connectivity">
+          <span class="status-unit"><span class="status-dot" data-service="customer"></span><span class="status-label">Store</span></span>
+          <span class="status-unit"><span class="status-dot" data-service="vendor"></span><span class="status-label">Vendor</span></span>
+        </div>
+        <a class="topbar-link topbar-docs" id="docsLink" href="http://127.0.0.1:3001/api/docs" target="_blank" rel="noreferrer">Docs</a>
+        <button class="topbar-link" id="settingsButton" type="button">Settings</button>
+        <button class="button button-small button-primary" id="authAction" type="button">Sign in</button>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="view is-active" id="storeView" aria-labelledby="storeTitle">
+        <header class="page-head">
+          <div class="page-head-copy">
+            <p class="meta">Customer API · port 3002</p>
+            <h1 id="storeTitle">Products</h1>
+            <p>Browse the catalog. Each product shows its photo, price, and how many are left.</p>
+          </div>
+          <div class="page-meter">
+            <span class="meta">Last read</span>
+            <strong id="lastRead">—</strong>
+          </div>
+        </header>
+
+        <div class="catalog-toolbar">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input type="search" id="storeSearch" placeholder="Search" aria-label="Search" autocomplete="off" />
+          </label>
+          <label class="select-field">
+            <span class="meta">Category</span>
+            <select id="storeCategory"><option value="">All categories</option></select>
+          </label>
+          <div class="toolbar-meta" id="storeMeta">Loading…</div>
+          <button class="button button-small button-ghost" type="button" id="storeRefresh">Refresh</button>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+        <div class="pagination" id="storePagination" hidden>
+          <button class="button button-ghost" type="button" id="prevPage">Previous</button>
+          <span id="pageInfo"></span>
+          <button class="button button-ghost" type="button" id="nextPage">Next</button>
+        </div>
+      </section>
+
+      <section class="view" id="adminView" aria-labelledby="adminTitle">
+        <header class="page-head">
+          <div class="page-head-copy">
+            <p class="meta">Vendor API · port 3001</p>
+            <h1 id="adminTitle">Vendor</h1>
+            <p>Change a name, price, stock count, or photo. The storefront updates when you save.</p>
+          </div>
+          <div class="page-head-actions">
+            <button class="button button-ghost" type="button" id="adminRefresh">Refresh</button>
+            <button class="button button-primary" type="button" id="newProductButton">New product</button>
+          </div>
+        </header>
+
+        <div class="ledger-summary">
+          <div class="summary-primary">
+            <p class="meta">Products</p>
+            <strong id="statProducts">—</strong>
+            <small id="statProductsHint">In this table</small>
+          </div>
+          <dl class="summary-facts">
+            <div>
+              <dt>Categories</dt>
+              <dd id="statCategories">—</dd>
+            </div>
+            <div>
+              <dt>Last write</dt>
+              <dd id="statLatency">—</dd>
+            </div>
+            <div>
+              <dt>Cache</dt>
+              <dd id="statCache">—</dd>
+              <small id="statCacheHint">Redis and local</small>
+            </div>
+          </dl>
+        </div>
+
+        <div class="desk-layout">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Products</h2>
+                <p>Newest changes first</p>
+              </div>
+              <span class="badge" id="adminProductBadge">0 products</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Updated</th>
+                    <th><span class="sr-only">Actions</span></th>
+                  </tr>
+                </thead>
+                <tbody id="adminProductRows">
+                  <tr><td colspan="6" class="table-empty">Loading products…</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-note" id="adminTableNote">Writes clear the shared product cache immediately.</p>
+          </section>
+
+          <aside class="desk-rail">
+            <section class="panel" aria-labelledby="cacheTitle">
+              <div class="panel-head">
+                <div>
+                  <h2 id="cacheTitle">Cache</h2>
+                  <p>Live read path</p>
+                </div>
+                <span class="live-mark"><span class="live-dot" aria-hidden="true"></span>Live</span>
+              </div>
+
+              <div class="cache-figure">
+                <strong id="cacheHitRate">—</strong>
+                <span>Hit rate</span>
+              </div>
+              <div class="cache-bar" aria-hidden="true">
+                <span class="cache-bar-hit" id="cacheHitBar"></span>
+                <span class="cache-bar-miss" id="cacheMissBar"></span>
+              </div>
+              <div class="cache-legend">
+                <span><i class="mark is-on"></i>Hit</span>
+                <span><i class="mark"></i>Miss</span>
+              </div>
+
+              <dl class="metric-list">
+                <div><dt>Hits / misses</dt><dd id="cacheHitsMisses">—</dd></div>
+                <div><dt>Coalesced</dt><dd id="cacheCoalesced">—</dd></div>
+                <div><dt>Local entries</dt><dd id="cacheLocalEntries">—</dd></div>
+                <div><dt>Outbox sent</dt><dd id="cacheOutbox">—</dd></div>
+              </dl>
+              <p class="panel-note">From <code>/metrics</code> and <code>/api/v1/cache/info</code></p>
+            </section>
+
+            <section class="panel" aria-labelledby="sectionsTitle">
+              <div class="panel-head">
+                <div>
+                  <h2 id="sectionsTitle">Categories</h2>
+                </div>
+                <button class="button button-small button-ghost" type="button" id="newCategoryButton">Add</button>
+              </div>
+              <div class="category-list" id="categoryList"></div>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>NestJS · Fastify · Postgres · Redis</span>
+      <span><a data-vendor-docs href="http://127.0.0.1:3001/api/docs" target="_blank" rel="noreferrer">Vendor docs</a><span class="footer-sep">/</span><a data-customer-docs href="http://127.0.0.1:3002/api/docs" target="_blank" rel="noreferrer">Customer docs</a></span>
+    </footer>
+  </div>
+
+  <dialog class="modal modal-detail" id="detailDialog">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <div id="detailContent"></div>
+  </dialog>
+
+  <dialog class="modal" id="productDialog">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <form id="productForm">
+      <div class="modal-heading">
+        <span class="meta" id="productFormEyebrow">Vendor write</span>
+        <h2 id="productFormTitle">New product</h2>
+        <p>Update the details and the photo. Saving changes the product on the storefront.</p>
+      </div>
+      <input type="hidden" name="id" />
+      <div class="image-preview" id="productImagePreview" hidden>
+        <img alt="" />
+      </div>
+      <div class="form-grid">
+        <label class="field field-full"><span>Name</span><input name="name" maxlength="200" required placeholder="Desk tray" /></label>
+        <label class="field field-full"><span>Description</span><textarea name="description" maxlength="4000" rows="3" placeholder="Material, dimensions, finish"></textarea></label>
+        <label class="field"><span>Price</span><div class="input-prefix"><span>₹</span><input name="price" type="number" min="0" step="0.01" required placeholder="2480.00" /></div></label>
+        <label class="field"><span>Stock</span><input name="stock" type="number" min="0" step="1" required placeholder="14" /></label>
+        <label class="field"><span>Currency</span><select name="currency"><option value="INR">INR</option><option value="USD">USD</option><option value="EUR">EUR</option></select></label>
+        <label class="field"><span>Category</span><select name="categoryId" id="productCategory" required></select></label>
+        <label class="field field-full"><span>Photo</span><input name="imageUrl" maxlength="2000" placeholder="https:// or /images/…" /><small>Paste a link to replace the photo. The storefront shows it on the product.</small></label>
+      </div>
+      <div class="modal-actions">
+        <button class="button button-ghost" type="button" data-close>Cancel</button>
+        <button class="button button-primary" type="submit" id="productSubmit">Create product</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal modal-small" id="categoryDialog">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <form id="categoryForm">
+      <div class="modal-heading">
+        <span class="meta">Category write</span>
+        <h2 id="categoryFormTitle">New category</h2>
+        <p>Category names are joined into product reads.</p>
+      </div>
+      <input type="hidden" name="id" />
+      <label class="field"><span>Name</span><input name="name" maxlength="120" required placeholder="Desk" /></label>
+      <label class="field"><span>Slug</span><input name="slug" maxlength="140" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" placeholder="desk" /><small>Lowercase words separated by hyphens.</small></label>
+      <div class="modal-actions">
+        <button class="button button-ghost" type="button" data-close>Cancel</button>
+        <button class="button button-primary" type="submit" id="categorySubmit">Create category</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal modal-small" id="settingsDialog">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <form id="settingsForm">
+      <div class="modal-heading">
+        <span class="meta">Local settings</span>
+        <h2>API endpoints</h2>
+        <p>Saved in this browser. Sign-in is a username and password.</p>
+      </div>
+      <label class="field"><span>Vendor API</span><input name="vendorUrl" type="url" required placeholder="http://127.0.0.1:3001" /></label>
+      <label class="field"><span>Customer API</span><input name="customerUrl" type="url" required placeholder="http://127.0.0.1:3002" /></label>
+      <div class="modal-actions">
+        <button class="button button-ghost" type="button" data-close>Cancel</button>
+        <button class="button button-primary" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal modal-small" id="confirmDialog">
+    <div class="modal-heading">
+      <span class="meta">Confirm</span>
+      <h2 id="confirmTitle">Delete?</h2>
+      <p id="confirmMessage"></p>
+    </div>
+    <div class="modal-actions">
+      <button class="button button-ghost" type="button" data-close>Cancel</button>
+      <button class="button button-primary" type="button" id="confirmAccept">Delete</button>
+    </div>
+  </dialog>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script src="./js/app.js"></script>
+</body>
+</html>
