@@ -512,7 +512,7 @@
     "appDir": ".",
     "framework": "vite",
     "verify": {
-      "textLen": 1407,
+      "textLen": 1542,
       "visible": 234,
       "failedRequests": [],
       "consoleErrors": 0,
@@ -558,10 +558,34 @@
     "appDir": ".",
     "framework": "vite",
     "verify": {
-      "textLen": 4275,
-      "visible": 224,
+      "textLen": 4243,
+      "visible": 222,
       "failedRequests": [],
       "consoleErrors": 0,
+      "errorBannerText": null,
+      "slashVariantOk": true
+    }
+  },
+  "portfolio-v1": {
+    "kind": "live",
+    "type": "next",
+    "source": "apps/portfolio-v1",
+    "buildDir": "portal/.work/portfolio-v1",
+    "attempted": true,
+    "notes": [
+      "removed app/api for static export",
+      "removed app/blogs/[slug]/opengraph-image.tsx (dynamic metadata route)",
+      "removed app/blogs/opengraph-image.tsx (dynamic metadata route)",
+      "removed app/robots.ts (dynamic metadata route)",
+      "removed app/sitemap.ts (dynamic metadata route)"
+    ],
+    "appDir": ".",
+    "framework": "next",
+    "verify": {
+      "textLen": 5566,
+      "visible": 173,
+      "failedRequests": [],
+      "consoleErrors": 1,
       "errorBannerText": null,
       "slashVariantOk": true
     }

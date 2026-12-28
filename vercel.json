@@ -567,6 +567,42 @@
       "destination": "/portfolio-v0/index.html"
     },
     {
+      "source": "/portfolio-v1",
+      "destination": "/portfolio-v1/index.html"
+    },
+    {
+      "source": "/portfolio-v1/404",
+      "destination": "/portfolio-v1/404/index.html"
+    },
+    {
+      "source": "/portfolio-v1/_not-found",
+      "destination": "/portfolio-v1/_not-found/index.html"
+    },
+    {
+      "source": "/portfolio-v1/blogs",
+      "destination": "/portfolio-v1/blogs/index.html"
+    },
+    {
+      "source": "/portfolio-v1/blogs/._ornate-25-experience",
+      "destination": "/portfolio-v1/blogs/._ornate-25-experience/index.html"
+    },
+    {
+      "source": "/portfolio-v1/blogs/ornate-25-experience",
+      "destination": "/portfolio-v1/blogs/ornate-25-experience/index.html"
+    },
+    {
+      "source": "/portfolio-v1/redirect-uri",
+      "destination": "/portfolio-v1/redirect-uri/index.html"
+    },
+    {
+      "source": "/portfolio-v1/resume",
+      "destination": "/portfolio-v1/resume/index.html"
+    },
+    {
+      "source": "/portfolio-v1/visual",
+      "destination": "/portfolio-v1/visual/index.html"
+    },
+    {
       "source": "/prewise-requests",
       "destination": "/prewise-requests/index.html"
     },

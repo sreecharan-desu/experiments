@@ -74,4 +74,5 @@ each folder under `apps/` is a self-contained project. browse them at [experimen
 - [manusmriti-intern-tasks](apps/manusmriti-intern-tasks) — intern round tasks: a jwt auth service with react ui, a magic-byte file upload api and an llm ticket classifier.
 - [number-to-words](apps/number-to-words) — write numbers out in english words, in the indian system (lakh, crore) or the international one. python cli and web page.
 - [portfolio-v0](apps/portfolio-v0) — initial portfolio version, formerly v0.sreecharandesu.in. react, vite, typescript, tailwind css.
+- [portfolio-v1](apps/portfolio-v1) — previous portfolio site, superseded by portfolio-minimal. next.js 16, react 19, tailwind css 4, framer motion, three.js.
 - [quantum-book](apps/quantum-book) — quantum computing notes: a qubit notebook, pdf problem sets and lecture snapshots. runs on jupyter and python.

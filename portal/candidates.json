@@ -187,5 +187,21 @@
    "@repo/ui",
    "bcrypt"
   ]
+ },
+ "portfolio-v1": {
+  "type": "next",
+  "dir": ".",
+  "replace": [
+   {
+    "file": "app/page.tsx",
+    "from": "const searchParams = await props.searchParams;",
+    "to": "const searchParams: { view?: string } = {};"
+   },
+   {
+    "file": "app/resume/page.tsx",
+    "from": "const searchParams = await props.searchParams;",
+    "to": "const searchParams: { view?: string } = {};"
+   }
+  ]
  }
 }

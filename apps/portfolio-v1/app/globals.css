@@ -1,0 +1,164 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+@import 'tw-animate-css';
+
+:root {
+  --background: 0, 0%, 100%;
+  --foreground: 0, 0%, 0%;
+  --sky-300: 203, 92%, 53%;
+  --gray-300: 0, 0%, 30%;
+}
+
+.dark {
+  --background: 0, 0%, 0%;
+  --foreground: 0, 0%, 100%;
+  --gray-300: 0, 0%, 70%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+* {
+  font-family: var(--font-jura), sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.latex-serif {
+  font-family: 'EB Garamond', serif;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none; /* IE & Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.balloon {
+  position: absolute;
+  bottom: -100px;
+  width: 40px;
+  height: 55px;
+  border-radius: 50% 50% 50% 50%;
+  background-color: red;
+  animation: float-up 10s linear infinite;
+  opacity: 0.8;
+}
+
+.balloon::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: #555;
+  transform: translateX(-50%);
+}
+
+/* Different colors */
+.balloon-1 {
+  background-color: #ff4d4f;
+}
+.balloon-2 {
+  background-color: #ffa940;
+}
+.balloon-3 {
+  background-color: #ffec3d;
+}
+.balloon-4 {
+  background-color: #73d13d;
+}
+.balloon-5 {
+  background-color: #40a9ff;
+}
+.balloon-6 {
+  background-color: #9254de;
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120vh) rotate(0deg);
+    opacity: 0;
+  }
+}
+
+@keyframes bounce-slow-1 {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes bounce-slow-2 {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+.animate-bounce-slow-1 {
+  animation: bounce-slow-1 4s ease-in-out infinite;
+}
+
+.animate-bounce-slow-2 {
+  animation: bounce-slow-2 5s ease-in-out infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+  will-change: transform;
+}
+
+@media (max-width: 1024px) {
+  .animate-marquee {
+    animation-duration: 30s;
+  }
+}
+
+@media (max-width: 768px) {
+  .animate-marquee {
+    animation-duration: 25s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation-duration: 80s;
+  }
+}

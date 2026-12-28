@@ -1,0 +1,56 @@
+1:"$Sreact.fragment"
+2:I[22016,["/portfolio-v1/_next/static/chunks/0u340trdt.33j.js","/portfolio-v1/_next/static/chunks/0nk1o894ul11s.js","/portfolio-v1/_next/static/chunks/07zutt3774ttv.js","/portfolio-v1/_next/static/chunks/0d3shmwh5_nmn.js","/portfolio-v1/_next/static/chunks/0tllddwi1tf47.js","/portfolio-v1/_next/static/chunks/0~ooo5p5j9fw8.js"],""]
+3:I[60284,["/portfolio-v1/_next/static/chunks/0u340trdt.33j.js","/portfolio-v1/_next/static/chunks/0nk1o894ul11s.js","/portfolio-v1/_next/static/chunks/07zutt3774ttv.js","/portfolio-v1/_next/static/chunks/0d3shmwh5_nmn.js","/portfolio-v1/_next/static/chunks/0tllddwi1tf47.js","/portfolio-v1/_next/static/chunks/0~ooo5p5j9fw8.js"],"BlogList"]
+8:I[97367,["/portfolio-v1/_next/static/chunks/0u340trdt.33j.js","/portfolio-v1/_next/static/chunks/0nk1o894ul11s.js","/portfolio-v1/_next/static/chunks/07zutt3774ttv.js","/portfolio-v1/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop","image"]
+4:Tcc1,
+Hey everyone, it’s Sreecharan. I really needed to document everything that went down at **ORNATE'25** before the memories start fading. It was, without a doubt, one of the most insane and unforgettable events at the RGUKT Ongole Campus.
+
+It wasn't just a regular college fest—it was a chaotic, beautiful mix of deep-rooted culture, intense tech battles, and pure vibes with my favorite people. 
+
+Here is how it all went down.
+
+---
+
+## What actually happened at ORNATE'25?
+
+Honestly, this fest had a bit of everything, and I somehow ended up doing a bit of everything too:
+
+- **Cultural performances:** I performed Kolatam (a traditional stick dance) with a massive crowd. Imagine a whole bunch of us decked out in traditional kurtas and sarees, trying not to accidentally hit each other with taped-up sticks. The energy was totally unmatched.
+- **The flash mob:** We pulled off a flash mob! Standing on that stage under the blinding lights, hearing the crowd go absolutely wild while we danced to a crazy mix of tracks... easily a core memory right there.
+- **Organizing the backend:** Because I can't just stick to the fun stuff, I was heavily involved on the technical side too. I spent a good chunk of time organizing workshops and coding competitions.
+- **Coding through the night:** I also competed in the hackathon because why sleep when you can code, right? My team and I tackled a problem statement around fixing campus event management—pretty fitting considering we were literally in the middle of a massive event.
+
+> We actually built something practical, and getting that RGUKT certificate at the end felt like a huge win. The whole thing wrapped up with massive fireworks and laser shows. Absolute cinema.
+
+## The people made it epic
+
+You can have all the events in the world, but it’s the people that make it actually matter.
+
+Hanging out under the tents late at night, completely exhausted but buzzing with adrenaline, with my friends and the organizing crew... those are the moments I'll remember the most. We took so many pictures, but the ones where everyone is just laughing and dressed in their absolute best are my favorites.
+
+Fun fact: I even snagged a copy of **"YOU CAN WIN"** alongside my certificate from an inspiring talk that really stuck with me.
+
+Seeing the entire campus come together like that just reminded me why I love this community so much.
+
+## What’s next?
+
+ORNATE'25 was a blast, but it also lit a fire in me.
+
+Between managing the tech events and surviving the hackathon, I definitely leveled up my skills. It gave me a taste of what it takes to handle real responsibility, and honestly, I'm kind of hooked.
+
+And blending tradition with modern tech? That's exactly the kind of stuff I want to keep doing. Next year, who knows? Maybe we'll go even bigger, pull in some heavy-hitter sponsors, or get teams from other campuses involved.
+
+I’m already looking forward to the next challenge. The late nights, the stress, the inside jokes—it was all worth it. This was just chapter one, and I can't wait to see what happens next.
+
+## Wrapping it up
+
+What an absolute ride. If I could go back and do it all again, I wouldn't change a single thing.
+
+Here's to more building, more dancing, and more unforgettable nights.
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen bg-[#191919] text-[rgba(255,255,255,0.81)] font-sans antialiased selection:bg-[rgba(45,170,219,0.3)] selection:text-white transition-colors duration-300","children":[["$","$L2",null,{"href":"/","className":"fixed top-6 left-6 z-50 p-3 rounded-full bg-[#191919]/80 backdrop-blur border border-[#2f2f2f] shadow-sm hover:shadow-md transition-all hover:scale-105 active:scale-95 group","aria-label":"Back to Home","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-left text-zinc-400 group-hover:text-white transition-colors","aria-hidden":"true","children":[["$","path","1wnfg3",{"d":"m15 18-6-6 6-6"}],"$undefined"]}]}],["$","div",null,{"className":"max-w-[720px] mx-auto px-6 sm:px-12 py-12 lg:py-24","children":[["$","div",null,{"className":"w-full h-[25vh] sm:h-[35vh] absolute top-0 left-0 z-0 opacity-40 pointer-events-none overflow-hidden","children":["$","img",null,{"src":"https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop","alt":"Space Network Background","className":"w-full h-full object-cover opacity-60"}]}],["$","div",null,{"className":"relative z-10 pt-[10vh]","children":[["$","header",null,{"className":"mb-16","children":[["$","div",null,{"className":"flex items-center gap-3 mb-6","children":["$","h1",null,{"className":"text-4xl md:text-5xl font-extrabold tracking-tight text-white","children":"blogs"}]}],["$","p",null,{"className":"text-lg text-zinc-400 max-w-2xl leading-relaxed","children":"thoughts, tutorials, and stories about building software and exploring systems."}]]}],["$","$L3",null,{"blogs":[{"slug":"._ornate-25-experience","frontmatter":{},"content":"\u0000\u0005\u0016\u0007\u0000\u0002\u0000\u0000Mac OS X        \u0000\u0002\u0000\u0000\u0000\t\u0000\u0000\u00002\u0000\u0000\u0000q\u0000\u0000\u0000\u0002\u0000\u0000\u0000�\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ATTR\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0000\u0000\u0000�\u0000\u0000\u0000\u000b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0000�\u0000\u0000\u0000\u000b\u0000\u0000\u0015com.apple.provenance\u0000\u0001\u0002\u0000ϕ0\u0001`A�\u001f"},{"slug":"ornate-25-experience","frontmatter":{"title":"Nights to Remember: Inside ORNATE'25","date":"2025-12-10","description":"A beautiful collision of tradition, technology, and pure adrenaline at RGUKT Ongole Campus.","coverImage":"https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=2574&auto=format&fit=crop","icon":""},"content":"$4"}]}]]}]]}]]}],["$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"iMmpVZOiMWLRfiFnOx0AY"}
+5:["$","script","script-0",{"src":"/portfolio-v1/_next/static/chunks/0tllddwi1tf47.js","async":true}]
+6:["$","script","script-1",{"src":"/portfolio-v1/_next/static/chunks/0~ooo5p5j9fw8.js","async":true}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

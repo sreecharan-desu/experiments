@@ -252,6 +252,13 @@
     "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/portfolio-v0"
   },
   {
+    "slug": "portfolio-v1",
+    "description": "previous portfolio site, superseded by portfolio-minimal. next.js 16, react 19, tailwind css 4, framer motion, three.js. resume pdf and phone number removed before publishing.",
+    "stack": "next.js, react, tailwind css, framer motion, three.js, typescript",
+    "category": "learning & archives",
+    "url": "https://github.com/sreecharan-desu/experiments/tree/main/apps/portfolio-v1"
+  },
+  {
     "slug": "prewise-requests",
     "description": "request review workflow with role-based, backend-enforced status transitions. next.js, typescript, zod.",
     "stack": "next.js, typescript, zod",
