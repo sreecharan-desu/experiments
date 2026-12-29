@@ -274,14 +274,9 @@ export default function HomePage() {
                 {collector?.name ?? "Select a source"}
               </h1>
               {collector && (
-                <a
-                  href={collector.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-1 block truncate text-[11px] text-secondary transition-colors duration-150 hover:text-primary sm:text-xs"
-                >
+                <span className="mt-1 block truncate font-mono text-[11px] text-secondary sm:text-xs">
                   {collector.url}
-                </a>
+                </span>
               )}
             </div>
             <div className="flex shrink-0 items-center gap-2">

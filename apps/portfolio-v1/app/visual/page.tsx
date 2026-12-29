@@ -37,6 +37,15 @@ export default function PortfolioPage() {
 
   return (
     <div className={`transition-all duration-200`}>
+      <p className="relative z-20 px-4 pt-2 text-center text-[11px] text-zinc-500">
+        Archived snapshot of an earlier portfolio. Current site:{' '}
+        <a
+          href="https://www.sreecharandesu.in"
+          className="underline underline-offset-2 hover:text-zinc-300"
+        >
+          sreecharandesu.in
+        </a>
+      </p>
       <div className="text-black dark:text-white lg:ml-20 lg:mr-20 ">
         {/* Hero + Scrollbar */}
         <Element name="home" className="m-0 p-0 min-h-screen">

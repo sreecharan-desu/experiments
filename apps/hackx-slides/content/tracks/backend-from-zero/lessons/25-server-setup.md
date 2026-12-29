@@ -15,8 +15,8 @@ sudo apt-get install -y nodejs git
 ```bash
 sudo mkdir -p /var/www && sudo chown ubuntu:ubuntu /var/www
 cd /var/www
-git clone https://github.com/sreecharan-desu/experiments/tree/main/apps/club-portal-backend.git
-cd club-portal-backend
+git clone https://github.com/sreecharan-desu/experiments.git
+cd experiments/apps/club-portal-backend
 npm ci
 npx prisma generate
 ```
