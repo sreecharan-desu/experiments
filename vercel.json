@@ -743,6 +743,94 @@
       "destination": "/vinirjichess/learn/index.html"
     },
     {
+      "source": "/vinirjichess/learn/bishop",
+      "destination": "/vinirjichess/learn/bishop/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/castling",
+      "destination": "/vinirjichess/learn/castling/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/en-passant",
+      "destination": "/vinirjichess/learn/en-passant/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/fork",
+      "destination": "/vinirjichess/learn/fork/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/knight",
+      "destination": "/vinirjichess/learn/knight/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/pawn",
+      "destination": "/vinirjichess/learn/pawn/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/pin",
+      "destination": "/vinirjichess/learn/pin/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/promotion",
+      "destination": "/vinirjichess/learn/promotion/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/queen",
+      "destination": "/vinirjichess/learn/queen/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/queen-mate",
+      "destination": "/vinirjichess/learn/queen-mate/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/queen-mate-4",
+      "destination": "/vinirjichess/learn/queen-mate-4/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/queen-mate-8",
+      "destination": "/vinirjichess/learn/queen-mate-8/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/rook",
+      "destination": "/vinirjichess/learn/rook/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/rook-mate",
+      "destination": "/vinirjichess/learn/rook-mate/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/rook-mate-4",
+      "destination": "/vinirjichess/learn/rook-mate-4/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/rook-mate-8",
+      "destination": "/vinirjichess/learn/rook-mate-8/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/two-bishop-mate",
+      "destination": "/vinirjichess/learn/two-bishop-mate/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/two-bishop-mate-4",
+      "destination": "/vinirjichess/learn/two-bishop-mate-4/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/two-bishop-mate-8",
+      "destination": "/vinirjichess/learn/two-bishop-mate-8/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/two-rook-mate",
+      "destination": "/vinirjichess/learn/two-rook-mate/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/two-rook-mate-4",
+      "destination": "/vinirjichess/learn/two-rook-mate-4/index.html"
+    },
+    {
+      "source": "/vinirjichess/learn/two-rook-mate-8",
+      "destination": "/vinirjichess/learn/two-rook-mate-8/index.html"
+    },
+    {
       "source": "/vinirjichess/login",
       "destination": "/vinirjichess/login/index.html"
     },

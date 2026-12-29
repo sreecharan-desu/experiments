@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { STATIC_PREVIEW } from "@/lib/puzzles/dailyClient";
 
 export type LobbyFace = {
   name: string;
@@ -52,6 +53,8 @@ export function useLobbyStats() {
   });
 
   useEffect(() => {
+    // The static preview has no backend, so skip the lobby heartbeat.
+    if (STATIC_PREVIEW) return;
     let cancelled = false;
 
     const beat = async () => {

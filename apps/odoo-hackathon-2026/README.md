@@ -1,6 +1,5 @@
 # TransitOps
 
-[![CI](https://github.com/sreecharan-desu/odoo-hackathon-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/sreecharan-desu/odoo-hackathon-2026/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 TransitOps is an operations desk for fleet registry, driver compliance, trip dispatch, maintenance, fuel, and cost reporting. Assignment rules are enforced in the API: a vehicle or driver already on a trip cannot be double-booked, cargo cannot exceed vehicle capacity, expired or suspended drivers cannot be assigned, and vehicles in the shop leave the dispatch pool.
@@ -81,7 +80,7 @@ npm run lint
 npm run build     # tsc -b + vite build
 ```
 
-CI (`.github/workflows/ci.yml`) runs the same commands on pull requests and `main`. On 25 Dec 2026 the GitHub Actions jobs for [PR #75](https://github.com/sreecharan-desu/odoo-hackathon-2026/pull/75) did not start: the annotation was that recent account payments had failed or the spending limit needed to be increased. The same commands were run locally on that branch:
+CI (`.github/workflows/ci.yml`) runs the same commands on pull requests and `main`. On 25 Dec 2026 the GitHub Actions jobs for PR #75 did not start: the annotation was that recent account payments had failed or the spending limit needed to be increased. The same commands were run locally on that branch:
 
 - `apps/web`: `npm run lint` finished with 0 errors and 7 existing warnings; `npm run build` succeeded.
 - `apps/api`: `ruff check .` passed; `pytest -q` reported 26 passed.

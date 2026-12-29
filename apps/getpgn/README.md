@@ -38,8 +38,8 @@ Powered by Next.js 15, Prisma, python-chess validation, and advanced Gemini Mult
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/sreecharan-desu/getpgn.git
-   cd getpgn
+   git clone https://github.com/sreecharan-desu/experiments.git
+   cd experiments/apps/getpgn
    ```
 
 2. Install Node.js dependencies:
@@ -69,7 +69,7 @@ Powered by Next.js 15, Prisma, python-chess validation, and advanced Gemini Mult
    - `RAZORPAY_KEY_ID` / `RAZORPAY_KEY_SECRET`: Matching Test or Live keys from Razorpay.
    - `RAZORPAY_MONTHLY_PLAN_ID` / `RAZORPAY_YEARLY_PLAN_ID`: Subscription **plan** IDs (must have `period` + `interval` — see below).
    - `RAZORPAY_WEBHOOK_SECRET`: Webhook signing secret for subscription events.
-   - Razorpay webhook URL (production): `https://getpgn.com/api/webhooks/razorpay`
+   - Razorpay webhook URL (production): `<your-domain>/api/webhooks/razorpay`
    - Enable webhook events: `subscription.*`, `refund.created`, `refund.processed` (refunds revoke Pro immediately).
 
    **Razorpay plans (required):** Plans must be created as recurring subscription plans with billing cycle:

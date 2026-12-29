@@ -28,7 +28,7 @@
     "framework": "next",
     "verify": {
       "textLen": 1659,
-      "visible": 29,
+      "visible": 28,
       "failedRequests": [],
       "consoleErrors": 0,
       "errorBannerText": null,
@@ -508,7 +508,7 @@
     "appDir": ".",
     "framework": "vite",
     "verify": {
-      "textLen": 1437,
+      "textLen": 1417,
       "visible": 234,
       "failedRequests": [],
       "consoleErrors": 0,
@@ -554,8 +554,8 @@
     "appDir": ".",
     "framework": "vite",
     "verify": {
-      "textLen": 4184,
-      "visible": 207,
+      "textLen": 4395,
+      "visible": 211,
       "failedRequests": [],
       "consoleErrors": 0,
       "errorBannerText": null,
@@ -578,8 +578,8 @@
     "appDir": ".",
     "framework": "next",
     "verify": {
-      "textLen": 4602,
-      "visible": 154,
+      "textLen": 4678,
+      "visible": 156,
       "failedRequests": [],
       "consoleErrors": 0,
       "errorBannerText": null,
@@ -853,7 +853,6 @@
       "removed src/app/opengraph-image.tsx (dynamic metadata route)",
       "removed src/app/teams/[teamId]/opengraph-image.tsx (dynamic metadata route)",
       "removed src/app/tournaments/[tournamentId]/opengraph-image.tsx (dynamic metadata route)",
-      "removed dynamic route /learn/[lessonId] (needs a server)",
       "removed dynamic route /play/computer/report/[gameId] (needs a server)",
       "removed dynamic route /play/live/[gameId] (needs a server)",
       "removed dynamic route /join/[code] (needs a server)",

@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Flearn\u002F[lessonId]","\u002Fpuzzles\u002F[mode]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
