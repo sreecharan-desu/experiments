@@ -1,6 +1,6 @@
 # portfolio
 
-previous portfolio site, superseded by [portfolio-minimal](https://github.com/sreecharan-desu/portfolio-minimal).
+previous portfolio site, superseded by [sreecharandesu.in](https://www.sreecharandesu.in).
 
 ## stack
 

@@ -30,6 +30,15 @@ const App = () => {
 
       {!isLoading && (
         <>
+          <p className="absolute top-0 inset-x-0 z-40 px-4 pt-2 text-center text-[11px] text-gray-500">
+            Archived snapshot of an earlier portfolio. Current site:{' '}
+            <a
+              href="https://www.sreecharandesu.in"
+              className="underline underline-offset-2 hover:text-gray-800"
+            >
+              sreecharandesu.in
+            </a>
+          </p>
           <Hero />
           <About />
           <Projects />

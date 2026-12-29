@@ -123,8 +123,8 @@ pre.tree{margin:0;overflow:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Men
 <h3>Installation</h3>
 <ol>
 <li><p>Clone the repository:</p>
-<pre><code class="language-bash">git clone https://github.com/sreecharan-desu/getpgn.git
-cd getpgn
+<pre><code class="language-bash">git clone https://github.com/sreecharan-desu/experiments.git
+cd experiments/apps/getpgn
 </code></pre>
 </li>
 <li><p>Install Node.js dependencies:</p>
@@ -151,7 +151,7 @@ Copy the example environment file and configure the variables:</p>
 <li><code>RAZORPAY_KEY_ID</code> / <code>RAZORPAY_KEY_SECRET</code>: Matching Test or Live keys from Razorpay.</li>
 <li><code>RAZORPAY_MONTHLY_PLAN_ID</code> / <code>RAZORPAY_YEARLY_PLAN_ID</code>: Subscription <strong>plan</strong> IDs (must have <code>period</code> + <code>interval</code> — see below).</li>
 <li><code>RAZORPAY_WEBHOOK_SECRET</code>: Webhook signing secret for subscription events.</li>
-<li>Razorpay webhook URL (production): <code>https://getpgn.com/api/webhooks/razorpay</code></li>
+<li>Razorpay webhook URL (production): <code>&lt;your-domain&gt;/api/webhooks/razorpay</code></li>
 <li>Enable webhook events: <code>subscription.*</code>, <code>refund.created</code>, <code>refund.processed</code> (refunds revoke Pro immediately).</li>
 </ul>
 <p><strong>Razorpay plans (required):</strong> Plans must be created as recurring subscription plans with billing cycle:</p>

@@ -18,8 +18,8 @@ self.addEventListener("push", (event) => {
   const title = data.title || "vinirjichess";
   const options = {
     body: data.body || "",
-    icon: data.icon || "/logo.png",
-    badge: data.badge || "/logo.png",
+    icon: data.icon || new URL("logo.png", self.registration.scope).href,
+    badge: data.badge || new URL("logo.png", self.registration.scope).href,
     tag: data.tag || "vinirjichess",
     renotify: Boolean(data.renotify),
     data: { url: data.url || "/" },
