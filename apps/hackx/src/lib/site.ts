@@ -5,7 +5,7 @@ export const SITE = {
   tagline: "learn the stuff you actually need to build",
   description:
     "we teach the best of dsa, development, and ai/ml — what actually needs to be taught. learn the stuff you actually need to build.",
-  twitter: "https://x.com/sreecharandesu",
+  twitter: "https://x.com/charantwts",
   github: "https://github.com/sreecharan-desu",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@hackx.wtf",
 } as const;
