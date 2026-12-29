@@ -29,6 +29,14 @@ const statusLabel: Record<string, string> = {
   unknown: "Not checked",
 };
 
+function safeHost(url: string): string {
+  try {
+    return new URL(url).hostname;
+  } catch {
+    return "";
+  }
+}
+
 export default function HomePage() {
   const [state, setState] = useState<State | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -274,14 +282,20 @@ export default function HomePage() {
                 {collector?.name ?? "Select a source"}
               </h1>
               {collector && (
-                <a
-                  href={collector.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-1 block truncate text-[11px] text-secondary transition-colors duration-150 hover:text-primary sm:text-xs"
-                >
-                  {collector.url}
-                </a>
+                /(^|\.)shopalto\.xyz$/i.test(safeHost(collector.url)) ? (
+                  <span className="mt-1 block truncate text-[11px] text-secondary sm:text-xs">
+                    {collector.url}
+                  </span>
+                ) : (
+                  <a
+                    href={collector.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-1 block truncate text-[11px] text-secondary transition-colors duration-150 hover:text-primary sm:text-xs"
+                  >
+                    {collector.url}
+                  </a>
+                )
               )}
             </div>
             <div className="flex shrink-0 items-center gap-2">

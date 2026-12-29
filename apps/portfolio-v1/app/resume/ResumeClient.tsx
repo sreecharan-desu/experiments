@@ -327,7 +327,7 @@ const SWEResumeContent = () => (
           <p className="font-semibold text-[11px] text-zinc-950">
             Software Engineer |{' '}
             <a
-              href="https://abcchess.app"
+              href="https://abcchess.org"
               target="_blank"
               rel="noopener noreferrer"
               className="underline decoration-zinc-300 underline-offset-2"
@@ -636,6 +636,18 @@ export default function ResumeClient({ view }: { view: string }) {
           style={{ animationDuration: '12s' }}
         />
       </div>
+
+      {/* ARCHIVE NOTE (Hidden on print) */}
+      <p className="relative z-10 mb-4 px-4 text-center text-[11px] text-zinc-500 print:hidden">
+        Archived snapshot. For the current resume, see{' '}
+        <a
+          href="https://www.sreecharandesu.in/resume"
+          className="underline underline-offset-2 hover:text-zinc-800"
+        >
+          sreecharandesu.in/resume
+        </a>
+        .
+      </p>
 
       {/* UNIFIED UI ACTIONS BAR */}
       <nav className="fixed top-6 left-1/2 -translate-x-1/2 z-[100] w-fit print:hidden scale-90 sm:scale-100 origin-top">
