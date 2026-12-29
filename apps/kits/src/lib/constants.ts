@@ -1,9 +1,9 @@
 export const SITE_NAME = "Kits";
-export const SITE_URL = "https://kits.sreecharandesu.in";
+export const SITE_URL = "https://github.com/sreecharan-desu/experiments/tree/main/apps/kits";
 export const CREATOR_NAME = "Sreecharan Desu";
 export const CREATOR_URL = "https://sreecharandesu.in";
 
-export const TWITTER_HANDLE = "sreecharantwts";
+export const TWITTER_HANDLE = "charantwts";
 export const TWITTER_URL = `https://x.com/${TWITTER_HANDLE}`;
 
 /** Tweet IDs to compare — syndication picks highest engagement. Override via TWITTER_CANDIDATE_IDS env. */

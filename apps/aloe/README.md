@@ -1,6 +1,5 @@
 # aloe
 
-[![CI](https://github.com/sreecharan-desu/aloe/actions/workflows/ci.yml/badge.svg)](https://github.com/sreecharan-desu/aloe/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Self-healing pipeline for Bright Data Scraper Studio collectors: detect empty fields, heal the same collector in place, re-run, and diff.

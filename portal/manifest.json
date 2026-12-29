@@ -57,10 +57,8 @@
     "verify": {
       "textLen": 1124,
       "visible": 38,
-      "failedRequests": [
-        "404 /dashboard-preview.png"
-      ],
-      "consoleErrors": 1,
+      "failedRequests": [],
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -95,10 +93,10 @@
     "appDir": ".",
     "framework": "vite",
     "verify": {
-      "textLen": 269,
+      "textLen": 223,
       "visible": 11,
       "failedRequests": [],
-      "consoleErrors": 3,
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -113,8 +111,8 @@
     "appDir": ".",
     "framework": "next",
     "verify": {
-      "textLen": 283,
-      "visible": 21,
+      "textLen": 281,
+      "visible": 19,
       "failedRequests": [],
       "consoleErrors": 0,
       "errorBannerText": null,
@@ -209,8 +207,8 @@
     "appDir": "echoink-frontend",
     "framework": "vite",
     "verify": {
-      "textLen": 224,
-      "visible": 12,
+      "textLen": 2017,
+      "visible": 49,
       "failedRequests": [],
       "consoleErrors": 0,
       "errorBannerText": null,
@@ -331,7 +329,7 @@
     "appDir": ".",
     "framework": "next",
     "verify": {
-      "textLen": 424,
+      "textLen": 438,
       "visible": 11,
       "failedRequests": [],
       "consoleErrors": 0,
@@ -365,7 +363,7 @@
       "textLen": 7907,
       "visible": 1396,
       "failedRequests": [],
-      "consoleErrors": 2,
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -382,10 +380,8 @@
     "verify": {
       "textLen": 830,
       "visible": 21,
-      "failedRequests": [
-        "404 /icon.png"
-      ],
-      "consoleErrors": 1,
+      "failedRequests": [],
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -512,7 +508,7 @@
     "appDir": ".",
     "framework": "vite",
     "verify": {
-      "textLen": 1542,
+      "textLen": 1437,
       "visible": 234,
       "failedRequests": [],
       "consoleErrors": 0,
@@ -558,8 +554,8 @@
     "appDir": ".",
     "framework": "vite",
     "verify": {
-      "textLen": 4243,
-      "visible": 222,
+      "textLen": 4184,
+      "visible": 207,
       "failedRequests": [],
       "consoleErrors": 0,
       "errorBannerText": null,
@@ -582,10 +578,10 @@
     "appDir": ".",
     "framework": "next",
     "verify": {
-      "textLen": 5566,
-      "visible": 173,
+      "textLen": 4602,
+      "visible": 154,
       "failedRequests": [],
-      "consoleErrors": 1,
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -644,10 +640,10 @@
     "appDir": "frontend",
     "framework": "html",
     "verify": {
-      "textLen": 490,
+      "textLen": 679,
       "visible": 15,
       "failedRequests": [],
-      "consoleErrors": 2,
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -665,7 +661,7 @@
       "textLen": 447,
       "visible": 24,
       "failedRequests": [],
-      "consoleErrors": 1,
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -690,13 +686,10 @@
     "appDir": "apps/user-app",
     "framework": "next",
     "verify": {
-      "textLen": 945,
-      "visible": 47,
-      "failedRequests": [
-        "404 /api/auth/session",
-        "404 /api/auth/_log"
-      ],
-      "consoleErrors": 3,
+      "textLen": 943,
+      "visible": 45,
+      "failedRequests": [],
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -745,7 +738,7 @@
       "textLen": 586,
       "visible": 11,
       "failedRequests": [],
-      "consoleErrors": 1,
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -760,10 +753,10 @@
     "appDir": "frontend",
     "framework": "vite",
     "verify": {
-      "textLen": 665,
-      "visible": 53,
+      "textLen": 1032,
+      "visible": 23,
       "failedRequests": [],
-      "consoleErrors": 3,
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }
@@ -860,25 +853,21 @@
       "removed src/app/opengraph-image.tsx (dynamic metadata route)",
       "removed src/app/teams/[teamId]/opengraph-image.tsx (dynamic metadata route)",
       "removed src/app/tournaments/[tournamentId]/opengraph-image.tsx (dynamic metadata route)",
-      "removed dynamic route /play/live/[gameId] (needs a server)",
       "removed dynamic route /learn/[lessonId] (needs a server)",
       "removed dynamic route /play/computer/report/[gameId] (needs a server)",
-      "removed dynamic route /puzzles/[mode] (needs a server)",
+      "removed dynamic route /play/live/[gameId] (needs a server)",
       "removed dynamic route /join/[code] (needs a server)",
-      "removed dynamic route /tournaments/[tournamentId] (needs a server)",
+      "removed dynamic route /teams/[teamId] (needs a server)",
       "removed dynamic route /[username] (needs a server)",
-      "removed dynamic route /teams/[teamId] (needs a server)"
+      "removed dynamic route /tournaments/[tournamentId] (needs a server)"
     ],
     "appDir": ".",
     "framework": "next",
     "verify": {
-      "textLen": 1346,
+      "textLen": 1351,
       "visible": 120,
-      "failedRequests": [
-        "404 /api/puzzles/daily",
-        "404 /vinirjichess/puzzles/storm/"
-      ],
-      "consoleErrors": 3,
+      "failedRequests": [],
+      "consoleErrors": 0,
       "errorBannerText": null,
       "slashVariantOk": true
     }

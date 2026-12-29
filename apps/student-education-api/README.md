@@ -1,11 +1,9 @@
 # student-education-api
 
-[![ci](https://github.com/sreecharan-desu/student-education-api/actions/workflows/ci.yml/badge.svg)](https://github.com/sreecharan-desu/student-education-api/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Backend for an AP SCERT class 6–10 learning app: JWT auth, a single aggregated dashboard call, plus tasks, subjects, progress, announcements, and bookmarks.
 
-**Live:** https://student-education-api-sreecharan-desus-projects.vercel.app · Swagger: [/api/docs](https://student-education-api-sreecharan-desus-projects.vercel.app/api/docs) · Health: [/api/v1/health](https://student-education-api-sreecharan-desus-projects.vercel.app/api/v1/health)
 
 ## Endpoints
 

@@ -84,7 +84,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-6 w-full justify-center max-w-lg">
             <a
               className="group border border-white bg-white text-black transition-all duration-300 hover:bg-black hover:text-white px-8 py-4 text-center font-mono uppercase tracking-wider"
-              href="https://github.com/sreecharan-desu/hello-ci-cd/actions/new"
+              href="https://github.com/sreecharan-desu/experiments/tree/main/apps/ci-cd-pipeline"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -129,14 +129,12 @@ export default function Home() {
 
 
 import { FaDiscord, FaGithub, FaLinkedin, FaYoutube} from "react-icons/fa";
-import { FaXTwitter } from 'react-icons/fa6';
 
 function Footer() {
   const year = new Date().getFullYear();
   const socialLinks = [
     { name: "GitHub", url: "https://github.com/sreecharan-desu", icon: FaGithub },
     { name: "LinkedIn", url: "https://linkedin.com/in/sreecharan-desu", icon: FaLinkedin },
-    { name: "X", url: "https://x.com/sr3x0r", icon: FaXTwitter },
     { name: "YouTube", url: "https://www.youtube.com/@mrsreecharan", icon: FaYoutube },
     { name: "Discord", url: "https://discord.com/users/1370022259606945792", icon: FaDiscord },
   ];
@@ -160,7 +158,7 @@ function Footer() {
                 ♥
               </span>
               <a
-                href="https://sr3x0r.vercel.app"
+                href="https://github.com/sreecharan-desu"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ml-1 font-medium hover:text-white transition-colors group relative"

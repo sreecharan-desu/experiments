@@ -6,7 +6,7 @@ export function Footer() {
   const socialLinks = [
     { name: "GitHub", url: "https://github.com/sreecharan-desu", icon: FaGithub },
     { name: "LinkedIn", url: "https://linkedin.com/in/sreecharan-desu", icon: FaLinkedin },
-    { name: "X", url: "https://x.com/sreecharantwts", icon: FaXTwitter },
+    { name: "X", url: "https://x.com/charantwts", icon: FaXTwitter },
     { name: "YouTube", url: "https://www.youtube.com/@mrsreecharan", icon: FaYoutube },
     { name: "Discord", url: "https://discord.com/users/1370022259606945792", icon: FaDiscord },
   ];

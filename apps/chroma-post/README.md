@@ -5,7 +5,7 @@ social post creator: write captions and build visuals with background removal an
 ## features
 
 - caption generator
-- visuals generator: remove an image background (remove.bg) and place it on a random background (unsplash, pixabay)
+- visuals generator: remove an image background (remove.bg) and place it on a built-in gradient/pattern background (generated locally, no API key)
 - live preview panel
 
 ## stack
@@ -23,7 +23,7 @@ npm run build
 
 ## env
 
-copy `.env.example` to `.env` and add `VITE_REMOVEBG_API_KEY`, `VITE_UNSPLASH_ACCESS_KEY` and `VITE_PIXABAY_API_KEY`.
+copy `.env.example` to `.env` and optionally add `VITE_REMOVEBG_API_KEY` to cut the subject out of your photo before it is placed on a background.
 
 
 ## Consistency & Discipline

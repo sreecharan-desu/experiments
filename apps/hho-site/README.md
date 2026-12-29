@@ -2,7 +2,6 @@
 
 I built this for Helping Hands Organization (HHO) — a student-led nonprofit at RGUKT Ongole. The site covers about, announcements, fundraising, urgent help, impact stories, and a photo gallery.
 
-**Live:** https://hho.sreecharandesu.in
 
 ![HHO site](public/og-image.webp)
 
@@ -28,7 +27,7 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-No environment variables are needed.
+No environment variables are needed. Optionally set `NEXT_PUBLIC_HHO_API_URL` to load live content from an admin API; without it the bundled static data is used.
 
 ## Scripts
 

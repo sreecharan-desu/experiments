@@ -8,14 +8,14 @@ import { Button } from "@/components/ui/Button";
 import { Card, CardBody, CardHeader } from "@/components/ui/Card";
 import { ArrowRight } from "lucide-react";
 import type { DailyTactic } from "@/lib/puzzles/lichess";
+import { loadDailyTactic } from "@/lib/puzzles/dailyClient";
 
 export function HomeTactic() {
   const [tactic, setTactic] = useState<DailyTactic | null>(null);
 
   useEffect(() => {
     let cancelled = false;
-    fetch("/api/puzzles/daily", { cache: "no-store" })
-      .then((res) => (res.ok ? res.json() : null))
+    loadDailyTactic()
       .then((data: DailyTactic | null) => {
         if (!cancelled && data?.fen) setTactic(data);
       })

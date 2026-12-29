@@ -30,12 +30,12 @@ export default function HomePage() {
             skip the typing.
           </p>
           <a
-            href="https://github.com/sreecharan-desu/club-portal-backend"
+            href="https://github.com/sreecharan-desu/experiments/tree/main/apps/club-portal-backend"
             target="_blank"
             rel="noreferrer"
             className="mt-6 inline-flex h-9 items-center rounded-md border border-border px-3 text-sm text-foreground hover:bg-surface"
           >
-            github.com/sreecharan-desu/club-portal-backend
+            github.com/sreecharan-desu/experiments/…/club-portal-backend
           </a>
         </div>
 

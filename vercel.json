@@ -583,10 +583,6 @@
       "destination": "/portfolio-v1/blogs/index.html"
     },
     {
-      "source": "/portfolio-v1/blogs/._ornate-25-experience",
-      "destination": "/portfolio-v1/blogs/._ornate-25-experience/index.html"
-    },
-    {
       "source": "/portfolio-v1/blogs/ornate-25-experience",
       "destination": "/portfolio-v1/blogs/ornate-25-experience/index.html"
     },
@@ -785,6 +781,18 @@
     {
       "source": "/vinirjichess/puzzles/daily",
       "destination": "/vinirjichess/puzzles/daily/index.html"
+    },
+    {
+      "source": "/vinirjichess/puzzles/jet",
+      "destination": "/vinirjichess/puzzles/jet/index.html"
+    },
+    {
+      "source": "/vinirjichess/puzzles/rush",
+      "destination": "/vinirjichess/puzzles/rush/index.html"
+    },
+    {
+      "source": "/vinirjichess/puzzles/storm",
+      "destination": "/vinirjichess/puzzles/storm/index.html"
     },
     {
       "source": "/vinirjichess/signup",

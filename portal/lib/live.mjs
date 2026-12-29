@@ -117,7 +117,7 @@ export function buildLive(slug, cfg) {
   if (cfg.type === 'vite') {
     patchRouter(root, slug);
     patchPublicRefs(root, slug);
-    ok = sh('npx', ['vite', 'build', `--base=/${slug}/`, '--outDir', 'dist'], root, log);
+    ok = sh('npx', ['vite', 'build', `--base=/${slug}/`, '--outDir', 'dist'], root, log, cfg.env || {});
     if (!ok) return { ok: false, reason: 'vite build failed', log };
     fs.cpSync(path.join(root, 'dist'), out, { recursive: true });
     return { ok: true, outDir: out, notes };

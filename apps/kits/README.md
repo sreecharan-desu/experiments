@@ -1,6 +1,6 @@
 # kits
 
-digital products store: templates, systems and playbooks for builders. live at [kits.sreecharandesu.in](https://kits.sreecharandesu.in).
+digital products store: templates, systems and playbooks for builders. source and demo: [experiments/apps/kits](https://github.com/sreecharan-desu/experiments/tree/main/apps/kits).
 
 ## features
 

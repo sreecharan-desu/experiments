@@ -118,7 +118,7 @@ const Dock = ({
 
         {/* Resume Link commented out as requested */}
         {/* <a
-          href="/resume"
+          href="https://www.sreecharandesu.in/resume"
           target="_blank"
           className="relative p-2.5 text-zinc-400 hover:text-zinc-900 hover:bg-zinc-50 rounded-full transition-all duration-300 group"
         >

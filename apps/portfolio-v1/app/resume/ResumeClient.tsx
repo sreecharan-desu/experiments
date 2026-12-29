@@ -414,12 +414,12 @@ const SWEResumeContent = () => (
           </p>
           <p className="text-zinc-700">
             <a
-              href="https://synapstore.me"
+              href="https://synapstore.sreecharandesu.in"
               target="_blank"
               rel="noopener noreferrer"
               className="underline decoration-zinc-300 underline-offset-2"
             >
-              synapstore.me
+              synapstore.sreecharandesu.in
             </a>
           </p>
           <ul className="list-disc ml-4 mt-0.5 space-y-0.5 text-zinc-800">

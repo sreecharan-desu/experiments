@@ -93,7 +93,7 @@ const About = () => {
               </h3>
 
               <ul className="space-y-4">
-                <a href='https://www.vidyavision.com/results/RGUKT-2021-RESULT%20DATA_compressed.pdf' target='_blank'>
+                <div>
                   <li className="-mt-4 lg:mt-0 flex flex-col sm:flex-row items-start gap-2 sm:gap-4">
                     <span className="text-orange-500 text-lg mt-1 flex-shrink-0 text-le">•</span>
                     <p className='-mt-8 ml-4 lg:mt-1 lg:ml-0'> <div className="space-y-2">
@@ -111,7 +111,7 @@ const About = () => {
                     </div>
                     </p>
                   </li>
-                </a>
+                </div>
                 <li className="flex items-start gap-2 sm:gap-4">
                   <span className="text-orange-500 text-lg mt-1 flex-shrink-0">•</span>
                   <p className="text-sm sm:text-base lg:text-lg text-gray-700">

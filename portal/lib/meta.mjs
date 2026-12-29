@@ -22,7 +22,8 @@ export function titleOf(slug) {
 export const sentence = (s) => (s ? s[0].toUpperCase() + s.slice(1) : s);
 export function shortDesc(d, max = 120) {
   let s = sentence((d || '').trim());
-  const m = s.match(/^(.+?[.!])(\s|$)/);
+  // a sentence ends at . or ! + whitespace, but not after a single-letter abbreviation like "u.s."
+  const m = s.match(/^(.+?(?<!(?:^|[\s.])[a-z])[.!])(\s|$)/i);
   if (m && m[1].length >= 30) s = m[1];
   s = s.replace(/\.$/, '');
   if (s.length > max) s = s.slice(0, max - 1).replace(/[\s,;:(-]+\S*$/, '') + '…';

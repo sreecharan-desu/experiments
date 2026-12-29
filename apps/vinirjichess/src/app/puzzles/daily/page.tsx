@@ -16,6 +16,7 @@ import { BrandBubble } from "@/components/BrandBubble";
 import { BOARD_STAGE_FS, useFullscreen } from "@/hooks/useFullscreen";
 import { cn } from "@/lib/cn";
 import type { DailyTactic } from "@/lib/puzzles/lichess";
+import { loadDailyTactic } from "@/lib/puzzles/dailyClient";
 import { fenIsReadyPuzzleStart } from "@/lib/puzzles/playable";
 import { playMoveResultSound, playSound } from "@/lib/moveSound";
 import { playUserMove } from "@/lib/promotion";
@@ -32,10 +33,10 @@ export default function DailyTacticPage() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch("/api/puzzles/daily", { cache: "no-store" })
-      .then((res) => {
-        if (!res.ok) throw new Error("Could not load today’s tactic.");
-        return res.json() as Promise<DailyTactic>;
+    loadDailyTactic()
+      .then((data) => {
+        if (!data) throw new Error("Could not load today’s tactic.");
+        return data;
       })
       .then((data) => {
         if (cancelled) return;

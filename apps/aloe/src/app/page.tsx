@@ -155,7 +155,7 @@ export default function HomePage() {
             </span>
           )}
           <a
-            href="https://github.com/sreecharan-desu/aloe"
+            href="https://github.com/sreecharan-desu/experiments/tree/main/apps/aloe"
             target="_blank"
             rel="noreferrer"
             className="inline-flex h-8 items-center rounded-full px-3 text-xs font-medium text-primary shadow-[inset_0_0_0_1px_hsl(var(--border))] transition-colors duration-150 hover:bg-primary/[0.05] sm:px-3.5"

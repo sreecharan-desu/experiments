@@ -6,7 +6,7 @@ realtime chat client on websockets.
 
 - one public chat room over a websocket
 - live online-user count
-- pairs with [schat-ws-server](https://github.com/sreecharan-desu/schat-ws-server)
+- pairs with [schat-ws-server](https://github.com/sreecharan-desu/experiments/tree/main/apps/schat-ws-server)
 
 ## stack
 
@@ -14,7 +14,7 @@ next.js 15 · react 19 · typescript · tailwind css
 
 ## run locally
 
-start [schat-ws-server](https://github.com/sreecharan-desu/schat-ws-server) first, then:
+start [schat-ws-server](https://github.com/sreecharan-desu/experiments/tree/main/apps/schat-ws-server) first, then:
 
 ```bash
 npm install

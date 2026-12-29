@@ -161,13 +161,9 @@ export default function LandingPage() {
                 </div>
                 <div className="p-4 bg-white/5">
                   <img
-                    src="/dashboard-preview.png"
+                    src="/dashboard-preview.svg"
                     alt="CampusHub Dashboard Preview"
                     className="w-full rounded-lg shadow-lg"
-                    onError={(e) => {
-                      e.target.src = "https://via.placeholder.com/1200x675?text=CampusHub+Dashboard"
-                      e.target.alt = "CampusHub Dashboard Placeholder"
-                    }}
                   />
                 </div>
               </motion.div>

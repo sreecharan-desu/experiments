@@ -18,6 +18,6 @@ gh repo create club-portal-backend --public --source=. --remote=origin --push
 
 Neon URL is a password. `.env` stays off GitHub.
 
-When you want to compare your files: https://github.com/sreecharan-desu/club-portal-backend
+When you want to compare your files: https://github.com/sreecharan-desu/experiments/tree/main/apps/club-portal-backend
 
 Your push to `main` **does** update EC2 once Actions is green (next slides). If DNS fails, curl with `--resolve`.

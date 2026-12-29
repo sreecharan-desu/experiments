@@ -2,7 +2,7 @@ export const brand = {
   name: "Manuscripts",
   tagline: "Science of Human Living",
   logo: {
-    src: "/icon.png",
+    src: "/icon.svg",
     alt: "Manuscripts Science of Human Living Wordmark Logo",
   },
 };

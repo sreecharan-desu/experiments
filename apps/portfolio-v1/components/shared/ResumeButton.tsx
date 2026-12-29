@@ -96,7 +96,7 @@ export const FloatingResumeButton = ({ theme = 'light' }: { theme?: 'light' | 'd
     if (typeof window !== 'undefined' && window.innerWidth < 768) {
       e.preventDefault();
       const link = document.createElement('a');
-      link.href = '/resume';
+      link.href = 'https://www.sreecharandesu.in/resume';
       link.download = 'Sreecharan_Desu_Resume.pdf';
       document.body.appendChild(link);
       link.click();
@@ -106,7 +106,7 @@ export const FloatingResumeButton = ({ theme = 'light' }: { theme?: 'light' | 'd
 
   return (
     <FloatingButton
-      href="/resume"
+      href="https://www.sreecharandesu.in/resume"
       onClick={handleClick}
       icon={FileText}
       label="View Resume"

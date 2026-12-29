@@ -1,15 +1,16 @@
 import axios from 'axios'
 import { Background } from '../types'
+import { localBackgrounds } from './localBackgrounds'
 
 const REMOVEBG_API_KEY = import.meta.env.VITE_REMOVEBG_API_KEY
-const UNSPLASH_API_KEY = import.meta.env.VITE_UNSPLASH_ACCESS_KEY
-const PIXABAY_API_KEY = import.meta.env.VITE_PIXABAY_API_KEY
 
 /**
  * imageService utility.
  */
 export const imageService = {
   async removeBackground(imageUrl: string): Promise<string> {
+    // Optional: without a remove.bg key the photo is used as-is (no network call).
+    if (!REMOVEBG_API_KEY) return imageUrl
     try {
       // Convert URL to Blob
       const response = await fetch(imageUrl)
@@ -93,60 +94,9 @@ export const imageService = {
  * backgroundService utility.
  */
 export const backgroundService = {
+  /** Built-in gradient / pattern / SVG presets: no external API or key required. */
   async getRandomBackgrounds(query: string = 'background texture'): Promise<Background[]> {
-    try {
-      // Try Unsplash first
-      try {
-        const response = await axios.get('https://api.unsplash.com/photos/random', {
-          headers: {
-            'Authorization': `Client-ID ${UNSPLASH_API_KEY}`
-          },
-          params: {
-            query,
-            count: 12,
-            orientation: 'squarish'
-          }
-        })
-
-        return response.data.map((photo: any) => ({
-          id: photo.id,
-          url: photo.urls.regular,
-          thumb: photo.urls.thumb,
-          credit: `Photo by ${photo.user.name} on Unsplash`
-        }))
-      } catch (unsplashError: any) {
-        // Check if it's a rate limit error (429) or other Unsplash-specific error
-        if (unsplashError.response?.status === 429 || unsplashError.response?.status === 403) {
-          console.log('Unsplash rate limit reached, falling back to Pixabay')
-          
-          // Fall back to Pixabay
-          const pixabayResponse = await axios.get(`https://pixabay.com/api/`, {
-            params: {
-              key: PIXABAY_API_KEY,
-              q: query,
-              per_page: 12,
-              image_type: 'photo',
-              orientation: 'horizontal',
-              safesearch: true,
-              order: 'popular'
-            }
-          })
-
-          return pixabayResponse.data.hits.map((photo: any) => ({
-            id: photo.id.toString(),
-            url: photo.largeImageURL,
-            thumb: photo.previewURL,
-            credit: `Photo by ${photo.user} on Pixabay`
-          }))
-        } else {
-          // If it's not a rate limit error, throw it
-          throw unsplashError
-        }
-      }
-    } catch (error) {
-      console.error('Error fetching backgrounds:', error)
-      throw new Error('Failed to fetch backgrounds')
-    }
+    return localBackgrounds(query, 12)
   }
 }
 

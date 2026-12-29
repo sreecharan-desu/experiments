@@ -8,6 +8,7 @@ import { FacebookShareButton, WhatsappShareButton, TwitterShareButton } from "re
 import 'react-toastify/dist/ReactToastify.css';
 import { BASE_URL } from "./Home";
 import { Post } from "../store/store";
+import { STATIC_PREVIEW, getSamplePost } from "../data/samplePosts";
 import { toast } from "react-toastify";
 import { Share2 } from "lucide-react";
 //@ts-ignore
@@ -20,6 +21,10 @@ const SinglePostView = () => {
 
   useEffect(() => {
     const fetchPostData = async () => {
+      if (STATIC_PREVIEW) {
+        setPost(getSamplePost(postId ?? ""));
+        return;
+      }
       try {
         const response = await fetch(`${BASE_URL}/post/${postId}`);
         const data = await response.json();

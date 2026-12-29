@@ -42,7 +42,7 @@ export default function Footer() {
           </a>
           <SmallDot />
           <a
-            href="https://x.com/sreecharandesu"
+            href="https://x.com/charantwts"
             target="blank"
             className="text-gray-400 hover:text-white"
           >

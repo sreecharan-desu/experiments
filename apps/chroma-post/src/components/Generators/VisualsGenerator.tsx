@@ -108,7 +108,11 @@ export default function VisualsGenerator({ onImageProcess }: VisualsGeneratorPro
       {uploadedImage && (
         <div className="space-y-4">
           <div className="sticky top-0 bg-white z-10 py-4">
-            <h3 className="text-lg font-semibold mb-4">Choose a background</h3>
+            <h3 className="text-lg font-semibold mb-1">Choose a background</h3>
+            <p className="text-xs text-gray-500 mb-4">
+              Built-in presets generated in your browser.
+              {!import.meta.env.VITE_REMOVEBG_API_KEY && ' Your photo is placed as-is (no remove.bg key configured).'}
+            </p>
             
             {/* View Toggle */}
             <div className="flex items-center justify-between mb-4">

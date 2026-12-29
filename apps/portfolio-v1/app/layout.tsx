@@ -1,6 +1,5 @@
 import { Geist, Geist_Mono, Jura, EB_Garamond } from 'next/font/google';
 import './globals.css';
-import { Analytics } from '@vercel/analytics/react';
 import BalloonsOverlay from '@/components/shared/BalloonsOverlay';
 import { ThemeProvider } from '@/components/providers/theme-provider';
 import { DottedSurface } from '@/components/ui/dotted-surface';
@@ -121,7 +120,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   sameAs: [
                     'https://github.com/sreecharan-desu',
                     'https://linkedin.com/in/sreecharan-desu',
-                    'https://x.com/sreecharandesu',
+                    'https://x.com/charantwts',
                     'https://www.youtube.com/@mrsreecharan',
                     'https://orcid.org/0009-0005-7526-0557',
                   ],
@@ -190,7 +189,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <DottedSurface layoutView={process.env.VIEW} />
           <main className="relative z-10">{children}</main>
           {/* <DockNavbar view={process.env.VIEW} /> */}
-          <Analytics />
         </ThemeProvider>
       </body>
     </html>

@@ -1,6 +1,6 @@
 # hackx
 
-course site for [hackx.wtf](https://hackx.wtf) with razorpay checkout and a launch coupon.
+course site for hackx.wtf with razorpay checkout and a launch coupon.
 
 ## stack
 
