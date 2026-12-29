@@ -12,8 +12,8 @@ interface GitHubData {
 interface Project {
   title: string;
   description: string;
-  liveUrl: string;
-  githubUrl: string;
+  liveUrl?: string;
+  githubUrl?: string;
   tech: string[];
   image: string;
   repoName: string;
@@ -85,7 +85,7 @@ const ProjectCard = ({ project, index }: { project: Project; index: number }) =>
                       backdrop-blur-sm flex items-center justify-center gap-8 opacity-0 
                       group-hover:opacity-100 transition-all duration-500"
           >
-            <motion.a
+            {project.liveUrl && <motion.a
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -95,8 +95,8 @@ const ProjectCard = ({ project, index }: { project: Project; index: number }) =>
                         hover:bg-white transition-all duration-300 transform-gpu"
             >
               <FaExternalLinkAlt className="text-xl sm:text-2xl" />
-            </motion.a>
-            <motion.a
+            </motion.a>}
+            {project.githubUrl && <motion.a
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -106,7 +106,7 @@ const ProjectCard = ({ project, index }: { project: Project; index: number }) =>
                         hover:bg-white transition-all duration-300 transform-gpu"
             >
               <FaGithub className="text-xl sm:text-2xl" />
-            </motion.a>
+            </motion.a>}
           </motion.div>
         </motion.div>
       </motion.div>
@@ -165,8 +165,8 @@ const Projects = () => {
     {
       title: "UniZ",
       description: "Emerging university management system with advanced Outpass Management features.",
-      liveUrl: "https://sreesuniz.vercel.app/student", 
-      githubUrl: "https://github.com/sreecharan-desu/uniZ",
+      liveUrl: "https://uniz.rguktong.in", 
+      githubUrl: "https://github.com/unizhq/pomelo",
       tech: ["TypeScript", "Prisma", "React", "Node.js"],
       image: "/project-images/uniZ.png",
       repoName: "uniZ"
@@ -174,8 +174,8 @@ const Projects = () => {
     {
       title: "reX",
       description: "An online reward exchange platform.",
-      liveUrl: "https://rex-beige.vercel.app/",
-      githubUrl: "https://github.com/sreecharan-desu/reX",
+      liveUrl: "https://rexa.sreecharandesu.in",
+      githubUrl: "https://github.com/rexa-org/rexa",
       tech: ["TypeScript", "React", "Express", "MongoDB"],
       image: "/project-images/reX.png",
       repoName: "reX"
@@ -183,8 +183,8 @@ const Projects = () => {
     {
       title: "TaskMaster", 
       description: "A full-stack todo application with real-time updates and secure authentication.",
-      liveUrl: "https://task-master-black.vercel.app/",
-      githubUrl: "https://github.com/sreecharan-desu/TaskMaster",
+      liveUrl: "/taskmaster",
+      githubUrl: "https://github.com/sreecharan-desu/experiments/tree/main/apps/taskmaster",
       tech: ["React", "Node.js", "MongoDB", "JWT"],
       image: "/project-images/taskmaster.png",
       repoName: "TaskMaster"
@@ -192,8 +192,8 @@ const Projects = () => {
     {
       title: "ChromaPost",
       description: "An online ad generator built with modern web technologies.",
-      liveUrl: "https://chromapost.vercel.app/",
-      githubUrl: "https://github.com/sreecharan-desu/ChromaPost",
+      liveUrl: "/chroma-post",
+      githubUrl: "https://github.com/sreecharan-desu/experiments/tree/main/apps/chroma-post",
       tech: ["React", "TypeScript", "Vite", "TailwindCSS"],
       image: "/project-images/chromapost.png",
       repoName: "ChromaPost"
@@ -201,8 +201,8 @@ const Projects = () => {
     {
       title: "StudySpace", 
       description: "Platform for students to join study groups and collaborate offline.",
-      liveUrl: "https://studyspace-exp.vercel.app/",
-      githubUrl: "https://github.com/sreecharan-desu/Studyspace",
+      liveUrl: "/study-space",
+      githubUrl: "https://github.com/sreecharan-desu/experiments/tree/main/apps/study-space",
       tech: ["TypeScript", "React", "Recoil", "TailwindCSS"],
       image: "/project-images/studyspace.png",
       repoName: "Studyspace"
@@ -210,8 +210,6 @@ const Projects = () => {
     {
       title: "GradeLite",
       description: "A grade management and visualization tool for students.",
-      liveUrl: "https://sreecharan-desu.github.io/Gradelite/#GradeLite",
-      githubUrl: "https://github.com/sreecharan-desu/Gradelite",
       tech: ["JavaScript", "HTML", "CSS"],
       image: "/project-images/gradelite.png",
       repoName: "Gradelite"
@@ -219,8 +217,8 @@ const Projects = () => {
     {
       title: "CampusSchield", 
       description: "A safety companion for university students with low confidence (Introverts).",
-      liveUrl: "https://campus-schield-frontend.vercel.app/",
-      githubUrl: "https://github.com/sreecharan-desu/Campusschield-v.1.0.2",
+      liveUrl: "/campus-shield",
+      githubUrl: "https://github.com/sreecharan-desu/experiments/tree/main/apps/campus-shield",
       tech: ["React","Javascript" , "Node.js" , "Express" ,"TailwindCSS","MongoDB"],
       image: "/project-images/campusschield.png",
       repoName: "Campusschield-v.1.0.2"
@@ -228,8 +226,8 @@ const Projects = () => {
     {
       title: "echo.ink", 
       description: "A basic funtional blogging application - powered with hono & cloudflare workers",
-      liveUrl: "https://srees-echoink.vercel.app/",
-      githubUrl: "https://github.com/sreecharan-desu/echo.ink",
+      liveUrl: "/echo-ink",
+      githubUrl: "https://github.com/sreecharan-desu/experiments/tree/main/apps/echo-ink",
       tech: ["React","Typescript" ,"TailwindCSS", "Hono" , "Cloudflare workers" ,"Prisma","Postgress","NeonDB"],
       image: "/project-images/echo.ink.png",
       repoName: "echo.ink"
@@ -237,8 +235,8 @@ const Projects = () => {
     {
       title: "GitSeek", 
       description: "GitSeeker is a GitHub profile searcher that allows users to search for GitHub profiles",
-      liveUrl: "https://gitseek.vercel.app/",
-      githubUrl: "https://github.com/sreecharan-desu/Gitseek",
+      liveUrl: "/git-seek",
+      githubUrl: "https://github.com/sreecharan-desu/experiments/tree/main/apps/git-seek",
       tech: ["React","Typescript" , "TailwindCSS","Github API"],
       image: "/project-images/gitseek.png",
       repoName: "Gitseek"

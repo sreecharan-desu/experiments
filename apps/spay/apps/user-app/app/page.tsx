@@ -3,7 +3,6 @@
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { FaDiscord, FaGithub, FaLinkedin, FaYoutube } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
 import toast, { Toaster } from "react-hot-toast";
 
 // Custom SVG Icons
@@ -251,7 +250,6 @@ function Footer() {
   const socialLinks = [
     { name: "GitHub", url: "https://github.com/sreecharan-desu", icon: FaGithub },
     { name: "LinkedIn", url: "https://linkedin.com/in/sreecharan-desu", icon: FaLinkedin },
-    { name: "X", url: "https://x.com/sr3x0r", icon: FaXTwitter },
     { name: "YouTube", url: "https://www.youtube.com/@mrsreecharan", icon: FaYoutube },
     { name: "Discord", url: "https://discord.com/users/1370022259606945792", icon: FaDiscord },
   ];
@@ -275,7 +273,7 @@ function Footer() {
                 ♥
               </span>
               <a
-                href="https://sr3x0r.vercel.app"
+                href="https://github.com/sreecharan-desu"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ml-1 font-medium hover:text-white transition-colors group relative"

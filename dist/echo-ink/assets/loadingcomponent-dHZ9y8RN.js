@@ -1,1 +1,0 @@
-import{j as e}from"./index-B3BdVwMK.js";import{m as r}from"./proxy-Bapi_-AD.js";function n(){return e.jsx("div",{className:"flex items-center justify-center min-h-screen bg-gray-100",children:e.jsx(r.div,{className:"w-16 h-16 border-4 border-t-blue-500 border-gray-300 rounded-full",animate:{rotate:360},transition:{repeat:1/0,duration:1,ease:"linear"}})})}export{n as default};

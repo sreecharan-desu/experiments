@@ -93,11 +93,15 @@ export default function HomePage() {
   const controls = useAnimationControls();
 
   // Fetch data from API after predefined data is loaded
+  // Optional: set NEXT_PUBLIC_HHO_API_URL to load live content. Without it the
+  // bundled static data is used and no network request is made.
   useEffect(() => {
+    const apiUrl = process.env.NEXT_PUBLIC_HHO_API_URL;
+    if (!apiUrl) return;
     const timer = setTimeout(() => {
       const fetchSiteData = async () => {
         try {
-          const response = await fetch('https://api.hhoadmin.sreecharandesu.in');
+          const response = await fetch(apiUrl);
           if (response.ok) {
             const data = await response.json();
             const transformedData = transformSiteData(data, apiData);

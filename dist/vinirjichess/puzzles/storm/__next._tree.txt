@@ -1,0 +1,5 @@
+:HL["/vinirjichess/_next/static/chunks/d0a0ccea5994c0e8.css","style"]
+:HL["/vinirjichess/_next/static/chunks/9f010ccb5095933c.css","style"]
+:HL["/vinirjichess/_next/static/chunks/a85f9357c93c4861.css","style"]
+:HL["/vinirjichess/_next/static/media/83afe278b6a6bb3c-s.p.db206357.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"AC5AMINehjWl4sHFALtCz","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"puzzles","paramType":null,"paramKey":"puzzles","hasRuntimePrefetch":false,"slots":{"children":{"name":"mode","paramType":"d","paramKey":"storm","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

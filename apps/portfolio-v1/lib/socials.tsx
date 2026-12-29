@@ -55,7 +55,7 @@ export const socialLinks = [
   },
   {
     name: 'X',
-    url: 'https://x.com/sreecharandesu',
+    url: 'https://x.com/charantwts',
     icon: FaXTwitter,
   },
   {
@@ -75,7 +75,7 @@ export const Web2Projects: Project[] = [
     description:
       'Developing a scalable university backend infrastructure featuring role-based access control (RBAC) and high-availability tracking systems for institutional resource management.',
     liveUrl: 'https://uniz.rguktong.in',
-    githubUrl: 'https://github.com/uniz-rguktong',
+    githubUrl: 'https://github.com/unizhq',
     tech: ['TypeScript', 'Next.js', 'React', 'Node.js', 'Prisma', 'Postgres', 'Redis'],
     image: '/project-images/uniZ.webp',
     status: 'online',
@@ -123,7 +123,7 @@ export const Web2Projects: Project[] = [
     title: 'DocgenAI',
     description:
       'Architected an AI-powered documentation infrastructure for low-latency responses and highly scalable content generation.',
-    liveUrl: 'https://docgen.dev',
+    liveUrl: 'https://auditlo.com/',
     githubUrl: '',
     tech: ['TypeScript', 'React', 'Node.js', 'Redis', 'OpenAI'],
     image: '/project-images/docgenai.webp',
@@ -145,8 +145,8 @@ export const Web2Projects: Project[] = [
         <li>Implemented low-latency retrieval systems for biometric data modeling.</li>
       </ul>
     ),
-    liveUrl: 'https://uidai.sreecharandesu.in/',
-    githubUrl: 'https://github.com/sreecharan-desu/uidai-analytics-engine',
+    liveUrl: '',
+    githubUrl: 'https://github.com/sreecharan-desu/hack.civicflow',
     tech: ['Python', 'FastAPI', 'Redis', 'Cloudflare R2', 'Docker', 'DDD', 'Postgres'],
     image: '/project-images/uidai-data-engine.webp',
     status: 'online',
@@ -176,7 +176,7 @@ export const Web2Projects: Project[] = [
     title: 'SynapStore',
     description:
       'Architected a high-concurrency inventory management backend handling 10k+ concurrent transactions without race conditions. Optimized for extreme transactional integrity and low-latency institutional search.',
-    liveUrl: 'https://synapstore.me/',
+    liveUrl: 'https://synapstore.sreecharandesu.in',
     githubUrl: '',
     tech: ['React', 'PostgreSQL', 'Docker', 'Systems Design'],
     image: '/project-images/synapstore.webp',
@@ -344,7 +344,7 @@ export const experiences = [
   },
   {
     company: 'DocGen',
-    website: 'https://docgen.dev',
+    website: 'https://auditlo.com/',
     role: 'Full Stack Intern',
     period: 'March 2025 – April 2025',
     location: 'Remote, India',
@@ -358,11 +358,11 @@ export const experiences = [
 export const clean_experiences = [
   {
     role: 'Software Engineer Intern',
-    organization: 'DocGen (docgen.dev)',
+    organization: 'DocGen (auditlo.com)',
     period: 'March 2025 – April 2025',
     description:
       'Contributed significantly to frontend architecture and API integration for an AI-driven documentation generator startup.',
-    url: 'https://docgen.dev',
+    url: 'https://auditlo.com/',
     achievements: [
       'Crafted complex frontend interfaces and visualization tools using modern web frameworks.',
       'Integrated backend APIs and implemented robust authentication functionalities.',

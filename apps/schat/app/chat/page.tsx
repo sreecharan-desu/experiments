@@ -13,13 +13,17 @@ interface Message {
   onlineUsers?: number;
 }
 
+/** No WebSocket server configured (e.g. the static preview): chat runs locally in this tab only. */
+const LOCAL_PREVIEW = !process.env.NEXT_PUBLIC_WEBSOCKET_URL;
+const LOCAL_STATUS = 'Local preview mode (no live server)';
+
 export default function Chat() {
 
   const [name, setName] = useState<string>('');
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState<string>('');
   const [ws, setWs] = useState<WebSocket | null>(null);
-  const [connectionStatus, setConnectionStatus] = useState<string>('Connecting...');
+  const [connectionStatus, setConnectionStatus] = useState<string>(LOCAL_PREVIEW ? LOCAL_STATUS : 'Connecting...');
   const [isTyping, setIsTyping] = useState<boolean>(false);
   const [onlineUsers, setOnlineUsers] = useState<number>(0);
   const [, setMessageCount] = useState<number>(89563);
@@ -62,8 +66,8 @@ export default function Chat() {
 
     const wsUrl = process.env.NEXT_PUBLIC_WEBSOCKET_URL;
     if (!wsUrl) {
-      console.error('WebSocket URL is not defined.');
-      setConnectionStatus('Error: WebSocket URL not configured');
+      // Static preview: do not try to reach a server; messages stay in this tab.
+      setConnectionStatus(LOCAL_STATUS);
       return;
     }
 
@@ -145,8 +149,9 @@ export default function Chat() {
   }, []);
 
   const sendMessage = () => {
-    if (!input.trim() || !ws || ws.readyState !== WebSocket.OPEN || input.length > maxLength) return;
-    
+    if (!input.trim() || input.length > maxLength) return;
+    if (!LOCAL_PREVIEW && (!ws || ws.readyState !== WebSocket.OPEN)) return;
+
     const messageId = uuidv4();
     const message: Message = {
       name,
@@ -156,7 +161,7 @@ export default function Chat() {
     };
 
     setMessages((prev) => [...prev, message]);
-    ws.send(JSON.stringify(message));
+    if (!LOCAL_PREVIEW) ws?.send(JSON.stringify(message));
     setInput('');
     setShowWelcome(false);
     inputRef.current?.focus();
@@ -187,6 +192,8 @@ export default function Chat() {
     }
   };
 
+  const canSend = LOCAL_PREVIEW || connectionStatus === 'Connected';
+
   const isMyMessage = (msgName: string) => msgName === name;
 
   return (
@@ -212,12 +219,12 @@ export default function Chat() {
               <h1 className="text-white font-semibold text-base tracking-tight">SChat</h1>
               <div className="flex items-center space-x-1 text-[0.65rem] text-white/70">
                 <div className="flex items-center space-x-1">
-                  {connectionStatus === 'Connected' ? (
+                  {connectionStatus === 'Connected' || LOCAL_PREVIEW ? (
                     <Wifi className="w-2.5 h-2.5 text-white" />
                   ) : (
                     <WifiOff className="w-2.5 h-2.5 text-white/50" />
                   )}
-                  <span className={connectionStatus === 'Connected' ? 'text-white' : 'text-white/50'}>
+                  <span className={connectionStatus === 'Connected' || LOCAL_PREVIEW ? 'text-white' : 'text-white/50'}>
                     {connectionStatus}
                   </span>
                 </div>
@@ -349,13 +356,15 @@ export default function Chat() {
                 onKeyPress={handleKeyPress}
                 className="w-full bg-transparent text-white placeholder-white/50 px-4 py-2.5 text-sm focus:outline-none"
                 placeholder="Type a message..."
-                disabled={connectionStatus !== 'Connected'}
+                disabled={!canSend}
                 aria-label="Message input"
               />
             </div>
             <div className="flex justify-between items-center mt-1 text-[0.65rem] text-white/50">
               <span>
-                {connectionStatus !== 'Connected' && (
+                {LOCAL_PREVIEW ? (
+                  <span className="text-white/50">Static preview — messages stay in this tab. Run schat-ws-server locally for live chat.</span>
+                ) : connectionStatus !== 'Connected' && (
                   <span className="text-white/50">Reconnecting...</span>
                 )}
               </span>
@@ -366,9 +375,9 @@ export default function Chat() {
           </div>
           <button
             onClick={sendMessage}
-            disabled={!input.trim() || connectionStatus !== 'Connected' || input.length > maxLength}
+            disabled={!input.trim() || !canSend || input.length > maxLength}
             className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-200 ${
-              input.trim() && connectionStatus === 'Connected' && input.length <= maxLength
+              input.trim() && canSend && input.length <= maxLength
                 ? 'bg-white text-black hover:bg-white/80 focus:ring-2 focus:ring-white/50 focus:outline-none'
                 : 'bg-black/50 text-white/50 cursor-not-allowed'
             } min-w-[44px] min-h-[44px]`}

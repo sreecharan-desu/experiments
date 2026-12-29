@@ -58,7 +58,10 @@ export default function Home() {
 
   // Counter animations - Updated to reflect real online count from WebSocket
   useEffect(() => {
-    const ws = new WebSocket(process.env.NEXT_PUBLIC_WEBSOCKET_URL || 'ws://localhost:8080');
+    // No server configured (static preview): skip the connection, the count stays at 0.
+    const wsUrl = process.env.NEXT_PUBLIC_WEBSOCKET_URL;
+    if (!wsUrl) return;
+    const ws = new WebSocket(wsUrl);
     ws.onmessage = (event) => {
       let data;
       try {

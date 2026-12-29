@@ -59,11 +59,6 @@ each app is its own vercel project. apis set `Cache-Control: no-store`. sqlite a
 
 | app | production url |
 | --- | --- |
-| auth api | https://manusmriti-auth-api.vercel.app |
-| auth ui | https://manusmriti-auth-ui.vercel.app |
-| auth mailer (nodemailer) | https://manusmriti-mail-api.vercel.app |
-| upload api | https://manusmriti-upload-api.vercel.app |
-| ticket classifier | https://manusmriti-ticket-classifier.vercel.app |
 
 ## ports
 

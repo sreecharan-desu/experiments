@@ -20,4 +20,4 @@ Look at this with us. Don't open the editor yet. By the end of the day you will 
 
 Your laptop runs the **same** API on `localhost:4000`. Live is the **same** git repo. Two `.env` files. One Neon project.
 
-We will **build** this, not screenshot it. When you need a second look, the finished code is public: https://github.com/sreecharan-desu/club-portal-backend — open it after you have tried the step, so you still understand each file.
+We will **build** this, not screenshot it. When you need a second look, the finished code is public: https://github.com/sreecharan-desu/experiments/tree/main/apps/club-portal-backend — open it after you have tried the step, so you still understand each file.

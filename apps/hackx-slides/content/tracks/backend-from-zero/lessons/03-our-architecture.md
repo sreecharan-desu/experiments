@@ -7,7 +7,7 @@ order: 3
 
 If a teammate asks "where does login live?" you should be able to say `src/routes/auth.ts` without opening Google.
 
-Finished example (compare later, type first): https://github.com/sreecharan-desu/club-portal-backend
+Finished example (compare later, type first): https://github.com/sreecharan-desu/experiments/tree/main/apps/club-portal-backend
 
 `"type": "module"`. Our files import `.ts`. Generated Prisma imports `.js`. Config sits in `src/` because TypeScript `rootDir` is `src`. Prisma schema paths are from the **repo root** — so we never pass `--config`.
 

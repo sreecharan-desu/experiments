@@ -33,7 +33,7 @@ const Footer = () => {
     },
     {
       name: "X",
-      url: "https://x.com/sreecharandesu",
+      url: "https://x.com/charantwts",
       icon: RiTwitterXFill,
       color: "#000000"
     },

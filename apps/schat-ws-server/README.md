@@ -1,6 +1,6 @@
 # schat-ws-server
 
-websocket server behind [schat](https://github.com/sreecharan-desu/schat).
+websocket server behind [schat](https://github.com/sreecharan-desu/experiments/tree/main/apps/schat).
 
 ## features
 

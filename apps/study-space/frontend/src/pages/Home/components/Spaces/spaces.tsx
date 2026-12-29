@@ -3,6 +3,7 @@ import { useRecoilState, useRecoilValue } from "recoil";
 import { spaces, Space, is_authenticated } from "../../../store/store";
 import { FETCH_SPACES_API, NO_AUTH_GET_SPACES_API } from "../../../apis/apis";
 import TopBar from "../Topbar/Topbar";
+import { SAMPLE_SPACES, STATIC_PREVIEW } from "../../../store/sampleSpaces";
 
 const SpaceComp = React.lazy(() => import("./space-component"));
 const Heading = React.lazy(() => import("../Navbar/navbar-heading"));
@@ -13,6 +14,11 @@ export default function Spaces() {
   const isAuth = useRecoilValue(is_authenticated);
 
   useEffect(() => {
+    if (STATIC_PREVIEW) {
+      // No API in the static preview: list bundled demo spaces, make no requests.
+      setSpaces(SAMPLE_SPACES);
+      return;
+    }
     const fetchSpaces = async () => {
       try {
         const tokenString = localStorage.getItem("token");
@@ -118,6 +124,12 @@ export default function Spaces() {
               {error}
             </div>
           ) : Spacess.length > 0 ? (
+            <>
+            {STATIC_PREVIEW && (
+              <p className="mx-10 mb-4 text-sm text-gray-500" role="note">
+                Demo data: these spaces are samples bundled with the static preview. Signing in and joining need the StudySpace API running.
+              </p>
+            )}
             <div className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:grid-cols-2">
               {Spacess.map((space) => (
                 <Suspense
@@ -142,6 +154,7 @@ export default function Spaces() {
                 </Suspense>
               ))}
             </div>
+            </>
           ) : (
             <div className="ml-10">
               There are no new spaces available. Go to Joined spaces to see the

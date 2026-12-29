@@ -143,13 +143,13 @@
   }
 
   function applySettings() {
-    const vendorDocs = `${state.settings.vendorUrl}/api/docs`;
+    const vendorDocs = demo ? demo.docsUrl : `${state.settings.vendorUrl}/api/docs`;
     if (els.docsLink) els.docsLink.href = vendorDocs;
     $$('a[data-vendor-docs]').forEach((link) => {
       link.href = vendorDocs;
     });
     $$('a[data-customer-docs]').forEach((link) => {
-      link.href = `${state.settings.customerUrl}/api/docs`;
+      link.href = demo ? demo.docsUrl : `${state.settings.customerUrl}/api/docs`;
     });
   }
 
@@ -394,7 +394,20 @@
     }
   }
 
+  const demo = window.DemoApi && window.DemoApi.enabled ? window.DemoApi : null;
+
   async function request(base, path, options = {}) {
+    if (demo) {
+      // Static preview: answer from the in-browser demo backend, no network.
+      const started = performance.now();
+      try {
+        return await demo.request(path, options);
+      } catch (error) {
+        const durationMs = performance.now() - started;
+        if (error.status === 401 && options.auth) handleUnauthorized();
+        throw new ApiError(error.message, error.status || 0, durationMs);
+      }
+    }
     const url = `${base}${path}`;
     const headers = { accept: 'application/json', ...(options.headers || {}) };
     if (options.body !== undefined) headers['content-type'] = 'application/json';
@@ -830,11 +843,15 @@
   }
 
   async function fetchMetrics() {
+    if (demo) return parseMetrics(demo.metricsText());
     const response = await fetch(`${state.settings.customerUrl}/metrics`, {
       headers: { accept: 'text/plain' },
     });
     if (!response.ok) throw new Error(`metrics ${response.status}`);
-    const text = await response.text();
+    return parseMetrics(await response.text());
+  }
+
+  function parseMetrics(text) {
     return {
       hits: metricSum(text, 'demo_cache_requests_total', 'result="hit"'),
       misses: metricSum(text, 'demo_cache_requests_total', 'result="miss"'),
@@ -1114,6 +1131,7 @@
       {
         dot: els.vendorDot,
         run: async () => {
+          if (demo) return demo.metricsText();
           const response = await fetch(`${state.settings.vendorUrl}/metrics`, {
             headers: { accept: 'text/plain' },
           });
@@ -1366,7 +1384,18 @@
 
   // ------------------------------------------------------------------ init
 
+  function showDemoNotice() {
+    const note = document.createElement('div');
+    note.setAttribute('role', 'note');
+    note.style.cssText =
+      'position:sticky;top:0;z-index:50;padding:8px 16px;font:13px/1.4 system-ui,sans-serif;text-align:center;background:#fff7e6;color:#5c3d00;border-bottom:1px solid #f0d9a8';
+    note.textContent =
+      'Static demo: this runs on in-browser sample data (resets on reload), and cache timings are simulated. The real NestJS + Postgres + Redis APIs run locally with "npm start" (see the README).';
+    document.body.prepend(note);
+  }
+
   function init() {
+    if (demo) showDemoNotice();
     applySettings();
     bindEvents();
     checkStatus();

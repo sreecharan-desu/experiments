@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useRecoilState } from "recoil";
 import { postsState, Post, InsighthspostsState } from "../store/store";
+import { SAMPLE_POSTS, STATIC_PREVIEW } from "../data/samplePosts";
 import { toast } from "react-toastify";import * as React from "react";
 const PostCard = React.lazy(() => import("../components/postCard"));
 import {
@@ -162,10 +163,17 @@ const LatestInsights = ({ posts }: { posts: Post[] }) => {
 export default function Homepage(){
   const [posts, setPosts] = useRecoilState<Post[]>(postsState);
   const [loading, setLoading] = useState(true);
+  const [usingSamples, setUsingSamples] = useState(STATIC_PREVIEW);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [insights, setInsightsPosts] = useRecoilState<Post[]>(InsighthspostsState)
   useEffect(() => {
     const fetchPosts = async () => {
+      if (STATIC_PREVIEW) {
+        setPosts(SAMPLE_POSTS);
+        setInsightsPosts(SAMPLE_POSTS);
+        setLoading(false);
+        return;
+      }
       try {
         const res = await fetch(
           `${BASE_URL}/getbulk`
@@ -181,7 +189,10 @@ export default function Homepage(){
         }
       } catch (error) {
         console.log(error)
-        toast.error("Failed to fetch posts");
+        // Backend unreachable: fall back to the bundled sample posts.
+        setPosts(SAMPLE_POSTS);
+        setInsightsPosts(SAMPLE_POSTS);
+        setUsingSamples(true);
       } finally {
         setLoading(false);
       }
@@ -217,6 +228,14 @@ export default function Homepage(){
 
   return (
     <Container maxWidth="xl" sx={{ py: 4 }}>
+      {usingSamples && (
+        <Paper elevation={0} role="note" sx={{ p: 2, mb: 3, border: 1, borderColor: "divider", bgcolor: "#f8fafc" }}>
+          <Typography variant="body2">
+            <b>Static demo.</b> The echo.ink API is not connected here, so these are bundled sample posts.
+            Browsing, categories and search work; signing in and publishing need the backend running.
+          </Typography>
+        </Paper>
+      )}
       <FeaturedCategories
         posts={posts}
         onCategoryClick={(category) => {

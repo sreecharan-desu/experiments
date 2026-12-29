@@ -2,7 +2,6 @@
 
 A small full-stack app for creating, submitting and reviewing requests through a fixed workflow. Every rule (who can do what, and which status changes are allowed) is enforced on the backend.
 
-**Live:** https://prewise-requests.vercel.app
 
 Built with Next.js 16 (App Router), TypeScript and Zod. Storage is in-memory by default, or Postgres when `DATABASE_URL` is set (the live demo uses Neon).
 

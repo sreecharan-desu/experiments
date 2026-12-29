@@ -3,6 +3,7 @@ import { useRecoilState } from "recoil";
 import { postsState, Post } from "../store/store"; // import your atom
 import { debounce } from "lodash"; // make sure you install lodash for debouncing
 import { BASE_URL } from "../pages/Home";
+import { SAMPLE_POSTS, STATIC_PREVIEW, searchSamplePosts } from "../data/samplePosts";
 
 export default function SearchBar(){
   const [query, setQuery] = useState(""); // Search query state
@@ -43,6 +44,10 @@ export default function SearchBar(){
   const debouncedFetchPosts = debounce(fetchPosts, 500); // 500ms debounce
 
   useEffect(() => {
+    if (STATIC_PREVIEW) {
+      setPosts(query ? searchSamplePosts(query) : SAMPLE_POSTS);
+      return;
+    }
     if (query) {
       debouncedFetchPosts(query); // Call debounced fetchPosts function
     } else {

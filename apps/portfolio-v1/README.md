@@ -16,4 +16,4 @@ npm run dev
 
 ## env
 
-copy `.env.example` to `.env.local`: `MONGODB_URI`, `NEXT_PUBLIC_YOUTUBE_API_KEY`, `CHANNEL_ID`.
+copy `.env.example` to `.env.local`: `MONGODB_URI`.

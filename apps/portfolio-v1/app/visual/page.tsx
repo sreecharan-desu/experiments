@@ -6,7 +6,6 @@ import { Element } from 'react-scroll';
 import dynamic from 'next/dynamic';
 import Hero from '@/components/sections/Hero';
 import Footer from '@/components/layout/Footer';
-import YouTubeSection from '@/components/sections/YoutubeSection';
 import { FloatingResumeButton } from '@/components/shared/ResumeButton';
 import SmoothMarquee from '@/components/layout/Scrollbar';
 
@@ -65,10 +64,6 @@ export default function PortfolioPage() {
             {/* <Element name="certifications" className="m-0 p-0">
               <Certifications />
             </Element> */}
-
-            <Element name="youtube" className="m-0 p-0">
-              <YouTubeSection />
-            </Element>
 
             {/* Extras: Freelance + Terminal */}
             <Element name="timeline" className="m-0 p-0 min-h-screen">

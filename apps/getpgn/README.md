@@ -1,6 +1,6 @@
 # GetPGN
 
-**Live:** [getpgn.in](https://getpgn.in) · **Repo:** [github.com/azeezchess/getpgn](https://github.com/azeezchess/getpgn) · **Maintainer:** [@sreecharandesu](https://github.com/sreecharan-desu)
+**Live:** [getpgn.in](https://getpgn.in) · **Maintainer:** [@sreecharandesu](https://github.com/sreecharan-desu)
 
 GetPGN is a state-of-the-art AI-powered chess scoresheet digitizer. It allows players, arbiters, and organizers to instantly convert handwritten chess scoresheets (in photos or scans) into standard PGN (Portable Game Notation) files. 
 

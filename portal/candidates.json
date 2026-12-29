@@ -42,7 +42,10 @@
    "[role=status]",
    "[class*=toast i]",
    "[class*=Toastify]"
-  ]
+  ],
+  "env": {
+   "VITE_STATIC_PREVIEW": "1"
+  }
  },
  "campus-hub": {
   "type": "vite",
@@ -62,7 +65,10 @@
  },
  "study-space": {
   "type": "vite",
-  "dir": "frontend"
+  "dir": "frontend",
+  "env": {
+   "VITE_STATIC_PREVIEW": "1"
+  }
  },
  "hho-admin": {
   "type": "vite",
@@ -162,7 +168,8 @@
    "NEXT_PUBLIC_FIREBASE_API_KEY": "placeholder-key",
    "NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN": "example.firebaseapp.com",
    "NEXT_PUBLIC_FIREBASE_PROJECT_ID": "example",
-   "NEXT_PUBLIC_FIREBASE_APP_ID": "1:000000000000:web:0000000000000000"
+   "NEXT_PUBLIC_FIREBASE_APP_ID": "1:000000000000:web:0000000000000000",
+   "NEXT_PUBLIC_STATIC_PREVIEW": "1"
   }
  },
  "prewise-requests": {
@@ -177,7 +184,14 @@
  },
  "redis-crud-cache-demo": {
   "type": "html",
-  "dir": "frontend"
+  "dir": "frontend",
+  "replace": [
+   {
+    "file": "js/demo-api.js",
+    "from": "const STATIC_PREVIEW = false;",
+    "to": "const STATIC_PREVIEW = true;"
+   }
+  ]
  },
  "spay": {
   "type": "next",
